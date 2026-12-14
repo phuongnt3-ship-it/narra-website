@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#887EFB">
+  <meta name="description" content="Narra - Your voice, your story! Luyện tập giao tiếp tiếng Anh cùng AI Tutor.">
+  <title>Narra - Your voice, your story!</title>
+  <script>
+    document.documentElement.classList.add('is-loading');
+    (function(){
+      var loaded=false,briefReady=false,finished=false,completing=false,scheduled=false,started=Date.now();
+      var root=document.documentElement;
+      var reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+      function advance(){
+        if(finished||completing)return;
+        if(!reduced.matches){
+          var elapsed=Date.now()-started;
+          root.style.setProperty('--narra-load',Math.min(90,90*(1-Math.exp(-elapsed/1800)))+'%');
+        }
+        requestAnimationFrame(advance);
+      }
+      requestAnimationFrame(advance);
+      function finish(){
+        if(finished)return;
+        finished=true;
+        var screen=document.getElementById('narra-loading');
+        if(screen)screen.classList.add('is-complete');
+        setTimeout(function(){root.classList.remove('is-loading');root.style.removeProperty('--narra-load');if(screen)screen.remove();window.dispatchEvent(new Event('narra:loading-complete'))},300);
+      }
+      function complete(){
+        if(completing||finished)return;
+        completing=true;
+        root.style.setProperty('--narra-load','100%');
+        setTimeout(finish,reduced.matches?0:500);
+      }
+      function check(){if(loaded&&briefReady&&!scheduled){scheduled=true;setTimeout(complete,Math.max(0,650-(Date.now()-started)))}}
+      window.addEventListener('load',function(){loaded=true;check()},{once:true});
+      window.addEventListener('narra:brief-ready',function(){briefReady=true;check()},{once:true});
+      setTimeout(complete,12000);
+    })();
+  </script>
+  <link rel="stylesheet" href="loading-screen-20261213.css?v=4">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="homepage-reference.css?v=20261214-review-portraits">
+  <link rel="stylesheet" href="brief-pages-20261204.css?v=4">
+  <link rel="stylesheet" href="shared-chrome-20261204.css?v=4">
+  <link rel="stylesheet" href="about-design-20261211.css?v=20261214-cta">
+  <link rel="stylesheet" href="ui-guideline-20261211.css?v=20261212b">
+  <link rel="stylesheet" href="language-switch-20261212.css?v=5">
+  <link rel="stylesheet" href="menu-button-glow-20261212.css?v=3">
+  <link rel="stylesheet" href="responsive-fixes-20261212.css?v=36">
+  <link rel="stylesheet" href="site-motion-20261213.css?v=1">
+  <link rel="stylesheet" href="solutions-design-20261214.css?v=6">
+  <link rel="stylesheet" href="pricing-comparison-20261214.css?v=6">
+  <link rel="stylesheet" href="pricing-support-design-20261214.css?v=27">
+  <link rel="stylesheet" href="hero-refresh-20261214.css?v=46">
+  <link rel="stylesheet" href="news-design-20261214.css?v=8-article-cta">
+  <link rel="stylesheet" href="smart-header-20261214.css?v=4">
+</head>
+<body>
+  <div class="narra-loading" id="narra-loading" role="status" aria-live="polite" aria-label="Đang tải trang">
+    <div class="narra-loading-inner">
+      <div class="narra-loading-runway" aria-hidden="true"><div class="narra-loading-runner"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/narry-icon.png"><img src="assets/narry-running-20261213.gif" alt="" width="180" height="240"></picture></div></div>
+      <div class="narra-loading-track" aria-hidden="true"></div>
+      <p class="narra-loading-label">Đang tải...</p>
+    </div>
+  </div>
+  <header>
+    <a class="logo" href="#/" aria-label="Narra - Trang chủ"><img src="assets/logo-transparent-20261212.png" alt="narra"></a>
+    <nav aria-label="Menu chính">
+      <a href="#/">Trang chủ</a><a href="#/ve-narra">Về Narra</a><a href="#/giai-phap-hoc-tap">Giải pháp học tập</a><a href="#/goi-hoc">Gói học</a><a href="#/ho-tro">Hỗ trợ</a><a href="#/blog">Câu chuyện & Tin tức</a>
+    </nav>
+    <div class="language-picker">
+      <button class="language-toggle" type="button" aria-label="Chuyển sang tiếng Anh" aria-describedby="language-status"><span class="language-label language-label-active" aria-hidden="true">VI</span><span class="language-track" aria-hidden="true"><span class="language-thumb"></span></span><span class="language-label" aria-hidden="true">EN</span></button>
+      <span id="language-status" class="language-status" role="status" hidden>Bản tiếng Anh chưa được bổ sung.</span>
+    </div>
+    <button class="button small download">TẢI NARRA MIỄN PHÍ</button>
+    <button class="menu" aria-label="Mở menu" aria-expanded="false">☰</button>
+  </header>
+  <main id="app"></main>
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand"><a class="logo" href="#/"><img src="assets/logo.png" alt="narra"></a><p>Your voice, your story!</p><span>A brand of Galaxy Education</span></div>
+      <div><h3>Khám phá Narra</h3><a href="#/ve-narra">Về Narra</a><a href="#/giai-phap-hoc-tap">Giải pháp học tập</a><a href="#/goi-hoc">Gói học Narra</a><a href="#/blog">Câu chuyện & Tin tức</a></div>
+      <div><h3>Liên hệ</h3><a href="mailto:narra@galaxy.com.vn">narra@galaxy.com.vn</a><p>VP Hà Nội: Tầng 5, Tòa Diamond Plaza,<br>25 Lê Văn Lương, Phường Thanh Xuân, Hà Nội.</p><p>VP HCM: Lầu 3A, tòa nhà 51-53 Võ Văn Tần,<br>Phường Xuân Hòa, Thành phố Hồ Chí Minh.</p></div>
+    </div>
+    <div class="footer-bottom"><span>© Narra · Galaxy Education</span><a href="#/ho-tro">Hỗ trợ & FAQ</a></div>
+  </footer>
+  <dialog id="download"><button class="close" aria-label="Đóng">×</button><img src="assets/narry-wave.png" alt="Narry" width="180"><h2>Trải nghiệm Narra miễn phí</h2><p>Tải Narra và bắt đầu hành trình luyện nói, tự tin diễn đạt suy nghĩ theo cách của riêng bạn.</p><a class="button" href="#/trai-nghiem" onclick="document.querySelector('dialog').close()">Đăng ký trải nghiệm</a></dialog>
+  <script src="news-article-20261214.js?v=5"></script>
+  <script src="app.js?v=20261214-sound-icon"></script>
+  <script src="homepage-reference.js?v=20261214-review-portraits"></script>
+  <script src="brief-pages-20261204.js?v=20261215-newsletter"></script>
+  <script src="shared-chrome-20261204.js?v=2"></script>
+  <script src="about-design-20261211.js?v=20261213a"></script>
+  <script src="language-switch-20261212.js?v=3"></script>
+  <script src="site-motion-20261213.js?v=1"></script>
+  <script src="smart-header-20261214.js?v=1"></script>
+</body>
+</html>

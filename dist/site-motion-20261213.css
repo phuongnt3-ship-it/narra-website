@@ -1,0 +1,15 @@
+/* Scroll entrances are opt-in so content remains available without JavaScript. */
+@media (prefers-reduced-motion: no-preference) {
+  .narra-reveal {
+    opacity: 0;
+    translate: 0 22px;
+    transition: opacity 650ms ease, translate 650ms cubic-bezier(.22, 1, .36, 1);
+    transition-delay: var(--narra-reveal-delay, 0ms);
+  }
+  .narra-reveal.is-revealed,
+  .narra-reveal:focus-within {
+    opacity: 1;
+    translate: 0 0;
+  }
+  .narra-parallax { translate: 0 var(--narra-parallax-y, 0px); }
+}

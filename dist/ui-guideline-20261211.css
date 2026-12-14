@@ -1,0 +1,33 @@
+/* Website typography and button system approved in UI_TOOLKIT.html. */
+#app h1{font-family:'Narra Poppins',Poppins,sans-serif!important;font-size:56px!important;font-weight:700!important;line-height:1.2!important;letter-spacing:-.035em}
+#app h2{font-family:'Narra Poppins',Poppins,sans-serif!important;font-size:40px!important;font-weight:600!important;line-height:1.25!important}
+#app h3{font-family:'Narra Poppins',Poppins,sans-serif!important;font-size:24px!important;font-weight:600!important;line-height:1.3!important}
+#app h4{font-family:'Narra Poppins',Poppins,sans-serif;font-size:18px;font-weight:600;line-height:1.3}
+#app p:not(footer p){font-size:16px;line-height:1.5}
+/* Primary buttons: periwinkle, white text, and soft glass glow. */
+#app .button:not(.secondary):not(.lime),#download .button{min-height:48px;padding:12px 24px;border:1px solid #f4f1ff;border-radius:999px;background:#887efb;color:#fff;font-size:16px;font-weight:600;line-height:1.4;box-shadow:inset 0 0 9px 4px #ffffff99,0 0 0 5px #e4dcff9c,0 3px 12px #5544b230;transition:transform .25s ease,box-shadow .25s ease}
+#app .button:not(.secondary):not(.lime):hover,#download .button:hover{background:#887efb;transform:translateY(-2px);box-shadow:inset 0 0 12px 5px #ffffffbb,0 0 0 6px #e4dcffcc,0 5px 18px #5544b244}
+#app .button.secondary{min-height:48px;padding:12px 24px;border:1.5px solid #887efb;border-radius:999px;background:transparent;color:#17151f;font-size:16px;font-weight:600;line-height:1.4;box-shadow:none}
+#app .button.secondary:hover{background:#efedff;color:#17151f}
+#app .button:focus-visible,#download .button:focus-visible,header>.button:focus-visible{outline:3px solid #17151f;outline-offset:5px}
+#app .button:disabled{background:#e5e3ea!important;color:#625f6a!important;box-shadow:none!important;cursor:not-allowed;transform:none!important}
+/* Header uses the compact treatment; the purple About closing uses the inverted treatment. */
+header>.button.download{min-height:40px;font-size:14px;font-weight:600}
+body:has(.about-hero) #app .brief-close .button{background:#fff;color:#6a60d5;border-color:#fff;box-shadow:0 0 0 4px #ffffff40}
+body:has(.about-hero) #app .brief-close .button:hover{background:#fff;color:#6a60d5;box-shadow:0 0 0 6px #ffffff66}
+/* Tutor names, testimonial content and the small closing banner retain their component-specific hierarchy. */
+.reference-home .ref-tutor-card h3{font-size:24px!important}
+body:has(.about-hero) #app .brief-close h2{font-size:18px!important}
+@media(max-width:767px){#app h1{font-size:36px!important;line-height:1.2!important}#app h2{font-size:28px!important;line-height:1.25!important}#app h3{font-size:20px!important;line-height:1.3!important}header>.button.download{min-height:44px}#app .button:not(.secondary):not(.lime),#app .button.secondary{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#app .button,#download .button{transition:none!important}}
+/* Keep the approved type scale usable within narrow desktop grids and portrait cards. */
+@media(min-width:768px) and (max-width:1400px){#app .ref-intro h1{font-size:clamp(36px,3.45vw,48px)!important}.reference-home .ref-intro p{max-width:340px}}
+@media(max-width:767px){.about-audience-grid{grid-template-columns:1fr}.about-audience-grid article{max-width:100%}.about-audience-grid .about-person{aspect-ratio:418/700;background-size:400% auto}}
+/* Audience cards: portraits rise above a rounded black card, as in the About PDF. */
+.about-audience-grid{align-items:stretch;padding-top:38px}
+.about-audience-grid article{position:relative;isolation:isolate;padding:14px;background:transparent;border-radius:0 0 25px 25px}
+.about-audience-grid article:before{content:'';position:absolute;z-index:-1;inset:78px 0 0;background:#000;border-radius:25px}
+.about-audience-grid article:after{content:'';position:absolute;z-index:-1;top:92px;left:14px;right:14px;height:200px;background:#effbc8;border-radius:14px}
+.about-audience-grid .about-person{position:relative;width:100%;height:auto;aspect-ratio:544/724;background-image:url('assets/about-audience-cutouts-20261212.png');background-size:400% auto;background-position:var(--person-position) top;background-repeat:no-repeat;border-radius:0}
+.about-audience-grid h3{margin-top:12px}
+@media(max-width:767px){.about-audience-grid .about-person{aspect-ratio:544/724;max-width:300px;margin:auto}.about-audience-grid article:after{height:240px}}

@@ -1,0 +1,24 @@
+.narra-comparison-card{background:#fff;border:1px solid #e9e8f1;border-radius:28px;padding:38px 36px;box-shadow:0 12px 45px rgba(34,27,73,.06)}
+.narra-comparison-heading{text-align:center;max-width:760px;margin:0 auto 26px}
+#app .narra-comparison-heading h2{margin:0 0 10px}.narra-comparison-heading p{color:#6a687a;margin:0;line-height:1.5}
+.narra-comparison .table-wrap{overflow-x:auto}.narra-comparison table{width:100%;border-collapse:collapse;table-layout:fixed;min-width:570px}
+.narra-comparison table thead th{background:transparent;border:0;border-bottom:1px solid #e9e8f1;text-align:center;padding:16px 12px;font-weight:600;color:#17151f}
+.narra-comparison table thead th:first-child{text-align:left;width:60%}.narra-comparison table thead th:last-child{color:#7467e8}
+.narra-comparison table tbody th,.narra-comparison table tbody td{background:transparent;border:0;border-bottom:1px solid #efedf5;padding:14px 12px;text-align:left;font-weight:400;line-height:1.45;color:#25232e}
+.narra-comparison table tbody td{text-align:center}.narra-comparison table tbody td.is-available{font-size:22px;font-weight:700;color:#619e30}.narra-comparison table tbody td.is-available.is-plus{color:#887efb}.narra-comparison table tbody td.is-unavailable{color:#aaa8b8;font-size:20px}.narra-comparison table tbody td.is-detail{font-size:14px}
+.narra-comparison table tbody tr.comparison-group th{border:0;background:#f3f1ff;border-radius:10px;padding:13px 16px;color:#554db0;font-weight:600}
+@media(max-width:600px){.narra-comparison-card{padding:25px 18px;border-radius:20px}.narra-comparison .table-wrap{margin:0 -4px;padding:0 4px}.narra-comparison table{min-width:490px}.narra-comparison table thead th:first-child{width:52%}.narra-comparison table tbody th,.narra-comparison table tbody td{padding:12px 8px;font-size:14px}}
+.narra-pricing-faq>.wrap{background:#fff;border:1px solid #e9e8f1;border-radius:28px;padding:38px 36px;box-shadow:0 12px 45px rgba(34,27,73,.06)}
+#app .narra-pricing-faq>.wrap>h2{text-align:center;margin:0 0 10px}.narra-pricing-faq>.wrap>p{text-align:center;color:#6a687a;margin:0 auto 26px;max-width:760px;line-height:1.5}
+.narra-pricing-faq .brief-question-list details{border:0;border-bottom:1px solid #e9e8f1;border-radius:0;background:none;padding:0}
+.narra-pricing-faq .brief-question-list summary{padding:20px 0;cursor:pointer;font-weight:600}.narra-pricing-faq .brief-question-list details p{padding:0 35px 20px 0;margin:0;color:#625f72;line-height:1.6}
+.narra-pricing-faq>.wrap>a{margin-top:24px}
+@media(max-width:600px){.narra-pricing-faq>.wrap{padding:25px 18px;border-radius:20px}}
+/* Pricing cards share the same content width as the rest of the page. */
+.pricing-plans-section .preview-plans{max-width:none;width:100%;grid-template-columns:minmax(0, .85fr) minmax(0, 1.15fr);gap:24px;align-items:center;margin-top:0}
+.pricing-plans-section .plan{min-width:0;position:relative;padding:clamp(28px,3.4vw,48px)}
+.pricing-plans-section .plan.plus{overflow:hidden;background:linear-gradient(145deg,#f2f0ff 0%,#e8e4ff 100%);border:1.5px solid #aaa2ff;box-shadow:0 18px 48px rgba(104,91,212,.16),inset 0 1px 0 rgba(255,255,255,.85)}
+.pricing-plans-section .plan.plus:before{content:'';position:absolute;width:230px;height:230px;right:-90px;top:-100px;border-radius:50%;background:radial-gradient(circle,rgba(136,126,251,.20),rgba(136,126,251,0) 70%);pointer-events:none}
+.pricing-plans-section .plan.plus>*{position:relative}.pricing-plans-section .plan.plus .badge{box-shadow:0 5px 16px rgba(124,166,20,.18)}
+@media(max-width:700px){.pricing-plans-section .preview-plans{grid-template-columns:minmax(0,1fr);align-items:stretch;gap:18px}.pricing-plans-section .plan{padding:28px}}
+.narra-comparison .comparison-check{display:inline-block;width:21px;height:21px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}

@@ -1,0 +1,2376 @@
+{
+  "HOME": [
+    [
+      "01. TRANG CHỦ - HOME"
+    ],
+    [
+      "Ref: https://praktika.ai/ "
+    ],
+    [
+      "Mục tiêu: Giúp người dùng lần đầu biết đến Narra hiểu sản phẩm, nhận ra nhu cầu luyện nói tiếng Anh và thực hiện hành động tải ứng dụng/đăng ký."
+    ],
+    [],
+    [
+      "Section",
+      "Thành phần",
+      "Nội dung",
+      "CTA",
+      "Định hướng hiển thị"
+    ],
+    [
+      "Navigation",
+      "Header",
+      "Header global (xem tab Site map). Đánh dấu menu Trang chủ đang được chọn.",
+      "TẢI NARRA MIỄN PHÍ",
+      "Header nằm ngang, logo bên trái, menu ở giữa, CTA nổi bật bên phải. Có thể sticky khi cuộn trang."
+    ],
+    [
+      "Hero Banner",
+      "Headline",
+      "Badge: Your voice, your story!\nHeadline: Kể câu chuyện của bạn bằng ngôn ngữ bạn muốn",
+      "-",
+      "Headline lớn, nổi bật, sử dụng typography trẻ trung."
+    ],
+    [
+      null,
+      "Description",
+      "Luyện tập giao tiếp tiếng Anh cùng AI Tutor, khám phá những cuộc hội thoại theo sở thích và từng bước tự tin sử dụng ngôn ngữ trong cuộc sống.",
+      "-",
+      "Đặt dưới headline, khoảng 2-3 dòng."
+    ],
+    [
+      null,
+      "Visual",
+      "Minh họa màn hình của app, thể hiện trải nghiệm người dùng trò chuyện cùng AI Tutor, các chủ đề hội thoại và giao diện ứng dụng Narra.",
+      "-",
+      "Layout 2 cột: Content bên trái, mockup điện thoại bên phải."
+    ],
+    [
+      null,
+      "Primary CTA",
+      "Tải ứng dụng Narra miễn phí",
+      "TẢI NARRA MIỄN PHÍ",
+      "Button chính, nổi bật. Dẫn tới App Store/Google Play hoặc trang tải ứng dụng."
+    ],
+    [
+      null,
+      "Secondary CTA",
+      "Tìm hiểu thêm về cách Narra hoạt động",
+      "KHÁM PHÁ NARRA",
+      "Text button hoặc button phụ, scroll đến phần Introduction."
+    ],
+    [
+      "Pain Points",
+      "Headline",
+      "Học tiếng Anh đã lâu, nhưng bạn đã thực sự tự tin nói chưa?",
+      "-",
+      "Headline căn giữa, tạo sự đồng cảm."
+    ],
+    [
+      null,
+      "Pain Point 01",
+      "Có ý tưởng nhưng không biết diễn đạt. Bạn biết mình muốn nói gì nhưng loay hoay tìm từ và ghép câu bằng tiếng Anh.",
+      "-",
+      "Card minh họa người học đang suy nghĩ, bong bóng hội thoại."
+    ],
+    [
+      null,
+      "Pain Point 02",
+      "Ngại nói vì sợ mắc lỗi. Bạn lo lắng về phát âm, ngữ pháp hoặc việc người khác đánh giá cách nói của mình.",
+      "-",
+      "Card minh họa tình huống giao tiếp và cảm xúc ngập ngừng."
+    ],
+    [
+      null,
+      "Pain Point 03",
+      "Thiếu người đồng hành. Bạn muốn luyện nói nhưng không có ai cùng thực hành thường xuyên.",
+      "-",
+      "Card minh họa người học thiếu đối tác hội thoại."
+    ],
+    [
+      null,
+      "Transition Copy",
+      "Bạn không cần giỏi tiếng Anh để bắt đầu nói.\nHãy tự tin mở lời cùng Narra!",
+      "KHÁM PHÁ NARRA",
+      "Một đoạn chuyển tiếp nổi bật dẫn đến Introduction."
+    ],
+    [
+      "Mỗi Tutor một cá tính. Một cuộc trò chuyện, một trải nghiệm. \nLuôn sẵn sàng trò chuyện cùng bạn",
+      "Headline",
+      "Gặp gỡ đội ngũ AI Tutor của Narra"
+    ],
+    [
+      null,
+      "Avery",
+      "The Creative"
+    ],
+    [
+      null,
+      "Kai",
+      "The Adventurer"
+    ],
+    [
+      null,
+      "Maya",
+      "The Connector"
+    ],
+    [
+      null,
+      "Leo",
+      "The Mentor"
+    ],
+    [
+      "USP",
+      "Description",
+      "Narra là ứng dụng luyện nói tiếng Anh cùng AI Tutor, giúp bạn thực hành giao tiếp chủ động, khám phá những chủ đề yêu thích và từng bước tự tin diễn đạt bằng tiếng Anh.",
+      "-",
+      "Nội dung ngắn bên cạnh mockup ứng dụng."
+    ],
+    [
+      null,
+      "Key Message",
+      "Luyện tập linh hoạt\nChủ động lựa chọn chủ đề và thời gian phù hợp với bạn.",
+      "-",
+      "Nội dung ngắn bên cạnh mockup ứng dụng."
+    ],
+    [
+      null,
+      "Key Message",
+      "Trải nghiệm cá nhân hóa\nHội thoại tự nhiên, đa dạng theo sở thích và mục tiêu học tập.",
+      "-",
+      "Nội dung ngắn bên cạnh mockup ứng dụng."
+    ],
+    [
+      null,
+      "Key Message",
+      "Tiến bộ rõ ràng\nTheo dõi kết quả và phát triển kỹ năng qua từng cuộc trò chuyện.",
+      "-",
+      "Nội dung ngắn bên cạnh mockup ứng dụng."
+    ],
+    [
+      "Social Proof",
+      "Headline",
+      "Mỗi hành trình tự tin nói tiếng Anh đều bắt đầu từ một bước nhỏ.",
+      "-"
+    ],
+    [
+      "Social Proof",
+      "Testimonials",
+      "Chia sẻ trải nghiệm thực tế của người dùng, phản hồi sau pilot, câu chuyện cải thiện thói quen luyện nói.\nDanh sách các đánh giá của khách hàng về app ",
+      "ĐỌC CÂU CHUYỆN",
+      "Quote card, ảnh người dùng hoặc video testimonial. Chỉ sử dụng dữ liệu thật."
+    ],
+    [
+      "Pricing Preview",
+      "Headline",
+      "Bắt đầu miễn phí. Mở rộng trải nghiệm theo cách của bạn.",
+      "-",
+      "Headline căn giữa, dẫn vào 2 card tóm tắt."
+    ],
+    [
+      "Pricing Preview",
+      "Card Narra Free",
+      "Narra Free: 0 đ\nHọc theo lộ trình Unit, hội thoại cùng AI Tutor trong Unit (tối đa 5 phút/ngày), phản hồi ngữ pháp, Shadowing, ôn từ vựng và theo dõi tiến độ.",
+      "BẮT ĐẦU MIỄN PHÍ",
+      "Card đơn giản, 3-4 dòng quyền lợi. Nguồn: file Quyền lợi Free & Plus."
+    ],
+    [
+      "Pricing Preview",
+      "Card Narra Plus",
+      "Narra Plus: từ 39.000 đ/tuần\nTất cả quyền lợi Free, thêm Free Talk, Roleplay, Discussion, Debate, Interview, tự tạo cuộc trò chuyện, phản hồi phát âm, Writing Check, Flashcards và Saved Words.",
+      "XEM GÓI HỌC",
+      "Card nhấn mạnh bằng màu thương hiệu, CTA dẫn sang trang Gói học. Giá theo bảng đang đề xuất, cập nhật khi chốt."
+    ],
+    [
+      "Final CTA",
+      "Final CTA",
+      "Tải Narra và bắt đầu hành trình luyện nói, tự tin diễn đạt suy nghĩ theo cách của riêng bạn.",
+      "TẢI NARRA MIỄN PHÍ",
+      "Button chính, App Store và Google Play badges."
+    ],
+    [
+      "Footer",
+      "Footer",
+      "Footer global (xem tab Site map).",
+      "-",
+      "-"
+    ]
+  ],
+  "VỀ NARRA": [
+    [
+      "02. VỀ NARRA - ABOUT NARRA"
+    ],
+    [
+      "Mục tiêu: Xây dựng nhận diện và niềm tin thương hiệu; giúp người dùng hiểu Narra được tạo ra vì điều gì, theo đuổi giá trị nào và phù hợp với ai."
+    ],
+    [],
+    [
+      "Section",
+      "Thành phần",
+      "Nội dung",
+      "CTA",
+      "Định hướng hiển thị"
+    ],
+    [
+      "Navigation",
+      "Header",
+      "Header global (xem tab Site map). Đánh dấu menu Về Narra đang được chọn.",
+      "TẢI NARRA MIỄN PHÍ",
+      "Giữ nguyên header global, đánh dấu menu Về Narra đang được chọn."
+    ],
+    [
+      "About Hero",
+      "Headline",
+      "Ngôn ngữ là để kết nối và thể hiện chính mình",
+      "-",
+      "Headline lớn, thể hiện tinh thần thương hiệu, kết hợp hình ảnh người trẻ đang giao tiếp."
+    ],
+    [
+      "About Hero",
+      "Description",
+      "Narra là ứng dụng luyện tập giao tiếp đa ngôn ngữ của Galaxy Education, với hệ thống AI Tutor đa dạng, đồng hành cùng người học ở nhiều độ tuổi và mục tiêu khác nhau. \nVới trải nghiệm luyện tập linh hoạt theo nhu cầu cá nhân, Narra giúp người học vận dụng kiến thức vào giao tiếp thực tế, từng bước tự tin kết nối và thể hiện bản thân trong học tập, công việc và cuộc sống.",
+      "-",
+      "Đoạn giới thiệu ngắn, truyền cảm hứng."
+    ],
+    [
+      "About Hero",
+      "Visual",
+      "Hình ảnh người học trong các tình huống giao tiếp, trò chuyện, học tập và khám phá thế giới.",
+      "-",
+      "Banner hình ảnh lifestyle, hạn chế sử dụng hình ảnh lớp học truyền thống."
+    ],
+    [
+      "Our Story",
+      "Brand Story",
+      "Câu chuyện phía sau Narra\nNarra được hình thành từ niềm tin rằng học một ngôn ngữ không chỉ là tích lũy kiến thức, mà còn là mở ra những cách mới để kết nối với thế giới và thể hiện chính mình. Với mong muốn thu hẹp khoảng cách giữa việc học ngôn ngữ và khả năng giao tiếp thực tế, Narra xây dựng một môi trường luyện tập linh hoạt cùng hệ thống AI Tutor đa dạng về cá tính và phong cách hội thoại, nơi mỗi người có thể chủ động thực hành, thoải mái khám phá và từng bước tự tin cất tiếng. \n\nÝ nghĩa tên gọi\nTên gọi Narra bắt nguồn từ “narrate”, nghĩa là kể chuyện. Narra tin rằng giá trị của việc học một ngôn ngữ không chỉ nằm ở vốn từ hay kiến thức ngữ pháp, mà còn ở khả năng sử dụng ngôn ngữ đó để chia sẻ suy nghĩ, kết nối với người khác và kể câu chuyện của chính mình.\n\nBiểu tượng nhận diện\nChữ “a” cuối trong wordmark Narra được cách điệu thành hình bong bóng thoại (speech bubble) với chiếc đuôi nhỏ, tượng trưng cho giọng nói, sự tương tác và tinh thần hội thoại. Đây cũng là hình ảnh gắn liền với mascot Narra, tạo nên dấu ấn nhận diện riêng và được duy trì nhất quán xuyên suốt các điểm chạm thương hiệu.\n\nTagline: Your voice, your story!\nMỗi người đều có một tiếng nói, một góc nhìn và một câu chuyện riêng. Narra tin rằng ngôn ngữ không nên là rào cản khiến những câu chuyện ấy chưa được kể. Với hệ thống AI Tutor đồng hành trên hành trình luyện tập, Narra mong muốn giúp mỗi người tự tin kết nối, tự do thể hiện bản thân và kể câu chuyện của chính mình.",
+      "-",
+      "Bố cục storytelling, kết hợp hình ảnh, đoạn văn và timeline nếu có các cột mốc thực tế.\nHình ảnh mascot Narry minh họa."
+    ],
+    [
+      "Mission & Vision",
+      "Vision",
+      "Tầm nhìn\nTrở thành người bạn đồng hành trên hành trình giao tiếp đa ngôn ngữ, hướng đến một thế giới nơi mỗi người đều có thể tự tin kết nối, học hỏi và thể hiện bản thân, không bị giới hạn bởi rào cản ngôn ngữ.",
+      "-",
+      "Có thể thiết kế thành một khối nội dung nổi bật, sử dụng typography lớn."
+    ],
+    [
+      null,
+      "Mission",
+      "Sứ mệnh\nMang đến trải nghiệm luyện tập giao tiếp linh hoạt, cá nhân hóa và dễ tiếp cận thông qua hệ thống AI Tutor đa dạng, giúp người học vượt qua rào cản khi giao tiếp, đưa kiến thức ngôn ngữ vào thực tế và tự tin diễn đạt điều mình muốn nói.",
+      "-",
+      "Đặt cạnh Vision trong layout 2 cột."
+    ],
+    [
+      "Learning Philosophy",
+      "Learning Philosophy 01",
+      "Practice makes progress - Càng luyện tập, càng tiến bộ. Ngôn ngữ trở thành năng lực giao tiếp thông qua quá trình thực hành. Mỗi cuộc trò chuyện là một cơ hội để vận dụng kiến thức, tích lũy trải nghiệm và từng bước tiến bộ.",
+      "-",
+      "Card triết lý học tập, minh họa hành trình luyện nói."
+    ],
+    [
+      null,
+      "Learning Philosophy 02",
+      "Your learning, your way - Học theo cách của bạn. Mỗi người có một mục tiêu, sở thích và nhịp độ học tập riêng. Narra tôn trọng sự khác biệt đó thông qua trải nghiệm luyện tập linh hoạt và hệ thống AI Tutor với những cá tính, phong cách tương tác đa dạng.",
+      "-",
+      "Card kết hợp hình ảnh Unit và Free Talk."
+    ],
+    [
+      null,
+      "Learning Philosophy 03",
+      "Confidence starts with expression - Tự tin bắt đầu từ việc dám cất tiếng. Narra tạo không gian để người học thoải mái thử sức, học hỏi từ những lỗi sai và từng bước tự tin diễn đạt suy nghĩ của mình.",
+      "-",
+      "Card có hình ảnh AI conversation."
+    ],
+    [
+      "Who Is Narra For?",
+      "Target Audience",
+      "Dành cho bất kỳ ai có điều muốn nói\nDù bạn đang học tập, phát triển sự nghiệp, khám phá thế giới hay đơn giản là muốn kết nối với nhiều người hơn, Narra đồng hành cùng bạn phát triển khả năng giao tiếp theo mục tiêu của riêng mình.",
+      "-",
+      "Hero phụ kết hợp hình ảnh các nhóm người dùng."
+    ],
+    [
+      null,
+      "Audience 01",
+      "Học sinh THPT (15-18 tuổi): Luyện nói phục vụ học tập, các chứng chỉ quốc tế như IELTS, TOEIC hoặc giao tiếp, phát triển nền tảng và chuẩn bị cho những mục tiêu sắp tới",
+      "-",
+      "Card học sinh THPT, nội dung phù hợp với học tập."
+    ],
+    [
+      null,
+      "Audience 02",
+      "Sinh viên (18-22 tuổi): Luyện giao tiếp, thuyết trình, phỏng vấn, học tập, du học và các cơ hội phát triển cá nhân",
+      "-",
+      "Card sinh viên, hình ảnh thuyết trình hoặc hoạt động ngoại khóa."
+    ],
+    [
+      null,
+      "Audience 03",
+      "Người trẻ đi làm: Cải thiện khả năng sử dụng tiếng Anh trong công việc và giao tiếp chuyên nghiệp",
+      "-",
+      "Card người trẻ đi làm."
+    ],
+    [
+      null,
+      "Audience 04",
+      "Người yêu thích khám phá: Khám phá ngôn ngữ, văn hóa, du lịch và mong muốn mở rộng khả năng kết nối trong cuộc sống, bất kể độ tuổi hay xuất phát điểm."
+    ],
+    [
+      "Closing Statement",
+      "Brand Closing",
+      "Your voice, your story!\nNarra đồng hành để bạn tự tin kể câu chuyện của chính mình.",
+      "KHÁM PHÁ GIẢI PHÁP HỌC TẬP",
+      "Banner kết thúc, sử dụng màu nhận diện và hình ảnh AI Tutor."
+    ],
+    [
+      "Footer",
+      "Footer",
+      "Footer global (xem tab Site map).",
+      "-",
+      "-"
+    ]
+  ],
+  "GIẢI PHÁP HỌC TẬP VỚI AI TUTOR": [
+    [
+      "03. GIẢI PHÁP HỌC TẬP - SOLUTIONS"
+    ],
+    [
+      "Mục tiêu: Giới thiệu hệ thống giải pháp luyện tập giao tiếp của Narra, làm nổi bật trải nghiệm đồng hành cùng AI Tutor và giúp người dùng chủ động khám phá các tính năng hỗ trợ quá trình luyện tập, phát triển kỹ năng và theo dõi tiến bộ theo nhu cầu cá nhân. Qua đó, thuyết phục người dùng lựa chọn và trải nghiệm Narra."
+    ],
+    [],
+    [
+      "Section",
+      "Thành phần",
+      "Nội dung",
+      "CTA",
+      "Định hướng hiển thị"
+    ],
+    [
+      "Navigation",
+      "Header",
+      "Header global (xem tab Site map). Đánh dấu menu Giải pháp học tập đang được chọn.",
+      "TẢI NARRA MIỄN PHÍ",
+      "Giữ nguyên header global."
+    ],
+    [
+      "Solutions Hero",
+      "Headline",
+      "Luyện tập theo cách của bạn, tiến bộ theo nhịp của bạn!",
+      "-",
+      "Headline lớn, thể hiện tinh thần cá nhân hóa - IN HOA GIÚP T NHÉ"
+    ],
+    [
+      "Solutions Hero",
+      "Description",
+      "Khám phá trải nghiệm luyện tập giao tiếp cùng hệ thống AI Tutor đa dạng của Narra. Từ học theo lộ trình, thực hành hội thoại, phát triển kỹ năng đến theo dõi tiến bộ, Narra đồng hành cùng bạn từng bước đưa kiến thức ngôn ngữ vào giao tiếp thực tế và tự tin thể hiện bản thân.",
+      "-",
+      "Đoạn giới thiệu ngắn, nhấn mạnh AI Tutor và hệ thống giải pháp học tập."
+    ],
+    [
+      "Solutions Hero",
+      "Visual",
+      "Hình ảnh Main AI Tutor kết hợp giao diện ứng dụng, minh họa những trải nghiệm luyện tập nổi bật của Narra.",
+      "-",
+      "Layout 2 cột: nội dung bên trái, Main AI Tutor và Product Mockup bên phải. Có thể sử dụng floating UI cards để thể hiện các tính năng."
+    ],
+    [
+      "Solutions Hero",
+      "Primary CTA",
+      "Bắt đầu hành trình luyện tập của bạn cùng Narra.",
+      "TẢI NARRA MIỄN PHÍ",
+      "Button chính, dẫn tới trang tải ứng dụng."
+    ],
+    [
+      "Solutions Hero",
+      "Secondary CTA",
+      "Khám phá những trải nghiệm luyện tập dành cho bạn.",
+      "KHÁM PHÁ TÍNH NĂNG",
+      "Scroll xuống section Khám phá Narra."
+    ],
+    [
+      "AI Tutor - Signature Experience - Đây là section trọng tâm của trang Solutions, giúp người dùng hiểu rõ hệ thống AI Tutor của Narra, sự khác biệt giữa các nhân vật và những trải nghiệm có thể nhận được khi luyện tập cùng AI Tutor"
+    ],
+    [
+      "AI Tutor",
+      "Section Label",
+      "GẶP GỠ AI TUTOR CỦA BẠN",
+      "-",
+      "Eyebrow phía trên headline."
+    ],
+    [
+      "AI Tutor",
+      "Headline",
+      "Mỗi Tutor một cá tính - Mỗi cuộc trò chuyện một trải nghiệm",
+      "-",
+      "Headline lớn, kết hợp visual hệ thống AI Tutor."
+    ],
+    [
+      "AI Tutor",
+      "Subheadline",
+      "-",
+      "-",
+      "Gộp vào headline, không dùng subheadline riêng."
+    ],
+    [
+      "AI Tutor",
+      "Description",
+      "Mỗi Tutor của Narra có một cá tính, một cách học và những câu chuyện riêng. Narra xây dựng hệ thống 4 AI Tutor với những cá tính và phong cách hội thoại đa dạng, mang đến cho người học những trải nghiệm đồng hành khác nhau. Từ những cuộc trò chuyện thường ngày đến các tình huống học tập và công việc, bạn có thể chủ động luyện tập, khám phá ý tưởng và tự tin thể hiện bản thân theo cách của mình.",
+      "-",
+      "Đoạn giới thiệu chung trước khi showcase nhân vật."
+    ],
+    [
+      "AI Tutor",
+      "Main Tutor",
+      "Giới thiệu AI Tutor đại diện của Narra là Avery, nhân vật mang tinh thần sáng tạo, cởi mở và truyền cảm hứng, đồng hành cùng người học khám phá tiếng nói của chính mình.",
+      "KHÁM PHÁ TUTOR",
+      "Main Tutor được ưu tiên về kích thước, vị trí và chuyển động. Có thể sử dụng full-body character hoặc half-body character kết hợp profile."
+    ],
+    [
+      "AI Tutor",
+      "Tutor Collection",
+      "Tìm người bạn trò chuyện hợp với bạn. Khám phá hệ thống AI Tutor với những cá tính, sở thích và phong cách tương tác riêng biệt.",
+      "-",
+      "Character carousel hoặc interactive character cards. Người dùng có thể chuyển đổi giữa các Tutor."
+    ],
+    [
+      "Nội dung giới thiệu từng AI Tutor\nPhần này vẫn thuộc Character Showcase, không cần tách thành sáu section trên website."
+    ],
+    [
+      "Section",
+      "Thành phần",
+      "Nội dung",
+      "CTA",
+      "Định hướng hiển thị"
+    ],
+    [
+      "AI Tutor",
+      "Avery - The Creative",
+      "Tìm cảm hứng trong mỗi cuộc trò chuyện. Một người đồng hành sáng tạo và cởi mở, khuyến khích bạn khám phá những ý tưởng mới, chia sẻ góc nhìn và tự do thể hiện cá tính qua mỗi cuộc trò chuyện.",
+      "TẢI NARRA MIỄN PHÍ ĐỂ GẶP GỠ ĐỘI NGŨ AI TUTOR",
+      "Main character, được ưu tiên hiển thị mặc định."
+    ],
+    [
+      "AI Tutor",
+      "Kai - The Adventurer",
+      "Dám bước ra khỏi những điều quen thuộc. Cùng khám phá thế giới qua những chủ đề mới, những nền văn hóa khác biệt và những tình huống giao tiếp thú vị.",
+      null,
+      "Character profile kết hợp visual mang tinh thần phiêu lưu, khám phá."
+    ],
+    [
+      "AI Tutor",
+      "Maya - The Connector",
+      "Kết nối qua từng cuộc trò chuyện. Một người đồng hành gần gũi và thấu hiểu, tạo cảm hứng để bạn thoải mái chia sẻ suy nghĩ, cảm xúc và tự tin kết nối với người khác.",
+      null,
+      "Character profile mang cảm giác thân thiện, approachable."
+    ],
+    [
+      "AI Tutor",
+      "Leo - The Mentor",
+      "Phát triển có định hướng. Một người đồng hành điềm tĩnh và giàu sự khích lệ, giúp bạn phát triển khả năng giao tiếp theo những mục tiêu rõ ràng.",
+      null,
+      "Character profile mang cảm giác trưởng thành, đáng tin cậy."
+    ],
+    [
+      "Explore Narra \nToàn bộ phần dưới đây nằm trong một container duy nhất. Mỗi tab tương ứng với một slide, người dùng có thể chủ động click hoặc vuốt trái/phải để khám phá thêm."
+    ],
+    [
+      "Explore Narra",
+      "Section Label",
+      "KHÁM PHÁ NARRA",
+      "-",
+      "Eyebrow phía trên headline."
+    ],
+    [
+      "Explore Narra",
+      "Headline",
+      "Mọi điều bạn cần để biến kiến thức thành lời nói.",
+      "-",
+      "Headline lớn, căn giữa."
+    ],
+    [
+      "Explore Narra",
+      "Description",
+      "Từ xây dựng nền tảng, thực hành hội thoại cùng AI Tutor đến phát triển từ vựng và theo dõi tiến bộ, Narra kết nối những trải nghiệm học tập trong một hành trình luyện tập của riêng bạn.",
+      "-",
+      "Mô tả ngắn phía trên container tính năng."
+    ],
+    [
+      "Explore Narra",
+      "Feature Navigation",
+      "Learn - Practice - Words - Progress",
+      "-",
+      "Thanh điều hướng ngang 4 tab, dùng icon và tên tab thống nhất với navigation trên app. Không đưa Profile vào showcase."
+    ],
+    [
+      "Explore Narra",
+      "Interactive Showcase",
+      "Khám phá các nhóm tính năng và trải nghiệm luyện tập tương ứng với từng tab trên ứng dụng Narra.",
+      "-",
+      "Một container chung dạng horizontal carousel. Nội dung và screenshot thay đổi khi người dùng chuyển tab."
+    ],
+    [
+      "Explore Narra",
+      "Tab Learn",
+      "Lộ trình học bài bản, linh hoạt theo trình độ\nHọc theo Unit, chủ đề và bậc 1-2-3, hội thoại cùng AI Tutor ngay trong bài học, đi từ giao tiếp cơ bản đến tình huống thực tế.",
+      "-",
+      "Screenshot tab Learn và màn hội thoại trong Unit."
+    ],
+    [
+      "Explore Narra",
+      "Tab Practice",
+      "Thực hành giao tiếp đa dạng, cá nhân hóa theo nhu cầu\nFree Talk, Roleplay, Discussion, Debate, Interview hoặc tự tạo tình huống, kèm gợi ý câu nói, phản hồi và tổng kết sau mỗi phiên.",
+      "-",
+      "Screenshot tab Practice. Đối chiếu danh sách mode và tính năng với bản app sau UAT trước khi lên web."
+    ],
+    [
+      "Explore Narra",
+      "Tab Words",
+      "Ghi nhớ từ vựng thông qua phản xạ nói\nXem nghĩa, lưu từ, ôn bằng Flashcards, luyện Shadowing và Say My Words theo lịch ôn tập.",
+      "-",
+      "Screenshot tab Words."
+    ],
+    [
+      "Explore Narra",
+      "Tab Progress",
+      "Theo dõi kết quả học tập chi tiết và trực quan\nTheo dõi kết quả học trực quan qua Learning Time, Conversations, Speaking Attempts, Speaking Score, Daily Goal và Streak.",
+      "-",
+      "Screenshot tab Progress."
+    ],
+    [
+      "Solutions Closing"
+    ],
+    [
+      "Solutions Closing",
+      "Section Label",
+      "CÂU CHUYỆN TIẾP THEO BẮT ĐẦU TỪ ĐÂY",
+      "-",
+      "Eyebrow phía trên headline."
+    ],
+    [
+      "Solutions Closing",
+      "Headline",
+      "Your voice, your story!",
+      "-",
+      "Sử dụng tagline chính thức để kết thúc mạch storytelling."
+    ],
+    [
+      "Solutions Closing",
+      "Description",
+      "Mỗi cuộc trò chuyện là một cơ hội để khám phá, kết nối và phát triển bản thân. Hãy bắt đầu hành trình luyện tập cùng Narra và tự tin kể câu chuyện của chính mình.",
+      "-",
+      "Đoạn mô tả ngắn, truyền cảm hứng."
+    ],
+    [
+      "Solutions Closing",
+      "Visual",
+      "Hệ thống AI Tutor đồng hành cùng người học trên hành trình khám phá ngôn ngữ và thể hiện bản thân.",
+      "-",
+      "Banner sử dụng Main Tutor hoặc dàn Tutor, kết hợp màu nhận diện thương hiệu."
+    ],
+    [
+      "Solutions Closing",
+      "Primary CTA",
+      "Bắt đầu hành trình luyện tập của bạn.",
+      "TẢI NARRA MIỄN PHÍ",
+      "Primary button."
+    ],
+    [
+      "Solutions Closing",
+      "Secondary CTA",
+      "Khám phá lựa chọn học tập phù hợp với nhu cầu của bạn.",
+      "XEM GÓI HỌC NARRA",
+      "Secondary button, dẫn tới tab Gói học Narra."
+    ],
+    [
+      "Footer"
+    ],
+    [
+      "Footer",
+      "Footer",
+      "Footer global (xem tab Site map).",
+      "-",
+      "-"
+    ]
+  ],
+  "GÓI HỌC NARRA": [
+    [
+      "04. GÓI HỌC NARRA - PRICING"
+    ],
+    [
+      "Mục tiêu: Giúp người dùng hiểu rõ quyền lợi của Narra Free và Narra Plus, khám phá những giá trị gia tăng khi nâng cấp và chủ động lựa chọn gói học phù hợp với nhu cầu, mục tiêu và khả năng chi trả. Đây là trang phục vụ trực tiếp mục tiêu chuyển đổi từ người dùng miễn phí sang người dùng trả phí."
+    ],
+    [],
+    [
+      "Section",
+      "Thành phần",
+      "Nội dung",
+      "CTA",
+      "Định hướng hiển thị"
+    ],
+    [
+      "Navigation",
+      "Header",
+      "Header global (xem tab Site map). Đánh dấu menu Gói học đang được chọn.",
+      "TẢI NARRA MIỄN PHÍ",
+      "Giữ nguyên header global."
+    ],
+    [
+      "Pricing Hero",
+      "Section Label",
+      "CHỌN GÓI HỌC CỦA BẠN",
+      "-",
+      "Eyebrow phía trên headline."
+    ],
+    [
+      "Pricing Hero",
+      "Headline",
+      "Lựa chọn cách đồng hành phù hợp với hành trình của bạn.",
+      "-",
+      "Headline lớn, căn giữa, thống nhất với tinh thần thương hiệu."
+    ],
+    [
+      "Pricing Hero",
+      "Description",
+      "Bắt đầu luyện tập miễn phí cùng Narra hoặc nâng cấp Narra Plus để mở rộng trải nghiệm hội thoại, khám phá thêm các công cụ phát triển kỹ năng và tự tin thể hiện bản thân theo cách của mình.",
+      "-",
+      "Mô tả ngắn, dẫn trực tiếp xuống Pricing Cards."
+    ],
+    [
+      "Pricing Hero",
+      "Visual",
+      "Hình ảnh AI Tutor đồng hành cùng người học, thể hiện tinh thần chủ động khám phá và phát triển bản thân.",
+      "-",
+      "Visual vừa phải, không chiếm quá nhiều diện tích. Ưu tiên để người dùng nhìn thấy bảng giá ngay khi truy cập trang."
+    ],
+    [
+      "Pricing Plans - Lựa chọn gói học"
+    ],
+    [
+      "Narra Free",
+      "Plan Name",
+      "Narra Free",
+      "-",
+      "Tên gói hiển thị rõ ràng."
+    ],
+    [
+      "Narra Free",
+      "Headline",
+      "Bắt đầu câu chuyện của bạn.",
+      "-",
+      "Thông điệp riêng của gói Free."
+    ],
+    [
+      "Narra Free",
+      "Description",
+      "Bắt đầu hành trình luyện tập cùng AI Tutor, xây dựng nền tảng giao tiếp và từng bước hình thành thói quen sử dụng ngôn ngữ mỗi ngày.",
+      "-",
+      "Mô tả ngắn về giá trị gói học."
+    ],
+    [
+      "Narra Free",
+      "Pricing",
+      "0 đ (Miễn phí).",
+      "-",
+      "Giá hiển thị nổi bật."
+    ],
+    [
+      "Narra Free",
+      "Key Benefits",
+      "Học theo lộ trình Unit bậc 1-2-3; hội thoại cùng AI Tutor trong Unit (tối đa 5 phút/ngày); nhận phản hồi ngữ pháp; luyện Shadowing; xem từ vựng, Say My Words và lịch ôn từ; theo dõi tiến độ, Daily Goal và Streak.",
+      "-",
+      "Checklist 5-6 quyền lợi nổi bật. Nguồn: file Quyền lợi Free & Plus."
+    ],
+    [
+      "Narra Free",
+      "CTA",
+      "Bắt đầu hành trình luyện tập cùng Narra.",
+      "BẮT ĐẦU MIỄN PHÍ",
+      "Secondary button. Dẫn đến link tải app (App Store/Google Play), web không có checkout."
+    ],
+    [
+      "Narra Plus",
+      "Plan Name",
+      "Narra Plus",
+      "-",
+      "Card được nhấn mạnh bằng màu nhận diện thương hiệu."
+    ],
+    [
+      "Narra Plus",
+      "Headline",
+      "Viết tiếp câu chuyện của bạn.",
+      "-",
+      "Thông điệp mở rộng từ gói Free."
+    ],
+    [
+      "Narra Plus",
+      "Description",
+      "Khám phá nhiều cách luyện tập hơn, chủ động thực hành những cuộc hội thoại theo nhu cầu cá nhân và phát triển khả năng giao tiếp với hệ thống công cụ nâng cao của Narra.",
+      "-",
+      "Mô tả giá trị nâng cấp."
+    ],
+    [
+      "Narra Plus",
+      "Billing Selector",
+      "1 tuần - 1 tháng - 1 năm.",
+      "-",
+      "Segmented control nằm trong card Plus. Giá thay đổi tương ứng khi chọn chu kỳ."
+    ],
+    [
+      "Narra Plus",
+      "Weekly Pricing",
+      "39.000 đ/tuần",
+      "-",
+      "Hiển thị khi chọn chu kỳ tuần."
+    ],
+    [
+      "Narra Plus",
+      "Monthly Pricing",
+      "119.000 đ/tháng",
+      "-",
+      "Hiển thị khi chọn chu kỳ tháng."
+    ],
+    [
+      "Narra Plus",
+      "Annual Pricing",
+      "999.000 đ/năm (Tương đương 83.250 đ/tháng)",
+      "-",
+      "Hiển thị khi chọn chu kỳ năm, ghi rõ tổng giá thanh toán."
+    ],
+    [
+      "Narra Plus",
+      "Saving Highlight",
+      "Tiết kiệm khoảng 30% so với mua gói tháng trong 12 tháng!",
+      "-",
+      "Highlight khi chọn chu kỳ năm. Chỉ áp dụng nếu mức giá được phê duyệt."
+    ],
+    [
+      "Narra Plus",
+      "Key Benefits",
+      "Tất cả quyền lợi của Narra Free, cùng với Free Talk, tự tạo cuộc trò chuyện, Roleplay, Discussion, Debate, Interview, phản hồi phát âm, Pronunciation, Writing Check, Flashcards và Saved Words.",
+      null,
+      "Checklist quyền lợi nâng cấp. Hạn mức hội thoại AI của Plus đang chờ chốt, không ghi \"không giới hạn\"."
+    ],
+    [
+      "Narra Plus",
+      "CTA",
+      "Mở rộng trải nghiệm luyện tập của bạn cùng Narra Plus",
+      "NÂNG CẤP NARRA PLUS",
+      "Primary button. Dẫn đến link tải app, người dùng nâng cấp và thanh toán trong app."
+    ],
+    [
+      "Pricing Plans",
+      "Pricing Note",
+      "Các chu kỳ thanh toán của Narra Plus có cùng quyền lợi tính năng, khác nhau về thời hạn sử dụng và mức giá. Nâng cấp và thanh toán trực tiếp trong ứng dụng Narra.",
+      "-",
+      "Chú thích dưới pricing cards."
+    ],
+    [
+      "Pricing Plans",
+      "Comparison Link",
+      "Khám phá chi tiết quyền lợi của từng gói học",
+      "SO SÁNH QUYỀN LỢI",
+      "Scroll xuống bảng Feature Comparison."
+    ],
+    [
+      "Why Narra Plus? - Giá trị khi nâng cấp"
+    ],
+    [
+      "Why Narra Plus",
+      "Section Label",
+      "ĐI XA HƠN CÙNG NARRA PLUS",
+      "-",
+      "Eyebrow phía trên headline."
+    ],
+    [
+      "Why Narra Plus",
+      "Headline",
+      "Thêm cách luyện tập. Thêm cơ hội phát triển.",
+      "-",
+      "Headline lớn, kết hợp visual AI Tutor."
+    ],
+    [
+      "Why Narra Plus",
+      "Benefit 01 - Speaking Freedom",
+      "Thoải mái nói điều bạn muốn: Free Talk và tự tạo cuộc trò chuyện",
+      "-",
+      "Dải 4 icon + 1 dòng ngắn, không lặp lại checklist trong card."
+    ],
+    [
+      "Why Narra Plus",
+      "Benefit 02 - Diverse Practice",
+      "Đa dạng tình huống: Roleplay, Discussion, Debate và Interview",
+      "-",
+      "Icon + 1 dòng."
+    ],
+    [
+      "Why Narra Plus",
+      "Benefit 03 - Skill Improvement",
+      "Biết rõ điều cần cải thiện: phản hồi phát âm, Pronunciation và Writing Check",
+      "-",
+      "Icon + 1 dòng."
+    ],
+    [
+      "Why Narra Plus",
+      "Benefit 04 - Vocabulary Development",
+      "Biến từ mới thành từ của bạn: Saved Words và Flashcards",
+      "-",
+      "Icon + 1 dòng."
+    ],
+    [
+      "Why Narra Plus",
+      "CTA",
+      "Khám phá thêm những cơ hội luyện tập cùng Narra Plus.",
+      "NÂNG CẤP NARRA PLUS",
+      "Một CTA chung cuối section. Dẫn đến link tải app."
+    ],
+    [
+      "Compare Plans - So sánh quyền lợi"
+    ],
+    [
+      "Section",
+      "Thành phần",
+      "Nội dung",
+      "CTA",
+      "Định hướng hiển thị"
+    ],
+    [
+      "Compare Plans",
+      "Headline",
+      "So sánh quyền lợi các gói",
+      "-",
+      "Headline căn giữa."
+    ],
+    [
+      "Compare Plans",
+      "Learning Path",
+      "So sánh quyền lợi học theo Unit bậc 1-2-3 và hội thoại cùng AI Tutor trong Unit.",
+      "-",
+      "Nhóm tính năng Lộ trình & học tập."
+    ],
+    [
+      "Compare Plans",
+      "Conversation Practice",
+      "So sánh quyền lợi Free Talk, Roleplay, tự tạo cuộc trò chuyện, Discussion, Debate và Interview.",
+      "-",
+      "Nhóm tính năng Thực hành hội thoại."
+    ],
+    [
+      "Compare Plans",
+      "Skill Development & Feedback",
+      "So sánh quyền lợi phản hồi ngữ pháp, Shadowing, phản hồi phát âm, Pronunciation và Writing Check.",
+      "-",
+      "Nhóm tính năng Phát triển kỹ năng & phản hồi."
+    ],
+    [
+      "Compare Plans",
+      "Vocabulary Learning",
+      "So sánh quyền lợi xem từ vựng, Flashcards, Saved Words, Say My Words và Start Review.",
+      "-",
+      "Nhóm tính năng Phát triển từ vựng."
+    ],
+    [
+      "Compare Plans",
+      "Progress & Learning Habits",
+      "So sánh quyền lợi theo dõi tiến độ, Daily Goal và Streak.",
+      "-",
+      "Nhóm tính năng Tiến độ & thói quen học tập."
+    ],
+    [
+      "Compare Plans",
+      "Feature Matrix",
+      "Hiển thị đầy đủ quyền lợi của Narra Free và Narra Plus theo bảng quyền lợi ở cuối tab này (nguồn: file Quyền lợi Free & Plus).",
+      "-",
+      "Bảng gồm 3 cột: Quyền lợi, Free và Plus. Dùng dấu tích, dấu gạch ngang hoặc thông tin hạn mức cụ thể."
+    ],
+    [
+      "Compare Plans",
+      "Usage Note",
+      "Quyền lợi và phạm vi sử dụng được áp dụng theo chính sách của từng gói tại thời điểm đăng ký.",
+      "-",
+      "Chú thích dưới bảng."
+    ],
+    [
+      "Compare Plans",
+      "Free CTA",
+      "Bắt đầu trải nghiệm với các quyền lợi miễn phí.",
+      "BẮT ĐẦU MIỄN PHÍ",
+      "Button dưới cột Free. Dẫn đến link tải app."
+    ],
+    [
+      "Compare Plans",
+      "Plus CTA",
+      "Mở rộng trải nghiệm luyện tập cùng Narra Plus.",
+      "NÂNG CẤP NARRA PLUS",
+      "Primary button dưới cột Plus. Dẫn đến link tải app, thanh toán trong app."
+    ],
+    [
+      "Pricing FAQ - Câu hỏi thường gặp"
+    ],
+    [
+      "Pricing FAQ",
+      "Headline",
+      "Câu hỏi về gói học và thanh toán",
+      "-",
+      "Headline căn giữa."
+    ],
+    [
+      "Pricing FAQ",
+      "Description",
+      "Những điều bạn cần biết về nâng cấp, gia hạn và thanh toán. Câu hỏi tổng quan về Narra nằm ở trang Hỗ trợ nhé.",
+      "-",
+      "Mô tả ngắn."
+    ],
+    [
+      "Pricing FAQ",
+      "FAQ 01",
+      "Các gói Plus tuần, tháng và năm có khác nhau về quyền lợi không?\n\nTất cả các gói Narra Plus đều có quyền lợi và tính năng học tập như nhau, chỉ khác nhau về thời hạn sử dụng và mức giá. Bạn có thể lựa chọn gói học phù hợp với nhu cầu và kế hoạch học tập của mình.",
+      "-",
+      "Accordion. Dòng đầu là câu hỏi, đoạn dưới là câu trả lời hiện ra khi mở."
+    ],
+    [
+      "Pricing FAQ",
+      "FAQ 02",
+      "Tôi có thể nâng cấp lên Narra Plus bằng cách nào?\n\nBạn có thể nâng cấp trực tiếp trên ứng dụng Narra bằng cách truy cập mục Narra Plus, lựa chọn gói học phù hợp và hoàn tất thanh toán theo hướng dẫn.",
+      "-",
+      "Accordion. Dòng đầu là câu hỏi, đoạn dưới là câu trả lời hiện ra khi mở."
+    ],
+    [
+      "Pricing FAQ",
+      "FAQ 03",
+      "Gói học của tôi có tự động gia hạn không?\n\nCác gói đăng ký định kỳ Narra Plus sẽ tự động gia hạn khi kết thúc chu kỳ sử dụng, trừ khi bạn chủ động hủy gia hạn trước thời điểm thanh toán tiếp theo.",
+      "-",
+      "Accordion. Dòng đầu là câu hỏi, đoạn dưới là câu trả lời hiện ra khi mở."
+    ],
+    [
+      "Pricing FAQ",
+      "FAQ 04",
+      "Tôi có thể hủy gia hạn hoặc thay đổi gói học không?\n\nBạn có thể quản lý, thay đổi gói học hoặc hủy gia hạn trong mục quản lý đăng ký trên nền tảng đã thực hiện thanh toán. Sau khi hủy gia hạn, bạn vẫn có thể sử dụng các quyền lợi của Narra Plus đến hết thời hạn đã thanh toán.",
+      "-",
+      "Accordion. Dòng đầu là câu hỏi, đoạn dưới là câu trả lời hiện ra khi mở."
+    ],
+    [
+      "Pricing FAQ",
+      "FAQ 05",
+      "Nếu thanh toán không thành công, tôi cần làm gì?\n\nBạn vui lòng kiểm tra lại phương thức thanh toán, số dư tài khoản và kết nối Internet trước khi thực hiện lại giao dịch. Nếu đã bị trừ tiền nhưng chưa được kích hoạt gói học hoặc vẫn gặp vấn đề khi thanh toán, vui lòng liên hệ đội ngũ hỗ trợ Narra qua email support.narra@ican.vn để được hỗ trợ.",
+      "-",
+      "Accordion. Dòng đầu là câu hỏi, đoạn dưới là câu trả lời hiện ra khi mở."
+    ],
+    [
+      "Pricing FAQ",
+      "Support CTA",
+      "Bạn vẫn còn câu hỏi? Khám phá thêm thông tin hoặc liên hệ với đội ngũ Narra.",
+      "XEM TẤT CẢ CÂU HỎI",
+      "Dẫn sang tab FAQ chung"
+    ],
+    [
+      "Pricing Closing & Footer"
+    ],
+    [
+      "Section",
+      "Thành phần",
+      "Nội dung",
+      "CTA",
+      "Định hướng hiển thị"
+    ],
+    [
+      "Pricing Closing",
+      "Section Label",
+      "SẴN SÀNG KỂ CÂU CHUYỆN CỦA BẠN, BẰNG NGÔN NGỮ BẠN MUỐN?",
+      "-",
+      "Eyebrow phía trên headline."
+    ],
+    [
+      "Pricing Closing",
+      "Headline",
+      "Your voice, your story!",
+      "-",
+      "Headline lớn kết hợp visual AI Tutor."
+    ],
+    [
+      "Pricing Closing",
+      "Description",
+      "Mỗi câu chuyện đều bắt đầu từ một lần cất tiếng nói.",
+      "-",
+      "Đoạn mô tả ngắn, truyền cảm hứng."
+    ],
+    [
+      "Pricing Closing",
+      "Visual",
+      "Main AI Tutor hoặc hệ thống AI Tutor với biểu cảm chào đón và khích lệ người học.",
+      "-",
+      "Banner sử dụng màu nhận diện thương hiệu."
+    ],
+    [
+      "Pricing Closing",
+      "Primary CTA",
+      "Bắt đầu hành trình luyện tập của bạn cùng Narra.",
+      "TẢI NARRA MIỄN PHÍ",
+      "Primary button."
+    ],
+    [
+      "Pricing Closing",
+      "Secondary CTA",
+      "Mở rộng trải nghiệm luyện tập cùng Narra Plus.",
+      "KHÁM PHÁ NARRA PLUS",
+      "Scroll về Pricing Cards."
+    ],
+    [
+      "Footer"
+    ],
+    [
+      "Footer",
+      "Footer",
+      "Footer global (xem tab Site map).",
+      "-",
+      "-"
+    ],
+    [],
+    [
+      "NARRA | QUYỀN LỢI FREE & PLUS"
+    ],
+    [
+      "GIÁ BÁN",
+      "FREE",
+      "PLUS",
+      "GHI CHÚ"
+    ],
+    [
+      "Miễn phí",
+      "0 đ",
+      "0 đ",
+      "Free có thể sử dụng hằng ngày"
+    ],
+    [
+      "Plus 1 tuần",
+      null,
+      "39.000 đ",
+      "Một kỳ thanh toán của Plus"
+    ],
+    [
+      "Plus 1 tháng",
+      null,
+      "119.000 đ",
+      "Cùng quyền lợi Plus; thời gian sử dụng theo kỳ mua"
+    ],
+    [
+      "Plus 1 năm",
+      null,
+      "999.000 đ",
+      "Thanh toán một lần cho kỳ năm"
+    ],
+    [
+      "QUYỀN LỢI TÍNH NĂNG",
+      "FREE",
+      "PLUS",
+      "HẠN MỨC / PHẠM VI"
+    ],
+    [
+      "Học theo Unit, bậc 1-2-3",
+      "✓",
+      "✓"
+    ],
+    [
+      "Trò chuyện AI Tutor trong Unit",
+      "✓",
+      "✓"
+    ],
+    [
+      "Feedback ngữ pháp",
+      "✓",
+      "✓"
+    ],
+    [
+      "Xem từ vựng / nghĩa của từ",
+      "✓",
+      "✓"
+    ],
+    [
+      "Shadowing: nghe và nói theo",
+      "✓",
+      "✓"
+    ],
+    [
+      "Feedback phát âm",
+      "✕",
+      "✓"
+    ],
+    [
+      "Free Talk: trò chuyện tự do",
+      "✕",
+      "✓"
+    ],
+    [
+      "Roleplay: nhập vai tình huống",
+      "✕",
+      "✓"
+    ],
+    [
+      "Tự tạo trò chuyện",
+      "✕",
+      "✓"
+    ],
+    [
+      "Discussion: thảo luận",
+      "✕",
+      "✓"
+    ],
+    [
+      "Debate: tranh luận",
+      "✕",
+      "✓"
+    ],
+    [
+      "Interview: luyện phỏng vấn",
+      "✕",
+      "✓"
+    ],
+    [
+      "Flashcards: ôn bằng thẻ từ",
+      "✕",
+      "✓"
+    ],
+    [
+      "Writing Check: nhận góp ý bài viết",
+      "✕",
+      "✓"
+    ],
+    [
+      "Pronunciation: luyện phát âm riêng",
+      "✕",
+      "✓"
+    ],
+    [
+      "Lưu từ vào Saved Words",
+      "✕",
+      "✓"
+    ],
+    [
+      "Say My Words: luyện nói với từ",
+      "✓",
+      "✓"
+    ],
+    [
+      "Start Review / lịch ôn từ",
+      "✓",
+      "✓"
+    ],
+    [
+      "Theo dõi tiến độ / Daily Goal / Streak",
+      "✓",
+      "✓"
+    ],
+    [
+      "Hạn mức hội thoại AI",
+      "5 phút/ngày, reset mỗi ngày (luồng Unit)",
+      "Chờ chốt hạn mức",
+      "Không ghi \"không giới hạn\" trên website khi chưa chốt quota Plus"
+    ]
+  ],
+  "HỖ TRỢ & FAQ": [
+    [
+      "05. HỖ TRỢ - SUPPORT & FAQ"
+    ],
+    [
+      "Mục tiêu:  Xây dựng trung tâm hỗ trợ tập trung, giúp người dùng dễ dàng tìm kiếm thông tin, hiểu rõ sản phẩm, khám phá hướng dẫn sử dụng và giải quyết những vấn đề phát sinh trong quá trình trải nghiệm Narra. Đồng thời, giảm rào cản trước khi đăng ký, nâng cấp gói học và hỗ trợ duy trì trải nghiệm của người dùng trong suốt hành trình luyện tập."
+    ],
+    [],
+    [
+      "Section",
+      "Thành phần",
+      "Nội dung",
+      "CTA",
+      "Định hướng hiển thị"
+    ],
+    [
+      "Navigation & Support Hero"
+    ],
+    [
+      "Section",
+      "Thành phần",
+      "Nội dung",
+      "CTA",
+      "Định hướng hiển thị"
+    ],
+    [
+      "Navigation",
+      "Header",
+      "Header global (xem tab Site map). Đánh dấu menu Hỗ trợ đang được chọn.",
+      "TẢI NARRA MIỄN PHÍ",
+      "Giữ nguyên header global."
+    ],
+    [
+      "Support Hero",
+      "Section Label",
+      "TRUNG TÂM HỖ TRỢ NARRA",
+      "-",
+      "Eyebrow phía trên headline."
+    ],
+    [
+      "Support Hero",
+      "Headline",
+      "Narra ở đây để giúp bạn.",
+      "-",
+      "Headline lớn, thân thiện, thể hiện tinh thần đồng hành của Narra."
+    ],
+    [
+      "Support Hero",
+      "Subheadline",
+      "Mỗi hành trình đều có những câu hỏi. Narra luôn sẵn sàng đồng hành cùng bạn.",
+      "-",
+      "Đặt dưới headline."
+    ],
+    [
+      "Support Hero",
+      "Description",
+      "Tìm câu trả lời, khám phá hướng dẫn sử dụng hoặc kết nối với đội ngũ Narra để được hỗ trợ trong suốt hành trình luyện tập của bạn.",
+      "-",
+      "Mô tả ngắn, tập trung vào nhu cầu hỗ trợ."
+    ],
+    [
+      "Support Hero",
+      "Search Bar",
+      "Bạn cần Narra hỗ trợ điều gì?",
+      "TÌM KIẾM",
+      "Thanh tìm kiếm lớn, đặt tại vị trí trung tâm của Hero. Hỗ trợ tìm kiếm theo từ khóa và câu hỏi."
+    ],
+    [
+      "Support Hero",
+      "Suggested Keywords",
+      "AI Tutor, Bắt đầu luyện nói, Narra Plus, Thanh toán, Tài khoản",
+      "-",
+      "Các từ khóa gợi ý dạng clickable chips bên dưới thanh tìm kiếm."
+    ],
+    [
+      "Support Hero",
+      "Visual",
+      "Hình ảnh Main AI Tutor hoặc mascot Narra với biểu cảm lắng nghe, thân thiện và sẵn sàng hỗ trợ.",
+      "-",
+      "Visual bổ trợ, không lấn át thanh tìm kiếm. Có thể sử dụng mascot tại đây để tăng tính gần gũi."
+    ],
+    [
+      "Frequently Asked Questions - Câu hỏi thường gặp"
+    ],
+    [
+      "Frequently Asked Questions",
+      "Section Label",
+      "CÂU HỎI THƯỜNG GẶP",
+      "-",
+      "Eyebrow phía trên headline."
+    ],
+    [
+      "Frequently Asked Questions",
+      "Description",
+      "Khám phá câu trả lời cho những thắc mắc thường gặp về Narra và hành trình luyện tập của bạn.",
+      "-",
+      "Mô tả ngắn."
+    ],
+    [
+      "Frequently Asked Questions",
+      "Category Filter",
+      "Tất cả, Bắt đầu sử dụng, Tài khoản, Tính năng & AI Tutor, Gói học, Thanh toán, Hỗ trợ kỹ thuật.",
+      "-",
+      "Filter chips hoặc horizontal tabs. Dùng chung bộ 6 nhóm với Help Center và Site map."
+    ],
+    [
+      "Frequently Asked Questions",
+      "FAQ 01",
+      "Narra là gì?\n\nNarra là ứng dụng luyện tập giao tiếp của Galaxy Education. Bạn có thể học theo lộ trình bài bản hoặc chủ động luyện nói cùng AI Tutor theo chủ đề và tình huống mình cần, từ đó từng bước tự tin sử dụng ngôn ngữ trong học tập, công việc và cuộc sống. Hiện tại, Narra hỗ trợ luyện tập giao tiếp tiếng Anh.",
+      "-",
+      "Accordion. Dòng đầu là câu hỏi, đoạn dưới là câu trả lời hiện ra khi mở."
+    ],
+    [
+      "Frequently Asked Questions",
+      "FAQ 02",
+      "Narra phù hợp với những ai?\n\nNarra dành cho bất kỳ ai muốn tự tin hơn khi giao tiếp, dù bạn là học sinh, sinh viên, người đi làm hay học ngôn ngữ vì sở thích. Bạn có thể lựa chọn chủ đề, tình huống và thời gian luyện tập phù hợp với mục tiêu của riêng mình.",
+      "-",
+      "Accordion. Dòng đầu là câu hỏi, đoạn dưới là câu trả lời hiện ra khi mở."
+    ],
+    [
+      "Frequently Asked Questions",
+      "FAQ 03",
+      "Tôi mới bắt đầu học tiếng Anh, tôi có thể sử dụng Narra không?\n\nCó. Khi bắt đầu, Narra sẽ tìm hiểu trình độ và mục tiêu của bạn để gợi ý lộ trình phù hợp. Lộ trình học được chia thành 3 bậc, đi từ giao tiếp cơ bản đến các tình huống thực tế, giúp bạn bắt đầu từ mức phù hợp và tiến bộ từng bước.",
+      "-",
+      "Accordion. Dòng đầu là câu hỏi, đoạn dưới là câu trả lời hiện ra khi mở."
+    ],
+    [
+      "Frequently Asked Questions",
+      "FAQ 04",
+      "AI Tutor của Narra hoạt động như thế nào?\n\nAI Tutor là người bạn đồng hành trong mỗi cuộc hội thoại. Bạn trò chuyện với AI Tutor bằng giọng nói theo bài học hoặc chủ đề đã chọn, AI Tutor phản hồi để cuộc trò chuyện diễn ra tự nhiên và đưa ra nhận xét giúp bạn cải thiện cách diễn đạt. Sau mỗi phiên, bạn có thể xem lại kết quả luyện tập của mình.",
+      "-",
+      "Accordion. Dòng đầu là câu hỏi, đoạn dưới là câu trả lời hiện ra khi mở."
+    ],
+    [
+      "Frequently Asked Questions",
+      "FAQ 05",
+      "Tôi có thể lựa chọn AI Tutor của riêng mình không?\n\nCó. Narra hiện có 4 AI Tutor: Avery, Kai, Maya và Leo. Avery sẽ đồng hành cùng bạn trong những bước đầu tiên, sau đó bạn có thể đổi sang AI Tutor mà mình cảm thấy phù hợp nhất bất cứ lúc nào.",
+      "-",
+      "Accordion. Dòng đầu là câu hỏi, đoạn dưới là câu trả lời hiện ra khi mở."
+    ],
+    [
+      "Frequently Asked Questions",
+      "FAQ 06",
+      "Narra có giúp tôi nhận diện và sửa lỗi sai khi nói không?\n\nCó. Trong quá trình luyện tập, Narra đưa ra nhận xét về ngữ pháp và gợi ý cách diễn đạt phù hợp hơn để bạn điều chỉnh. Với Narra Plus, bạn nhận thêm phản hồi về phát âm để biết rõ mình cần cải thiện ở đâu.",
+      "-",
+      "Accordion. Dòng đầu là câu hỏi, đoạn dưới là câu trả lời hiện ra khi mở."
+    ],
+    [
+      "Frequently Asked Questions",
+      "FAQ 07",
+      "Tôi có thể sử dụng Narra miễn phí không?\n\nCó. Với Narra Free, bạn có thể học theo lộ trình Unit bậc 1-2-3, hội thoại cùng AI Tutor trong Unit (tối đa 5 phút/ngày), nhận phản hồi ngữ pháp, luyện Shadowing, ôn tập từ vựng và theo dõi tiến độ học tập.",
+      "-",
+      "Accordion. Dòng đầu là câu hỏi, đoạn dưới là câu trả lời hiện ra khi mở."
+    ],
+    [
+      "Frequently Asked Questions",
+      "FAQ 08",
+      "Narra Free và Narra Plus khác nhau như thế nào?\n\nNarra Plus bao gồm toàn bộ quyền lợi của Narra Free, đồng thời mở thêm các hình thức luyện tập Free Talk, tự tạo cuộc trò chuyện, Roleplay, Discussion, Debate, Interview, cùng phản hồi phát âm, Pronunciation, Writing Check, Flashcards và Saved Words. Bạn có thể xem bảng so sánh chi tiết tại trang Gói học.",
+      "SO SÁNH QUYỀN LỢI",
+      "Accordion, internal link đến Pricing. Dòng đầu là câu hỏi, đoạn dưới là câu trả lời hiện ra khi mở."
+    ],
+    [
+      "Frequently Asked Questions",
+      "FAQ 09",
+      "Tôi có thể liên hệ với Narra bằng cách nào?\n\nBạn có thể gửi email đến support.narra@ican.vn, nhắn tin qua fanpage Facebook chính thức của Narra hoặc gửi yêu cầu qua form liên hệ ngay bên dưới. Với đề xuất hợp tác, vui lòng gửi về partner.narra@ican.vn.",
+      "LIÊN HỆ HỖ TRỢ",
+      "Accordion, scroll đến Contact Support. Dòng đầu là câu hỏi, đoạn dưới là câu trả lời hiện ra khi mở."
+    ],
+    [
+      "Frequently Asked Questions",
+      "More Questions",
+      "Chưa tìm thấy câu trả lời bạn cần? Khám phá thêm các chủ đề tại trung tâm hỗ trợ Narra.",
+      "KHÁM PHÁ TRUNG TÂM HỖ TRỢ",
+      "Scroll về Help Center hoặc dẫn đến danh sách bài viết."
+    ],
+    [
+      "Help Center - Khám phá các chủ đề hỗ trợ"
+    ],
+    [
+      "Help Center",
+      "Section Label",
+      "KHÁM PHÁ TRUNG TÂM HỖ TRỢ",
+      "-",
+      "Eyebrow phía trên headline."
+    ],
+    [
+      "Help Center",
+      "Headline",
+      "Narra có thể giúp gì cho bạn?",
+      "-",
+      "Headline căn giữa."
+    ],
+    [
+      "Help Center",
+      "Description",
+      "Khám phá các chủ đề hỗ trợ và tìm hướng dẫn phù hợp với nhu cầu của bạn.",
+      "-",
+      "Mô tả ngắn."
+    ],
+    [
+      "Help Center",
+      "Category 01 - Getting Started",
+      "Bắt đầu sử dụng. Tìm hiểu cách tải ứng dụng, tạo tài khoản, thiết lập trải nghiệm và bắt đầu luyện tập.",
+      "XEM HƯỚNG DẪN",
+      "Category card với icon onboarding."
+    ],
+    [
+      "Help Center",
+      "Category 02 - Your Account",
+      "Tài khoản. Quản lý thông tin cá nhân, đăng nhập, bảo mật và các thiết lập tài khoản.",
+      "XEM HƯỚNG DẪN",
+      "Category card với icon tài khoản."
+    ],
+    [
+      "Help Center",
+      "Category 03 - Using Narra",
+      "Tính năng & AI Tutor. Tìm hiểu cách luyện tập cùng AI Tutor và sử dụng các công cụ hỗ trợ học tập của Narra.",
+      "KHÁM PHÁ HƯỚNG DẪN",
+      "Category card với icon hội thoại hoặc AI Tutor."
+    ],
+    [
+      "Help Center",
+      "Category 04 - Plans & Subscription",
+      "Gói học. Tìm hiểu cách nâng cấp, gia hạn và quản lý gói học của bạn.",
+      "XEM HƯỚNG DẪN",
+      "Category card với icon subscription."
+    ],
+    [
+      "Help Center",
+      "Category 05 - Billing & Payment",
+      "Thanh toán. Tìm hiểu các phương thức thanh toán, quản lý giao dịch và xử lý vấn đề liên quan đến thanh toán.",
+      "XEM HƯỚNG DẪN",
+      "Category card với icon thanh toán."
+    ],
+    [
+      "Help Center",
+      "Category 06 - Technical Support",
+      "Hỗ trợ kỹ thuật. Tìm hướng dẫn xử lý những vấn đề liên quan đến ứng dụng, thiết bị, âm thanh và kết nối.",
+      "XEM HƯỚNG DẪN",
+      "Category card với icon kỹ thuật."
+    ],
+    [
+      "Help Center",
+      "Category Navigation",
+      "Hiển thị danh sách bài hướng dẫn tương ứng với chủ đề người dùng lựa chọn.",
+      "-",
+      "Desktop: grid 3x2. Mobile: grid 2x3. Khi chọn category, dẫn đến trang danh sách bài viết hoặc mở nội dung tương ứng."
+    ],
+    [
+      "Getting Started - Bắt đầu sử dụng"
+    ],
+    [
+      "Getting Started",
+      "Introduction",
+      "Bắt đầu sử dụng. Mọi điều bạn cần biết để bắt đầu hành trình luyện tập cùng Narra.",
+      "-",
+      "Tiêu đề trang danh mục."
+    ],
+    [
+      "Getting Started",
+      "Article 01",
+      "Narra hiện hỗ trợ luyện tập những ngôn ngữ nào?\n\nHiện tại, Narra hỗ trợ luyện tập giao tiếp tiếng Anh. Narra đang tiếp tục phát triển để mở rộng sang các ngôn ngữ khác trong thời gian tới.",
+      "ĐỌC HƯỚNG DẪN",
+      "Cập nhật theo ngôn ngữ thực tế được hỗ trợ."
+    ],
+    [
+      "Getting Started",
+      "Article 02",
+      "Cách tải và cài đặt ứng dụng Narra.\n\nNarra có trên App Store (iOS) và Google Play (Android). Bạn tìm \"Narra\" trên cửa hàng ứng dụng hoặc bấm nút TẢI NARRA MIỄN PHÍ trên website, sau đó cài đặt và mở ứng dụng để bắt đầu.",
+      "ĐỌC HƯỚNG DẪN",
+      "Hướng dẫn theo hệ điều hành và link tải chính thức."
+    ],
+    [
+      "Getting Started",
+      "Article 03",
+      "Cách tạo tài khoản và đăng nhập Narra.\n\nSau khi mở ứng dụng, bạn chọn phương thức đăng ký và làm theo hướng dẫn trên màn hình để tạo tài khoản. Ở những lần sau, bạn đăng nhập bằng đúng phương thức đã dùng khi đăng ký để giữ nguyên tiến độ học tập.",
+      "TẢI NARRA",
+      "Screenshot luồng đăng ký, đăng nhập. Ghi đúng các phương thức đăng nhập thực tế."
+    ],
+    [
+      "Getting Started",
+      "Article 04",
+      "Cách thiết lập trình độ và mục tiêu luyện tập ban đầu.\n\nỞ lần đầu sử dụng, bạn trả lời vài câu hỏi ngắn về trình độ, mục tiêu và sở thích. Sau đó, bạn trò chuyện ngắn cùng Avery để Narra hiểu khả năng giao tiếp hiện tại của bạn và gợi ý lộ trình học phù hợp.",
+      "ĐỌC HƯỚNG DẪN",
+      "Screenshot onboarding. Đối chiếu flow onboarding mới nhất."
+    ],
+    [
+      "Getting Started",
+      "Article 05",
+      "Cách bắt đầu bài học và cuộc hội thoại đầu tiên.\n\nVào tab Learn, chọn Unit được gợi ý hoặc Unit bạn muốn học rồi bấm bắt đầu. Trong bài học, bạn trò chuyện cùng AI Tutor bằng giọng nói theo chủ đề của Unit. Khi kết thúc, bạn có thể xem nhận xét và tiếp tục bài tiếp theo.",
+      "ĐỌC HƯỚNG DẪN",
+      "Hướng dẫn step-by-step từ Learn đến hội thoại trong Unit."
+    ],
+    [
+      "Getting Started",
+      "Article 06",
+      "Làm thế nào để xây dựng thói quen luyện tập cùng Narra?\n\nBạn có thể đặt Daily Goal phù hợp với thời gian của mình và duy trì Streak bằng cách luyện tập mỗi ngày. Những phiên luyện tập ngắn nhưng đều đặn sẽ giúp bạn duy trì thói quen dễ dàng hơn so với học dồn.",
+      "ĐỌC HƯỚNG DẪN",
+      "Giới thiệu Daily Goal, Streak và cách duy trì luyện tập."
+    ],
+    [
+      "Your Account - Tài khoản"
+    ],
+    [
+      "Your Account",
+      "Introduction",
+      "Tài khoản. Quản lý tài khoản và cá nhân hóa trải nghiệm luyện tập của bạn.",
+      "-",
+      "Tiêu đề trang danh mục."
+    ],
+    [
+      "Your Account",
+      "Article 01",
+      "Cách xem và cập nhật thông tin cá nhân.\n\nVào tab Profile để xem thông tin cá nhân của bạn. Chọn chỉnh sửa để cập nhật thông tin, sau đó lưu lại.",
+      "ĐỌC HƯỚNG DẪN",
+      "Screenshot Profile."
+    ],
+    [
+      "Your Account",
+      "Article 02",
+      "Cách thay đổi hoặc đặt lại mật khẩu.\n\nNếu đăng ký bằng email và mật khẩu, bạn có thể đổi mật khẩu trong phần cài đặt tài khoản ở tab Profile. Nếu quên mật khẩu, chọn Quên mật khẩu ở màn hình đăng nhập và làm theo hướng dẫn được gửi về email của bạn.",
+      "ĐỌC HƯỚNG DẪN",
+      "Hướng dẫn theo phương thức xác thực thực tế. Cần xác nhận app có đăng nhập bằng mật khẩu không."
+    ],
+    [
+      "Your Account",
+      "Article 03",
+      "Tôi không thể đăng nhập vào tài khoản Narra. Tôi cần làm gì?\n\nBạn hãy kiểm tra kết nối Internet, đảm bảo đang dùng đúng phương thức đăng nhập đã đăng ký và cập nhật Narra lên phiên bản mới nhất. Nếu quên mật khẩu, bạn có thể đặt lại ngay tại màn hình đăng nhập. Nếu vẫn chưa đăng nhập được, vui lòng gửi email đến support.narra@ican.vn kèm email tài khoản và ảnh chụp màn hình lỗi.",
+      "ĐỌC HƯỚNG DẪN",
+      "Hướng dẫn theo phương thức xác thực thực tế."
+    ],
+    [
+      "Your Account",
+      "Article 04",
+      "Cách thay đổi trình độ và mục tiêu luyện tập.\n\nVào tab Profile, chọn phần thiết lập học tập để cập nhật trình độ và mục tiêu luyện tập của bạn.",
+      "ĐỌC HƯỚNG DẪN",
+      "Screenshot Learning Settings."
+    ],
+    [
+      "Your Account",
+      "Article 05",
+      "Cách quản lý thông báo và nhắc nhở luyện tập.\n\nBạn có thể bật hoặc tắt nhắc nhở luyện tập trong phần cài đặt thông báo ở tab Profile. Nếu không nhận được thông báo, hãy kiểm tra quyền thông báo của Narra trong phần cài đặt của điện thoại.",
+      "ĐỌC HƯỚNG DẪN",
+      "Screenshot Notification Settings nếu có."
+    ],
+    [
+      "Your Account",
+      "Article 06",
+      "Tôi có thể sử dụng tài khoản Narra trên nhiều thiết bị không?\n\nCó. Bạn chỉ cần đăng nhập cùng một tài khoản trên thiết bị khác, tiến độ học tập của bạn sẽ được giữ nguyên.",
+      "ĐỌC HƯỚNG DẪN",
+      "Giải thích chính sách thiết bị và đồng bộ dữ liệu. Cần Product xác nhận."
+    ],
+    [
+      "Your Account",
+      "Article 07",
+      "Cách đăng xuất khỏi tài khoản Narra.\n\nVào tab Profile, mở phần cài đặt và chọn Đăng xuất. Tiến độ học tập vẫn được lưu trong tài khoản, bạn có thể đăng nhập lại bất cứ lúc nào.",
+      "ĐỌC HƯỚNG DẪN",
+      "HỎI TECH: tài khoản có dùng được trên nhiều thiết bị không, tiến độ có đồng bộ theo tài khoản không."
+    ],
+    [
+      "Your Account",
+      "Article 08",
+      "Cách yêu cầu xóa tài khoản và dữ liệu cá nhân.\n\nBạn có thể yêu cầu xóa tài khoản trong phần cài đặt tài khoản ở tab Profile hoặc gửi yêu cầu đến support.narra@ican.vn. Sau khi xóa, dữ liệu và tiến độ học tập sẽ không thể khôi phục. Nếu đang dùng Narra Plus, bạn nên hủy gia hạn trên nền tảng đã thực hiện thanh toán trước khi xóa tài khoản để không bị tiếp tục tính phí.",
+      "ĐỌC HƯỚNG DẪN",
+      "HỎI TECH: tiến độ có lưu theo tài khoản không (cùng câu hỏi với Article 06)."
+    ],
+    [
+      "Your Account",
+      "Article 09",
+      "Narra thu thập và bảo vệ thông tin cá nhân như thế nào?\n\nNarra thu thập và xử lý thông tin của bạn theo Chính sách bảo mật. Bạn có thể xem chi tiết cách Narra thu thập, sử dụng và bảo vệ dữ liệu, bao gồm dữ liệu giọng nói, tại trang Chính sách bảo mật.",
+      "XEM CHÍNH SÁCH BẢO MẬT",
+      "Dẫn đến Privacy Policy chính thức. Pháp chế duyệt."
+    ],
+    [
+      "Using Narra - Tính năng & AI Tutor"
+    ],
+    [
+      "Using Narra",
+      "Introduction",
+      "Tính năng & AI Tutor. Khám phá cách sử dụng các tính năng và công cụ luyện tập của Narra để phát triển khả năng giao tiếp theo mục tiêu của bạn.",
+      "-",
+      "Tiêu đề trang danh mục, kết hợp visual giao diện ứng dụng."
+    ],
+    [
+      "Using Narra",
+      "Article 01 - AI Tutor",
+      "Luyện tập cùng AI Tutor.\n\nNarra có 4 AI Tutor: Avery, Kai, Maya và Leo. Bạn có thể đổi AI Tutor bất cứ lúc nào trong phần cài đặt. Trong hội thoại, bạn trả lời bằng giọng nói hoặc nhập bàn phím, AI Tutor sẽ phản hồi để cuộc trò chuyện tiếp diễn và đưa ra nhận xét giúp bạn cải thiện cách diễn đạt.",
+      "ĐỌC HƯỚNG DẪN",
+      "Screenshot Tutor Selection, Tutor Settings và Conversation. Ghi đúng vị trí đổi Tutor trong app."
+    ],
+    [
+      "Using Narra",
+      "Article 02 - Learn",
+      "Học theo lộ trình.\n\nTab Learn gồm các Unit chia theo 3 bậc, đi từ giao tiếp cơ bản đến các tình huống thực tế. Bạn chọn bậc học, mở Unit và học theo thứ tự. Mỗi Unit có phần hội thoại cùng AI Tutor để bạn vận dụng ngay những gì vừa học.",
+      "ĐỌC HƯỚNG DẪN",
+      "Screenshot tab Learn và luồng bài học."
+    ],
+    [
+      "Using Narra",
+      "Article 03 - Practice",
+      "Khám phá các hình thức luyện tập.\n\nTab Practice giúp bạn chủ động luyện nói theo nhu cầu với Free Talk, Roleplay, Discussion, Debate, Interview hoặc tự tạo cuộc trò chuyện theo tình huống của riêng mình. Bạn chọn hình thức, chủ đề và bắt đầu trò chuyện cùng AI Tutor. Bên cạnh đó, bạn có thể luyện thêm với Shadowing, Pronunciation và Writing Check. Các hình thức hội thoại, Pronunciation và Writing Check thuộc quyền lợi Narra Plus.",
+      "ĐỌC HƯỚNG DẪN",
+      "Screenshot tab Practice, minh họa các hình thức luyện tập và công cụ hỗ trợ. Đối chiếu với app sau UAT."
+    ],
+    [
+      "Using Narra",
+      "Article 04 - Words",
+      "Học và củng cố từ vựng.\n\nTab Words giúp bạn xem nghĩa của từ, ôn tập theo lịch với Start Review và luyện nói từ vựng với Say My Words. Với Narra Plus, bạn có thể lưu từ vào Saved Words và ghi nhớ bằng Flashcards.",
+      "ĐỌC HƯỚNG DẪN",
+      "Screenshot tab Words và các hoạt động ôn tập."
+    ],
+    [
+      "Using Narra",
+      "Article 05 - Progress",
+      "Theo dõi tiến độ luyện tập.\n\nTab Progress tổng hợp kết quả học tập của bạn: Learning Time (thời gian học), Conversations (số cuộc hội thoại), Speaking Attempts (số lượt nói) và Speaking Score (điểm kỹ năng nói), cùng Daily Goal và Streak để bạn theo dõi thói quen luyện tập mỗi ngày.",
+      "ĐỌC HƯỚNG DẪN",
+      "Screenshot Progress Dashboard, chú thích ý nghĩa từng chỉ số."
+    ],
+    [
+      "Using Narra",
+      "Feature Availability",
+      "Tìm hiểu những tính năng được hỗ trợ trong Narra Free và Narra Plus để lựa chọn trải nghiệm luyện tập phù hợp.",
+      "SO SÁNH QUYỀN LỢI",
+      "Internal link dẫn sang trang Gói học Narra."
+    ],
+    [
+      "Plans & Subscription - Gói học\nQuyền lợi và giá từng gói nằm ở trang Gói học, phần này chỉ gồm bài hướng dẫn thao tác."
+    ],
+    [
+      "Plans & Subscription",
+      "Introduction",
+      "Gói học. Tìm hiểu cách nâng cấp, gia hạn và quản lý gói học của bạn.",
+      "-",
+      "Tiêu đề trang danh mục."
+    ],
+    [
+      "Plans & Subscription",
+      "Article 01",
+      "Cách nâng cấp từ Narra Free lên Narra Plus.\n\nTrong ứng dụng Narra, vào mục Narra Plus, chọn chu kỳ tuần, tháng hoặc năm và hoàn tất thanh toán theo hướng dẫn. Quyền lợi Narra Plus sẽ được kích hoạt sau khi thanh toán thành công.",
+      "ĐỌC HƯỚNG DẪN",
+      "Screenshot luồng nâng cấp."
+    ],
+    [
+      "Plans & Subscription",
+      "Article 02",
+      "Cách kiểm tra trạng thái và thời hạn sử dụng gói học.\n\nVào tab Profile để xem gói học đang sử dụng và thời hạn hiện tại. Bạn cũng có thể xem chi tiết gói đăng ký trong mục quản lý đăng ký trên nền tảng đã thực hiện thanh toán.",
+      "ĐỌC HƯỚNG DẪN",
+      "Screenshot Subscription Status."
+    ],
+    [
+      "Plans & Subscription",
+      "Article 03",
+      "Cách hủy gia hạn hoặc thay đổi chu kỳ thanh toán Narra Plus.\n\nBạn có thể hủy gia hạn hoặc thay đổi chu kỳ trong mục quản lý đăng ký trên nền tảng đã thực hiện thanh toán. Sau khi hủy gia hạn, bạn vẫn sử dụng được quyền lợi Narra Plus đến hết thời hạn đã thanh toán. Khi đổi chu kỳ, gói mới được áp dụng theo quy định của nền tảng thanh toán.",
+      "ĐỌC HƯỚNG DẪN",
+      "Hướng dẫn theo từng kênh mua gói, gồm cả hủy gia hạn và đổi chu kỳ."
+    ],
+    [
+      "Plans & Subscription",
+      "Article 04",
+      "Điều gì xảy ra khi gói Narra Plus hết hạn?\n\nKhi gói Narra Plus hết hạn và không được gia hạn, tài khoản của bạn sẽ chuyển về Narra Free. Tiến độ học tập vẫn được giữ nguyên, các tính năng dành riêng cho Narra Plus sẽ tạm khóa cho đến khi bạn nâng cấp lại.",
+      "ĐỌC HƯỚNG DẪN",
+      "Giải thích quyền lợi, tiến độ và dữ liệu sau khi hết hạn. Cần xác nhận dữ liệu Saved Words, Flashcards sau khi hết hạn."
+    ],
+    [
+      "Billing & Payment - Thanh toán"
+    ],
+    [
+      "Billing & Payment",
+      "Introduction",
+      "Thanh toán. Tìm hiểu thông tin thanh toán và nhận hỗ trợ khi phát sinh vấn đề trong quá trình mua gói học.",
+      "-",
+      "Tiêu đề trang danh mục."
+    ],
+    [
+      "Billing & Payment",
+      "Article 01",
+      "Narra hỗ trợ những phương thức thanh toán nào?\n\nNarra Plus được thanh toán trực tiếp trong ứng dụng Narra, qua phương thức thanh toán bạn đã thiết lập trên App Store hoặc Google Play.",
+      "ĐỌC HƯỚNG DẪN",
+      "Thanh toán thực hiện trong ứng dụng Narra. Cần Product xác nhận kênh thanh toán."
+    ],
+    [
+      "Billing & Payment",
+      "Article 02",
+      "Tôi cần làm gì khi thanh toán không thành công?\n\nBạn vui lòng kiểm tra lại phương thức thanh toán, số dư tài khoản và kết nối Internet trước khi thực hiện lại giao dịch. Nếu vẫn gặp vấn đề, vui lòng liên hệ đội ngũ hỗ trợ Narra qua email support.narra@ican.vn.",
+      "ĐỌC HƯỚNG DẪN",
+      "Hướng dẫn xử lý theo từng trường hợp lỗi."
+    ],
+    [
+      "Billing & Payment",
+      "Article 03",
+      "Tôi đã thanh toán nhưng gói học chưa được kích hoạt.\n\nBạn hãy đóng và mở lại ứng dụng, kiểm tra đã đăng nhập đúng tài khoản dùng để mua gói, sau đó chọn Khôi phục giao dịch trong mục Narra Plus. Nếu gói học vẫn chưa được kích hoạt, vui lòng gửi email đến support.narra@ican.vn kèm email tài khoản và biên lai giao dịch để được hỗ trợ.",
+      "ĐỌC HƯỚNG DẪN",
+      "Hướng dẫn kiểm tra trạng thái giao dịch. Cần xác nhận app có nút Khôi phục giao dịch."
+    ],
+    [
+      "Billing & Payment",
+      "Article 04",
+      "Tôi đã thanh toán nhưng gói học chưa được kích hoạt.\n\nBạn hãy đóng và mở lại ứng dụng, kiểm tra đã đăng nhập đúng tài khoản dùng để mua gói và xem lại trạng thái gói học trong tab Profile. Nếu gói học vẫn chưa được kích hoạt, vui lòng gửi email đến support.narra@ican.vn kèm email tài khoản và biên lai giao dịch để được hỗ trợ.",
+      "ĐỌC HƯỚNG DẪN",
+      "Hướng dẫn kiểm tra trạng thái giao dịch."
+    ],
+    [
+      "Billing & Payment",
+      "Article 05",
+      "Tôi bị tính phí nhiều lần cho cùng một giao dịch. Tôi cần làm gì?\n\nBạn hãy kiểm tra lịch sử mua hàng trên nền tảng đã thanh toán để xác nhận các giao dịch. Nếu bị trừ tiền trùng, vui lòng gửi email đến support.narra@ican.vn kèm email tài khoản, mã giao dịch và ảnh chụp biên lai để Narra kiểm tra và hỗ trợ.",
+      "LIÊN HỆ HỖ TRỢ",
+      "Hướng dẫn cung cấp mã giao dịch và thông tin cần thiết."
+    ],
+    [
+      "Billing & Payment",
+      "Article 06",
+      "Narra có chính sách hoàn tiền như thế nào?\n\nYêu cầu hoàn tiền được xử lý theo Chính sách thanh toán và hoàn tiền của Narra và quy định của nền tảng bạn đã thực hiện thanh toán. Bạn có thể xem chi tiết tại trang Chính sách thanh toán và hoàn tiền.",
+      "XEM CHÍNH SÁCH",
+      "Dẫn đến Refund Policy hoặc chính sách của nền tảng thanh toán tương ứng. Pháp chế duyệt."
+    ],
+    [
+      "Billing & Payment",
+      "Article 07",
+      "Tôi có thể yêu cầu hóa đơn cho giao dịch mua gói học không?\n\nVui lòng gửi yêu cầu đến support.narra@ican.vn kèm email tài khoản, mã giao dịch và thông tin xuất hóa đơn. Đội ngũ Narra sẽ phản hồi theo chính sách xuất hóa đơn hiện hành.",
+      "LIÊN HỆ HỖ TRỢ",
+      "Hướng dẫn theo chính sách xuất hóa đơn thực tế. Cần xác nhận có xuất hóa đơn không."
+    ],
+    [
+      "Technical Support - Hỗ trợ kỹ thuật"
+    ],
+    [
+      "Technical Support",
+      "Introduction",
+      "Hỗ trợ kỹ thuật. Tìm hướng dẫn xử lý những vấn đề kỹ thuật để tiếp tục trải nghiệm luyện tập cùng Narra.",
+      "-",
+      "Tiêu đề trang danh mục."
+    ],
+    [
+      "Technical Support",
+      "Article 01",
+      "Narra hỗ trợ những thiết bị và hệ điều hành nào?\n\nNarra hiện có trên điện thoại iOS và Android. Để có trải nghiệm ổn định, bạn nên cập nhật hệ điều hành và ứng dụng lên phiên bản mới nhất. Yêu cầu phiên bản tối thiểu được ghi tại trang Narra trên App Store và Google Play.",
+      "ĐỌC HƯỚNG DẪN",
+      "Thông tin yêu cầu hệ thống thực tế. Cần bổ sung phiên bản iOS/Android tối thiểu."
+    ],
+    [
+      "Technical Support",
+      "Article 02",
+      "Narra hỗ trợ những thiết bị và hệ điều hành nào?\n\nNarra hiện có trên iPhone chạy iOS 18 trở lên và điện thoại Android [phiên bản tối thiểu]. Để có trải nghiệm ổn định, bạn nên cập nhật hệ điều hành và ứng dụng lên phiên bản mới nhất.",
+      "ĐỌC HƯỚNG DẪN",
+      "HỎI TECH: phiên bản iOS và Android tối thiểu của Narra. Tham khảo trên App Store (12/2026): Praktika iOS 18+, ELSA Speak iOS 16+, Speak iOS 16+ và Android 8+."
+    ],
+    [
+      "Technical Support",
+      "Article 03",
+      "AI Tutor không nhận diện được giọng nói của tôi.\n\nBạn hãy kiểm tra Narra đã được cấp quyền microphone, nói gần thiết bị hơn ở nơi ít tiếng ồn và đảm bảo kết nối Internet ổn định. Nếu đang dùng tai nghe, hãy thử tháo ra hoặc kết nối lại. Nếu vẫn gặp lỗi, hãy khởi động lại ứng dụng.",
+      "ĐỌC HƯỚNG DẪN",
+      "Hướng dẫn kiểm tra microphone, tiếng ồn và kết nối."
+    ],
+    [
+      "Technical Support",
+      "Article 04",
+      "Tôi không nghe được giọng nói của AI Tutor.\n\nBạn hãy kiểm tra âm lượng thiết bị, chế độ im lặng và kết nối tai nghe hoặc loa Bluetooth, sau đó thử đóng và mở lại ứng dụng.",
+      "ĐỌC HƯỚNG DẪN",
+      "Hướng dẫn kiểm tra âm lượng, thiết bị âm thanh và cài đặt."
+    ],
+    [
+      "Technical Support",
+      "Article 05",
+      "AI Tutor phản hồi chậm hoặc cuộc hội thoại bị gián đoạn.\n\nAI Tutor cần kết nối Internet ổn định để phản hồi. Bạn hãy thử chuyển giữa Wi-Fi và dữ liệu di động, đóng các ứng dụng chạy nền rồi bắt đầu lại cuộc hội thoại.",
+      "ĐỌC HƯỚNG DẪN",
+      "Hướng dẫn kiểm tra kết nối và thử lại."
+    ],
+    [
+      "Technical Support",
+      "Article 06",
+      "Ứng dụng Narra bị treo hoặc không thể mở.\n\nBạn hãy đóng hẳn ứng dụng rồi mở lại, khởi động lại thiết bị và cập nhật Narra lên phiên bản mới nhất. Nếu vẫn chưa được, hãy kiểm tra dung lượng trống trên thiết bị hoặc gỡ và cài lại ứng dụng. Tiến độ học tập được lưu theo tài khoản nên sẽ không bị mất khi cài lại.",
+      "ĐỌC HƯỚNG DẪN",
+      "Hướng dẫn khởi động lại và kiểm tra phiên bản ứng dụng. Cần xác nhận tiến độ được lưu theo tài khoản."
+    ],
+    [
+      "Technical Support",
+      "Article 07",
+      "Tôi không thể tải hoặc bắt đầu bài học.\n\nBạn hãy kiểm tra kết nối Internet và cập nhật ứng dụng lên phiên bản mới nhất. Nếu bài học thuộc quyền lợi Narra Plus hoặc bạn đã dùng hết thời lượng hội thoại miễn phí trong ngày, hãy kiểm tra lại gói học của mình.",
+      "ĐỌC HƯỚNG DẪN",
+      "HỎI TECH: tiến độ có lưu theo tài khoản không (câu cuối của câu trả lời)."
+    ],
+    [
+      "Technical Support",
+      "Article 08",
+      "Tiến độ hoặc kết quả luyện tập của tôi chưa được cập nhật.\n\nTiến độ được cập nhật khi bạn hoàn thành phiên học và có kết nối Internet. Bạn hãy kiểm tra kết nối rồi đóng và mở lại ứng dụng. Nếu tiến độ vẫn chưa đúng, vui lòng liên hệ support.narra@ican.vn.",
+      "ĐỌC HƯỚNG DẪN",
+      "Dẫn đến bài hỗ trợ liên quan đến Progress."
+    ],
+    [
+      "Technical Support",
+      "Article 09",
+      "Cách cập nhật Narra lên phiên bản mới nhất.\n\nMở App Store hoặc Google Play, tìm Narra và chọn Cập nhật nếu có phiên bản mới. Bạn cũng có thể bật tự động cập nhật để luôn dùng phiên bản mới nhất.",
+      "ĐỌC HƯỚNG DẪN",
+      "Hướng dẫn qua cửa hàng ứng dụng."
+    ],
+    [
+      "Technical Support",
+      "Article 10",
+      "Cách báo cáo lỗi hoặc phản hồi chưa phù hợp của AI Tutor.\n\nNếu AI Tutor phản hồi chưa chính xác hoặc chưa phù hợp, bạn có thể gửi báo cáo qua form hỗ trợ trên website hoặc email support.narra@ican.vn. Góp ý của bạn giúp Narra cải thiện chất lượng hội thoại.",
+      "BÁO CÁO VẤN ĐỀ",
+      "Dẫn đến form hỗ trợ hoặc chức năng báo cáo trong app nếu có."
+    ],
+    [
+      "Technical Support",
+      "Article 11",
+      "Tôi cần cung cấp những thông tin gì khi báo cáo lỗi?\n\nĐể Narra hỗ trợ nhanh hơn, bạn vui lòng cung cấp email tài khoản, loại thiết bị và hệ điều hành, phiên bản ứng dụng, mô tả lỗi và thời điểm xảy ra, kèm ảnh chụp hoặc video màn hình nếu có.",
+      "GỬI YÊU CẦU HỖ TRỢ",
+      "Hướng dẫn cung cấp phiên bản app, thiết bị, mô tả lỗi và screenshot nếu cần."
+    ],
+    [
+      "Contact Support - Kết nối với Narra"
+    ],
+    [
+      "Contact Support",
+      "Section Label",
+      "KẾT NỐI VỚI NARRA",
+      "-",
+      "Eyebrow phía trên headline."
+    ],
+    [
+      "Contact Support",
+      "Headline",
+      "Bạn vẫn cần hỗ trợ? Hãy trò chuyện với Narra.",
+      "-",
+      "Headline lớn, thân thiện."
+    ],
+    [
+      "Contact Support",
+      "Description",
+      "Nếu bạn chưa tìm được câu trả lời, gặp khó khăn trong quá trình luyện tập hoặc có những ý tưởng muốn chia sẻ, hãy kết nối với đội ngũ Narra. Chúng tôi luôn mong muốn lắng nghe và cải thiện trải nghiệm của bạn.",
+      "-",
+      "Mô tả ngắn, tạo cảm giác cởi mở."
+    ],
+    [
+      "Contact Support",
+      "Email Support",
+      "Liên hệ đội ngũ Narra qua email hỗ trợ: support.narra@ican.vn. Với đề xuất hợp tác, vui lòng gửi về partner.narra@ican.vn",
+      "GỬI EMAIL",
+      "Hiển thị email và icon."
+    ],
+    [
+      "Contact Support",
+      "Social Support",
+      "Kết nối với Narra qua fanpage Facebook chính thức",
+      "KẾT NỐI VỚI NARRA",
+      "Icon Facebook dẫn tới fanpage chính thức. Không dùng Zalo."
+    ],
+    [
+      "Contact Support",
+      "Contact Form - Name",
+      "Họ và tên.",
+      "-",
+      "Text input."
+    ],
+    [
+      "Contact Support",
+      "Contact Form - Email",
+      "Email liên hệ để Narra có thể phản hồi yêu cầu của bạn.",
+      "-",
+      "Email input, bắt buộc."
+    ],
+    [
+      "Contact Support",
+      "Contact Form - Topic",
+      "Chủ đề cần hỗ trợ: Bắt đầu sử dụng; Tài khoản; Tính năng & AI Tutor; Gói học; Thanh toán; Hỗ trợ kỹ thuật; Góp ý sản phẩm; Khác.",
+      "-",
+      "Dropdown selector."
+    ],
+    [
+      "Contact Support",
+      "Contact Form - Subject",
+      "Tiêu đề yêu cầu hỗ trợ.",
+      "-",
+      "Text input."
+    ],
+    [
+      "Contact Support",
+      "Contact Form - Message",
+      "Hãy chia sẻ chi tiết vấn đề hoặc những điều bạn muốn Narra hỗ trợ.",
+      "-",
+      "Textarea."
+    ],
+    [
+      "Contact Support",
+      "Contact Form - Attachment",
+      "Đính kèm hình ảnh hoặc tài liệu minh họa vấn đề nếu cần.",
+      "ĐÍNH KÈM TỆP",
+      "File upload không bắt buộc, giới hạn dung lượng theo cấu hình thực tế."
+    ],
+    [
+      "Contact Support",
+      "Contact Form - Privacy",
+      "Thông tin được cung cấp sẽ được xử lý theo Chính sách bảo mật của Narra nhằm tiếp nhận và giải quyết yêu cầu hỗ trợ.",
+      "XEM CHÍNH SÁCH BẢO MẬT",
+      "Privacy notice trước nút gửi."
+    ],
+    [
+      "Contact Support",
+      "Contact Form - Submit",
+      "Gửi yêu cầu đến đội ngũ Narra.",
+      "GỬI YÊU CẦU HỖ TRỢ",
+      "Primary button."
+    ],
+    [
+      "Contact Support",
+      "Success State",
+      "Cảm ơn bạn đã kết nối với Narra! Yêu cầu của bạn đã được tiếp nhận. Đội ngũ Narra sẽ phản hồi qua thông tin liên hệ bạn cung cấp.",
+      "QUAY LẠI TRUNG TÂM HỖ TRỢ",
+      "Chỉ hiển thị khi hệ thống xác nhận gửi thành công."
+    ],
+    [
+      "Contact Support",
+      "Error State",
+      "Yêu cầu của bạn chưa được gửi thành công. Vui lòng thử lại hoặc liên hệ với Narra qua email.",
+      "THỬ LẠI",
+      "Inline error, giữ lại nội dung người dùng đã nhập."
+    ],
+    [
+      "Contact Support",
+      "Visual",
+      "Main AI Tutor hoặc mascot Narra với biểu cảm lắng nghe, khích lệ và thân thiện.",
+      "-",
+      "Layout 2 cột: thông tin liên hệ và visual bên trái, form bên phải."
+    ],
+    [
+      "Footer"
+    ],
+    [
+      "Footer",
+      "Footer",
+      "Footer global (xem tab Site map).",
+      "-",
+      "-"
+    ],
+    [
+      "Help Article - Template bài hướng dẫn"
+    ],
+    [
+      "Section",
+      "Thành phần",
+      "Nội dung",
+      "CTA",
+      "Định hướng hiển thị"
+    ],
+    [
+      "Help Article",
+      "Breadcrumb",
+      "Hỗ trợ / Danh mục / Tên bài hướng dẫn.",
+      "-",
+      "Breadcrumb đầu trang."
+    ],
+    [
+      "Help Article",
+      "Article Navigation",
+      "Danh sách các nhóm chủ đề và bài hướng dẫn liên quan.",
+      "-",
+      "Sidebar bên trái trên desktop, collapsible menu trên mobile."
+    ],
+    [
+      "Help Article",
+      "Article Title",
+      "Tiêu đề câu hỏi hoặc vấn đề người dùng cần giải quyết.",
+      "-",
+      "Headline rõ ràng, dễ tìm kiếm."
+    ],
+    [
+      "Help Article",
+      "Last Updated",
+      "Ngày cập nhật nội dung gần nhất.",
+      "-",
+      "Metadata dưới tiêu đề."
+    ],
+    [
+      "Help Article",
+      "Introduction",
+      "Giải thích ngắn gọn vấn đề hoặc tính năng được đề cập.",
+      "-",
+      "Trả lời trực tiếp trước khi đi vào chi tiết."
+    ],
+    [
+      "Help Article",
+      "Plan Availability",
+      "Tính năng được hỗ trợ trên Narra Free, Narra Plus hoặc cả hai.",
+      "XEM QUYỀN LỢI",
+      "Chỉ hiển thị với bài viết liên quan đến quyền lợi gói."
+    ],
+    [
+      "Help Article",
+      "Step-by-step Guide",
+      "Hướng dẫn người dùng thực hiện từng bước theo luồng ứng dụng thực tế.",
+      "-",
+      "Numbered steps kết hợp screenshot và chú thích."
+    ],
+    [
+      "Help Article",
+      "Important Notes",
+      "Những điều cần lưu ý, điều kiện sử dụng hoặc lỗi thường gặp.",
+      "-",
+      "Khối ghi chú trong bài viết."
+    ],
+    [
+      "Help Article",
+      "Related Articles",
+      "Các bài hướng dẫn liên quan đến vấn đề đang được tìm hiểu.",
+      "ĐỌC HƯỚNG DẪN",
+      "Danh sách bài viết cuối trang."
+    ],
+    [
+      "Help Article",
+      "Article Feedback",
+      "Bài viết này có hữu ích với bạn không?",
+      "CÓ / CHƯA HỮU ÍCH",
+      "Feedback đơn giản để ghi nhận mức độ hữu ích của nội dung."
+    ],
+    [
+      "Help Article",
+      "Support Escalation",
+      "Bạn vẫn cần thêm trợ giúp? Hãy kết nối với đội ngũ Narra.",
+      "LIÊN HỆ HỖ TRỢ",
+      "CTA cuối bài viết."
+    ]
+  ],
+  "CÂU CHUYỆN & TIN TỨC": [
+    [
+      "06. CÂU CHUYỆN & TIN TỨC - BLOG"
+    ],
+    [],
+    [
+      "Mục tiêu: Xây dựng kênh nội dung giúp Narra thu hút người dùng mới từ công cụ tìm kiếm và mạng xã hội, cung cấp kiến thức hữu ích về tiếng Anh, nuôi dưỡng nhu cầu luyện nói và dẫn người đọc đến trải nghiệm sản phẩm."
+    ],
+    [],
+    [
+      "Section",
+      "Thành phần",
+      "Nội dung",
+      "CTA",
+      "Định hướng hiển thị"
+    ],
+    [
+      "Navigation",
+      "Header",
+      "Header global (xem tab Site map). Đánh dấu menu Câu chuyện & Tin tức đang được chọn.",
+      "TẢI NARRA MIỄN PHÍ",
+      "Header global."
+    ],
+    [
+      "Blog Hero",
+      "Headline",
+      "Ý tưởng, câu chuyện và bí quyết nói tiếng Anh tốt hơn",
+      "-",
+      "Headline lớn, thể hiện Blog là nơi chia sẻ kiến thức và câu chuyện."
+    ],
+    [
+      "Blog Hero",
+      "Description",
+      "Khám phá những mẹo luyện nói, phương pháp học ngoại ngữ hiệu quả từ Narra.",
+      "-",
+      "Mô tả ngắn, kết hợp ảnh minh họa."
+    ],
+    [
+      "Featured Content",
+      "Featured Article",
+      "Giới thiệu bài viết nổi bật hoặc nội dung mới nhất được lựa chọn. Hiển thị tiêu đề, mô tả ngắn, ảnh đại diện, danh mục và thời gian đăng.",
+      "ĐỌC BÀI VIẾT",
+      "Bố cục 2 cột: ảnh lớn một bên, thông tin bài viết bên còn lại."
+    ],
+    [
+      "Blog Categories",
+      "Category Navigation",
+      "Các danh mục nội dung:\nBí quyết luyện nói: cách diễn đạt, phản xạ giao tiếp, phát âm, từ vựng và sự tự tin khi nói.\nPhương pháp học: phương pháp luyện tập, xây dựng thói quen và ứng dụng AI vào việc học.\nCâu chuyện người học: trải nghiệm và hành trình luyện nói của người học.\nTin tức Narra: tính năng mới, hoạt động cộng đồng và thông tin chính thức từ Narra.",
+      "XEM DANH MỤC",
+      "Tab lọc ngang. Khi chọn danh mục, hiển thị 1 dòng mô tả danh mục phía trên danh sách bài viết."
+    ],
+    [
+      "All Articles",
+      "Article Listing",
+      "Tổng hợp các bài viết thuộc tất cả danh mục, có khả năng lọc theo chủ đề và sắp xếp theo thời gian.",
+      "ĐỌC BÀI VIẾT",
+      "Grid 3 cột trên desktop, 1-2 cột trên mobile. Mỗi card bài viết gồm ảnh thumbnail, tên danh mục, tiêu đề, mô tả ngắn và ngày đăng. Có phân trang hoặc Load More."
+    ],
+    [
+      "Stay Connected",
+      "Newsletter",
+      "Để không bỏ lỡ thông tin mới nhất. Đăng ký nhận những nội dung mới nhất về luyện nói và học tiếng Anh từ Narra.",
+      "ĐĂNG KÝ NHẬN TIN",
+      "Form email ngắn, có thông báo đăng ký thành công và chính sách đồng ý nhận thông tin."
+    ],
+    [
+      "Footer",
+      "Footer",
+      "Footer global (xem tab Site map).",
+      "TẢI NARRA",
+      "Footer global."
+    ],
+    [],
+    [
+      "Content Detail - Trang bài viết chi tiết (Article Detail)"
+    ],
+    [
+      "Đây là một template con thuộc trang Blog, template này để sử dụng chung cho tất cả bài viết."
+    ],
+    [
+      "Section",
+      "Thành phần",
+      "Nội dung",
+      "CTA",
+      "Định hướng hiển thị"
+    ],
+    [
+      "Article Navigation",
+      "Breadcrumb",
+      "Trang chủ / Câu chuyện & Tin tức / Danh mục / Tên bài viết.",
+      "QUAY LẠI BLOG",
+      "Breadcrumb đặt đầu bài viết."
+    ],
+    [
+      "Article Header",
+      "Category",
+      "Tên danh mục bài viết: Bí quyết luyện nói, Phương pháp học, Câu chuyện người học hoặc Tin tức Narra.",
+      "-",
+      "Category badge nhỏ phía trên tiêu đề."
+    ],
+    [
+      "Article Header",
+      "Headline",
+      "Tiêu đề bài viết, thể hiện rõ chủ đề và lợi ích mà người đọc nhận được.",
+      "-",
+      "Typography lớn, tối ưu khả năng đọc."
+    ],
+    [
+      "Article Header",
+      "Article Metadata",
+      "Tên tác giả, ngày đăng, thời gian đọc và ngày cập nhật nếu có.",
+      "-",
+      "Đặt ngay dưới tiêu đề."
+    ],
+    [
+      "Article Header",
+      "Featured Image",
+      "Ảnh đại diện thể hiện nội dung chính của bài viết.",
+      "-",
+      "Ảnh tỷ lệ 16:9, kích thước lớn."
+    ],
+    [
+      "Article Content",
+      "Introduction",
+      "Đoạn mở đầu giới thiệu vấn đề, dẫn dắt nhu cầu và nội dung chính của bài viết.",
+      "-",
+      "Chiều rộng vùng đọc giới hạn, tránh trải dài toàn màn hình."
+    ],
+    [
+      "Article Content",
+      "Table of Contents",
+      "Danh sách các tiêu đề chính trong bài viết.",
+      "CHỌN NỘI DUNG",
+      "Sidebar trên desktop hoặc accordion trên mobile, cho phép nhảy đến từng mục."
+    ],
+    [
+      "Article Content",
+      "Main Content",
+      "Nội dung bài viết gồm các heading, đoạn văn, hình ảnh minh họa, ví dụ, danh sách và bảng khi cần thiết.",
+      "-",
+      "Typography rõ ràng, có khoảng cách giữa các đoạn, ưu tiên trải nghiệm đọc."
+    ],
+    [
+      "Article Content",
+      "Related Visual",
+      "Ảnh, video, infographic hoặc screenshot minh họa cho nội dung bài viết.",
+      "-",
+      "Chèn xen kẽ nội dung, có caption khi cần."
+    ],
+    [
+      "Article Author",
+      "Author Information",
+      "Giới thiệu ngắn về tác giả hoặc người biên soạn bài viết.",
+      "XEM THÊM BÀI VIẾT",
+      "Author card ở cuối bài."
+    ],
+    [
+      "Related Content",
+      "Related Articles",
+      "Gợi ý 3 bài viết có chủ đề liên quan hoặc cùng danh mục.",
+      "ĐỌC TIẾP",
+      "Ba article cards, có ảnh và tiêu đề."
+    ],
+    [
+      "Social Sharing",
+      "Share Article",
+      "Cho phép chia sẻ bài viết qua các kênh mạng xã hội được hỗ trợ.",
+      "CHIA SẺ BÀI VIẾT",
+      "Icon Facebook và các kênh phù hợp (không dùng Zalo)."
+    ],
+    [
+      "Article CTA",
+      "Conversion Banner",
+      "Sẵn sàng thực hành điều bạn vừa học? Đừng chỉ đọc về tiếng Anh. Hãy biến kiến thức thành phản xạ nói cùng Narra.",
+      "TRẢI NGHIỆM NARRA",
+      "Banner CTA nổi bật cuối bài, dẫn tới tải app."
+    ],
+    [
+      "Footer",
+      "Footer",
+      "Footer global (xem tab Site map).",
+      "-",
+      "-"
+    ]
+  ],
+  "SITE MAP": [
+    [
+      "Site map tổng thể website Narra"
+    ],
+    [],
+    [
+      "Thứ tự",
+      "Trang",
+      "URL slug",
+      "Đối tượng chính",
+      "Mục tiêu trang",
+      "CTA chính"
+    ],
+    [
+      "1. Primary Pages - Các trang chính"
+    ],
+    [
+      "0",
+      "Trang chủ (Home)",
+      "/",
+      "Tất cả người truy cập, người có nhu cầu phát triển khả năng giao tiếp",
+      "Truyền tải định vị Narra là ứng dụng luyện tập giao tiếp đa ngôn ngữ với hệ thống AI Tutor đa dạng. Giới thiệu nhu cầu người học, giá trị khác biệt, trải nghiệm luyện tập, tính năng nổi bật và quyền lợi gói học; thúc đẩy người dùng tải ứng dụng.",
+      "TẢI NARRA MIỄN PHÍ / KHÁM PHÁ NARRA"
+    ],
+    [
+      "1",
+      "Về Narra (About Narra)",
+      "/ve-narra",
+      "Người học, phụ huynh, đối tác và người quan tâm đến thương hiệu",
+      "Giới thiệu câu chuyện hình thành Narra, ý nghĩa tên gọi, nhận diện thương hiệu, mục đích phát triển, tầm nhìn, sứ mệnh và triết lý học tập. Xây dựng sự kết nối cảm xúc, niềm tin và nhận diện thương hiệu Narra thuộc Galaxy Education.",
+      "KHÁM PHÁ GIẢI PHÁP HỌC TẬP"
+    ],
+    [
+      "2",
+      "Giải pháp học tập (Solutions)",
+      "/giai-phap-hoc-tap",
+      "Học sinh THPT, sinh viên, người đi làm và người có nhu cầu phát triển khả năng giao tiếp",
+      "Làm rõ cách Narra đồng hành cùng người học thông qua hệ thống AI Tutor, lộ trình luyện tập linh hoạt, các hình thức hội thoại, công cụ phát triển kỹ năng và theo dõi tiến độ. Giới thiệu tổng quan hệ thống tính năng theo 4 tab Learn - Practice - Words - Progress, giúp người dùng hiểu giá trị thực tế của sản phẩm.",
+      "TẢI NARRA MIỄN PHÍ / KHÁM PHÁ TÍNH NĂNG"
+    ],
+    [
+      "3",
+      "Gói học Narra (Pricing)",
+      "/goi-hoc",
+      "Người dùng tiềm năng, người dùng Free và người có nhu cầu nâng cấp",
+      "Giới thiệu và so sánh quyền lợi giữa Narra Free và Narra Plus. Làm rõ giá trị gia tăng khi nâng cấp, phạm vi sử dụng tính năng và các lựa chọn thanh toán theo tuần, tháng, năm. Hỗ trợ người dùng lựa chọn gói học phù hợp với nhu cầu và mục tiêu cá nhân.",
+      "BẮT ĐẦU MIỄN PHÍ / NÂNG CẤP NARRA PLUS"
+    ],
+    [
+      "4",
+      "Hỗ trợ & FAQ (Support & FAQ)",
+      "/ho-tro",
+      "Người dùng mới, người dùng hiện tại và người cần hỗ trợ",
+      "Xây dựng trung tâm hỗ trợ tập trung, giúp người dùng tìm kiếm câu trả lời, khám phá hướng dẫn sử dụng, quản lý tài khoản, tìm hiểu gói học, thanh toán và xử lý vấn đề kỹ thuật. Tiếp nhận yêu cầu hỗ trợ và phản hồi trải nghiệm sản phẩm.",
+      "XEM HƯỚNG DẪN / GỬI YÊU CẦU HỖ TRỢ"
+    ],
+    [
+      "5",
+      "Câu chuyện & Tin tức (Blog)",
+      "/blog",
+      "Người học, phụ huynh, cộng đồng học ngoại ngữ và người quan tâm đến Narra",
+      "Phát triển hệ thống nội dung phục vụ SEO, xây dựng thương hiệu và cộng đồng thông qua phương pháp học ngôn ngữ, kỹ năng giao tiếp, tình huống thực tế, ứng dụng AI trong học tập, câu chuyện người học và cập nhật sản phẩm Narra.",
+      "ĐỌC BÀI VIẾT / KHÁM PHÁ NARRA"
+    ],
+    [
+      "-",
+      "CTA cố định trên Header",
+      "#download",
+      "Tất cả người truy cập",
+      "Duy trì điểm chuyển đổi xuyên suốt website, giúp người dùng dễ dàng tải ứng dụng ở bất kỳ trang nào",
+      "TẢI NARRA MIỄN PHÍ (App Store / Google Play)"
+    ],
+    [
+      "-",
+      "CTA cố định cuối trang (Footer)",
+      "#footer",
+      "Tất cả người truy cập",
+      "Điều hướng nhanh đến các trang quan trọng, kênh mạng xã hội, chính sách và thông tin liên hệ",
+      "TẢI NARRA / THEO DÕI NARRA"
+    ],
+    [
+      "Secondary Pages - Các trang phụ"
+    ],
+    [
+      "6",
+      "Chi tiết bài viết (Article Detail)",
+      "/blog/[slug]",
+      "Người học tìm kiếm kiến thức và thông tin",
+      "Cung cấp nội dung chuyên sâu theo từng chủ đề, gia tăng organic traffic, xây dựng độ tin cậy và dẫn dắt người đọc từ nhu cầu học tập đến trải nghiệm Narra.",
+      "KHÁM PHÁ NARRA / TẢI NARRA MIỄN PHÍ"
+    ],
+    [
+      "7",
+      "Danh mục hỗ trợ (Help Category)",
+      "/ho-tro/[category]",
+      "Người dùng cần hướng dẫn theo từng nhóm vấn đề",
+      "Hiển thị các bài hướng dẫn thuộc nhóm Bắt đầu sử dụng, Tài khoản, Tính năng & AI Tutor, Gói học, Thanh toán và Hỗ trợ kỹ thuật.",
+      "ĐỌC HƯỚNG DẪN"
+    ],
+    [
+      "8",
+      "Chi tiết bài hướng dẫn (Help Article)",
+      "/ho-tro/[category]/[slug]",
+      "Người dùng cần giải đáp một vấn đề cụ thể",
+      "Cung cấp hướng dẫn sử dụng theo từng bước, kết hợp screenshot thực tế, giải thích tính năng và các lưu ý liên quan. Điều hướng đến bài viết liên quan hoặc kênh hỗ trợ trực tiếp khi cần.",
+      "LIÊN HỆ HỖ TRỢ / XEM HƯỚNG DẪN LIÊN QUAN"
+    ],
+    [
+      "9",
+      "Kết quả tìm kiếm hỗ trợ (Support Search Results)",
+      "/ho-tro/tim-kiem?q=[keyword]",
+      "Người dùng tìm kiếm thông tin hỗ trợ",
+      "Hiển thị các câu hỏi và bài hướng dẫn phù hợp với từ khóa tìm kiếm; hỗ trợ người dùng tiếp cận thông tin nhanh chóng.",
+      "ĐỌC HƯỚNG DẪN / LIÊN HỆ HỖ TRỢ"
+    ],
+    [
+      "10",
+      "Chính sách bảo mật (Privacy Policy)",
+      "/chinh-sach-bao-mat",
+      "Tất cả người dùng",
+      "Cung cấp thông tin về việc thu thập, sử dụng, lưu trữ và bảo vệ dữ liệu cá nhân, bao gồm dữ liệu liên quan đến trải nghiệm AI Tutor và giọng nói theo chính sách chính thức.",
+      "-"
+    ],
+    [
+      "11",
+      "Điều khoản sử dụng (Terms of Use)",
+      "/dieu-khoan-su-dung",
+      "Tất cả người dùng",
+      "Làm rõ các điều kiện sử dụng sản phẩm, quyền và trách nhiệm của người dùng và Narra.",
+      "-"
+    ],
+    [
+      "12",
+      "Chính sách thanh toán và hoàn tiền (Payment & Refund Policy)",
+      "/chinh-sach-thanh-toan",
+      "Người dùng trả phí hoặc có nhu cầu nâng cấp",
+      "Cung cấp thông tin về thanh toán, đăng ký gói học, gia hạn, hủy gói và hoàn tiền theo chính sách được phê duyệt.",
+      "LIÊN HỆ HỖ TRỢ"
+    ],
+    [],
+    [],
+    [
+      "Component dùng chung: Header & Footer global (áp dụng cho mọi trang, các tab trang chỉ ghi \"global\")"
+    ],
+    [
+      "Component",
+      "Thành phần",
+      "Nội dung",
+      "CTA",
+      "Định hướng hiển thị"
+    ],
+    [
+      "Header",
+      "Logo & Menu",
+      "Logo Narra. Menu gồm: Trang chủ, Về Narra, Giải pháp học tập, Gói học, Hỗ trợ, Câu chuyện & Tin tức.",
+      "TẢI NARRA MIỄN PHÍ",
+      "Header nằm ngang, logo bên trái, menu ở giữa, CTA nổi bật bên phải. Sticky khi cuộn trang. Đánh dấu menu của trang đang xem."
+    ],
+    [
+      "Footer",
+      "Brand Introduction",
+      "Narra tự hào là thương hiệu thuộc Galaxy Education, hệ sinh thái giáo dục trực tuyến với 19 năm phát triển, hơn 8 triệu học viên và 8.000+ giáo viên & cố vấn học tập. Kế thừa nền tảng công nghệ và kinh nghiệm giáo dục của Galaxy Education, Narra hướng đến xây dựng hệ thống giải pháp luyện tập giao tiếp đa ngôn ngữ cùng AI Tutor, giúp người học tự tin kết nối, phát triển khả năng diễn đạt và thể hiện tiếng nói của chính mình.",
+      "-",
+      "Logo và đoạn giới thiệu thương hiệu."
+    ],
+    [
+      "Footer",
+      "Navigation",
+      "Trang chủ, Về Narra, Giải pháp học tập, Gói học, Hỗ trợ, Câu chuyện & Tin tức.",
+      "-",
+      "Menu điều hướng nhanh, tên mục giống hệt menu trên header."
+    ],
+    [
+      "Footer",
+      "Contact Information",
+      "Email hỗ trợ: support.narra@ican.vn\nEmail hợp tác: partner.narra@ican.vn\nVP Hà Nội: Tầng 5, Tòa Diamond Plaza, 25 Lê Văn Lương, Phường Thanh Xuân, Hà Nội.\nVP HCM: Lầu 3A, tòa nhà 51-53 Võ Văn Tần, Phường Xuân Hòa, Thành phố Hồ Chí Minh, Việt Nam.",
+      "-",
+      "Thông tin liên hệ doanh nghiệp."
+    ],
+    [
+      "Footer",
+      "Social Media",
+      "Fanpage Facebook chính thức của Narra.",
+      "-",
+      "Icon Facebook dẫn tới fanpage chính thức. Không dùng Zalo."
+    ],
+    [
+      "Footer",
+      "Legal",
+      "Chính sách bảo mật, Điều khoản sử dụng, Chính sách thanh toán và hoàn tiền.\nDòng bản quyền: © 2026 Narra. A brand of Galaxy Education. All rights reserved.",
+      "-",
+      "Legal navigation cuối trang."
+    ],
+    [
+      "Footer",
+      "Download App",
+      "Bắt đầu trải nghiệm luyện tập cùng Narra.",
+      "TẢI NARRA",
+      "QR Code, App Store và Google Play khi có link chính thức."
+    ]
+  ]
+}

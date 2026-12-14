@@ -1,0 +1,43 @@
+/* Shared compact, direction-aware header. Homepage stays clear only over its sky hero. */
+body>header.smart-header{
+  position:sticky;
+  top:0;
+  z-index:50;
+  transform:translateY(0);
+  transition:transform .42s cubic-bezier(.22,1,.36,1),background-color .3s ease,box-shadow .3s ease,border-color .3s ease,backdrop-filter .3s ease;
+  will-change:transform;
+}
+body>header.smart-header.is-hidden{transform:translateY(calc(-100% - 8px))}
+body>header.smart-header .logo{width:120px}
+body>header.smart-header .language-picker{display:none!important}
+
+body>header.smart-header.is-home-hero-header{
+  position:fixed!important;
+  left:0;
+  right:0;
+}
+body>header.smart-header.is-home-hero-header:not(.is-past-home-hero){
+  background:transparent!important;
+  border-color:transparent!important;
+  box-shadow:none!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+}
+body>header.smart-header.is-home-hero-header:not(.is-past-home-hero) .logo img{
+  filter:grayscale(1) brightness(0);
+}
+
+@media(max-width:1150px){
+  body>header.smart-header>.logo{margin-inline-end:auto}
+}
+@media(max-width:520px){
+  body>header.smart-header .logo{width:92px}
+}
+@media(prefers-reduced-motion:reduce){
+  body>header.smart-header{transition:none}
+}
+
+@media(max-width:1150px){
+ body>header.smart-header nav.open{position:absolute!important;top:100%;left:auto;right:4%;width:min(360px,calc(100vw - 32px));max-height:calc(100vh - 90px);overflow-y:auto;padding:18px;border-radius:0 0 20px 20px;gap:6px;box-sizing:border-box}
+ body>header.smart-header nav.open a{align-self:stretch;padding:10px 14px}
+}

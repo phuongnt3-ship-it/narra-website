@@ -1,0 +1,38 @@
+/* One shared header treatment for every route. */
+@media (min-width:1200px){
+  body header,body:has(.reference-home) header{padding-left:max(12%,calc((100% - 1500px)/2));padding-right:max(12%,calc((100% - 1500px)/2));gap:14px}
+  body header nav{gap:clamp(10px,1.45vw,24px)}
+  body header nav a{font-size:clamp(.7rem,.85vw,.85rem);white-space:nowrap}
+  body header>.button{background:#efedff;border-color:#dcd7ff;color:#6a60d5;padding:10px 15px;font-size:.78rem;white-space:nowrap}
+}
+header nav{position:relative;isolation:isolate}
+body header nav a,body header nav a:first-child,body:not(:has(.reference-home)) header nav a.active,body:has(.reference-home) header nav a:first-child{background:transparent;border-radius:999px;padding:8px 18px;z-index:1;transition:color .25s ease}
+header nav .nav-highlight{position:absolute;z-index:0;left:0;top:0;width:var(--nav-width,0px);height:var(--nav-height,0px);transform:translate(var(--nav-x,0px),var(--nav-y,0px));background:#effbc8;border-radius:999px;pointer-events:none;transition:transform .35s cubic-bezier(.22,1,.36,1),width .35s cubic-bezier(.22,1,.36,1),height .25s ease,opacity .2s ease;opacity:var(--nav-visible,0)}
+header nav a:focus-visible{outline:2px solid #887efb;outline-offset:2px}
+#app.route-enter{animation:route-enter .32s ease both}
+@keyframes route-enter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+/* Reset legacy footer link rules identically for the in-page and shared footer. */
+.ref-footer a:not(.logo){display:inline;margin:0;color:inherit}
+.ref-footer .ref-footer-nav a{color:#cdf56b}
+.ref-footer .ref-footer-contact a{color:#fff}
+.ref-footer .ref-footer-contact b{color:#cdf56b}
+.ref-footer .ref-brand img{mix-blend-mode:lighten}
+.ref-footer .ref-footer-contact{padding-left:36px}
+.ref-footer .ref-footer-contact p{position:relative}
+.ref-footer .ref-footer-contact svg{position:absolute;width:25px;height:25px;left:-36px;top:1px;fill:#fff}
+.ref-footer .ref-footer-contact svg .ref-contact-line{fill:none;stroke:#111;stroke-width:1.8}
+.ref-footer .ref-social-icons{align-items:center;gap:22px;flex-wrap:wrap}
+@media(max-width:800px){header nav{position:absolute}header nav .nav-highlight{transition:transform .28s ease,width .28s ease,height .2s ease,opacity .2s ease}body header nav a{align-self:flex-start}}
+@media(max-width:600px){body header>.button{display:none}}
+@media(prefers-reduced-motion:reduce){header nav .nav-highlight,header nav a{transition:none!important}#app.route-enter{animation:none}}
+
+/* Shared content measure across the homepage and every secondary route. */
+:root{--site-content-max:1200px;--site-content-width:min(var(--site-content-max),87.5%)}
+.wrap,.reference-home .ref-wrap,body>footer.ref-footer .ref-wrap{width:var(--site-content-width);max-width:none;margin-left:auto;margin-right:auto}
+.reference-home .ref-hero-inner{width:var(--site-content-width);max-width:none}
+.brief-close{width:var(--site-content-width);max-width:none}
+@media(min-width:1200px){body header,body:has(.reference-home) header{padding-left:max(6.25%,calc((100% - var(--site-content-max))/2));padding-right:max(6.25%,calc((100% - var(--site-content-max))/2))}}
+
+/* Smooth repeating wave between the white hero and the black pain-point section. */
+.reference-home .ref-pain:before{top:-48px;height:48px;background-color:transparent;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 48' preserveAspectRatio='none'%3E%3Cpath fill='%23000' d='M0 24C8.84 31.18 17.67 37 32 37S55.16 31.18 64 24 81.67 11 96 11s23.16 5.82 32 13V48H0Z'/%3E%3C/svg%3E");background-repeat:repeat-x;background-position:left bottom;background-size:128px 48px}
+.reference-home .ref-pain:after{content:'';position:absolute;z-index:1;left:0;right:0;bottom:-48px;height:48px;pointer-events:none;background-color:transparent;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 48' preserveAspectRatio='none'%3E%3Cpath fill='%23000' d='M0 24C8.84 16.82 17.67 11 32 11S55.16 16.82 64 24 81.67 37 96 37s23.16-5.82 32-13V0H0Z'/%3E%3C/svg%3E");background-repeat:repeat-x;background-position:left top;background-size:128px 48px}

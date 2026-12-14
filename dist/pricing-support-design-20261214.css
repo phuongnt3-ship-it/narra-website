@@ -1,0 +1,244 @@
+/* Pricing and support pages aligned to pages 4-5 of Website design.pdf. */
+.pricing-design,.support-design{overflow:hidden;background:#fff}
+/* Clip horizontal bleed without creating a scroll container around the sticky guide. */
+.support-design{overflow:clip}
+.pricing-design .wrap,.support-design .wrap{max-width:1200px}
+.pricing-badge,.support-badge{display:inline-flex;align-items:center;width:max-content;max-width:100%;padding:8px 18px;border-radius:999px;background:#cdf56b;color:#17151f;font-size:13px;font-weight:700;line-height:1.25}
+
+.pricing-hero{padding:90px 0 42px}
+#app .pricing-hero h1{max-width:760px;margin:26px 0 22px;font-size:48px!important;line-height:1.06;letter-spacing:-.055em}
+.pricing-hero p{max-width:760px;margin:0;font-size:17px;line-height:1.55}
+.pricing-plans-section{padding:0 0 70px}
+.pricing-plans-section .preview-plans{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:20px;max-width:none;width:100%;margin:0;align-items:stretch}
+.pricing-plans-section .plan{display:flex;flex-direction:column;min-width:0;padding:42px;border:0;border-radius:28px;background:#fff;box-shadow:0 8px 24px #17151f0b}
+.pricing-plans-section .plan.plus{
+  background:radial-gradient(ellipse at bottom right,#465a2a 0,transparent 55%),#17151f;
+  color:#fff;
+  border:0;
+  box-shadow:0 12px 28px #17151f32;
+  overflow:hidden;
+}
+.pricing-plans-section .plan.plus:before{display:none}
+.pricing-plans-section .plan h3{font-size:clamp(34px,3.5vw,52px);line-height:1;margin-bottom:28px}
+.pricing-plans-section .plan>p:first-of-type{color:#17151f;font-size:18px;font-weight:600;margin-bottom:4px}
+#app .pricing-plans-section .plan>p:nth-of-type(2){min-height:72px;font-size:14px;font-style:italic;line-height:1.5}
+.pricing-plans-section .price{margin:20px 0;padding:22px 24px;border-radius:20px;background:#f4f4f4;font-size:clamp(36px,4.2vw,58px);line-height:1.08}
+.pricing-plans-section .plan.plus .price{background:#ffffff0d;color:#cdf56b}
+.pricing-plans-section .price span{display:block;margin-top:8px;color:#25222c;font-size:15px;font-style:italic}
+.pricing-plans-section .plan.plus .plan-title .badge{color:#000}
+.pricing-plans-section #plus-price>span{display:inline-block;margin:0 0 0 .4em;white-space:nowrap}
+.pricing-plans-section .billing{order:0;margin:16px 0 8px;padding:0;background:transparent;gap:10px}
+.pricing-plans-section .billing button{border:1px solid #887efb;background:white;font-weight:600}
+.pricing-plans-section .billing button.active{background:#887efb;color:white;box-shadow:none}
+.pricing-plans-section .checklist{margin:4px 0 28px}
+.pricing-plans-section .checklist li{font-size:15px;line-height:1.45}
+.pricing-plans-section .plan .button{margin-top:auto;border-radius:999px}
+#app .pricing-plans-section .plan:not(.plus) .button,
+#app .home-plan-summary article:first-child .button.home-plan-cta{
+  background:#17151f;color:#fff;border-color:transparent;box-shadow:none;
+}
+.pricing-plans-section .plan.plus>p,
+.pricing-plans-section .plan.plus .price span,
+.pricing-plans-section .plan.plus .price p{color:#e1dfe9}
+.pricing-plans-section .plan.plus .checklist li::before{color:#cdf56b}
+.pricing-plans-section .plan.plus .billing button{background:#ffffff12;color:#fff;border-color:#ffffff50}
+.pricing-plans-section .plan.plus .billing button.active,
+#app .pricing-plans-section .plan.plus .button,
+#app .home-plan-summary article+article .button.home-plan-cta{
+  background:#cdf56b;color:#17151f;border-color:transparent;box-shadow:none;
+}
+.pricing-note{display:flex;align-items:center;gap:20px;margin-top:20px;padding:22px 30px;border-radius:22px;background:#effdcb;box-shadow:0 8px 22px #17151f12}
+.pricing-note span{flex:1;line-height:1.5}
+.pricing-note::before{
+  content:'';
+  width:76px;
+  height:76px;
+  flex:none;
+  background:url('assets/pricing-note-20261214.png') center / contain no-repeat;
+}
+.pricing-note .button{flex:0 0 auto;padding:14px 24px}
+
+.pricing-benefits{padding:80px 0 100px}
+.pricing-benefits h2{margin:25px 0 58px;font-size:clamp(40px,5vw,68px);line-height:1.05;letter-spacing:-.055em}
+.pricing-benefit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.pricing-benefit-grid article{position:relative;min-height:200px;padding:16px 24px 22px;border-radius:18px;background:#effbc8;box-shadow:0 9px 20px #17151f0d}
+.pricing-benefit-grid article::before{
+  content:'';
+  position:absolute;
+  top:0;
+  right:0;
+  width:73px;
+  height:73px;
+  background:
+    radial-gradient(circle at 0 100%,transparent 17px,var(--site-page-bg) 18px) top left / 18px 18px,
+    radial-gradient(circle at 0 100%,transparent 17px,var(--site-page-bg) 18px) bottom right / 18px 18px,
+    radial-gradient(circle at 18px 37px,var(--site-page-bg) 17px,transparent 18px) top right / 55px 55px,
+    linear-gradient(var(--site-page-bg),var(--site-page-bg)) top right / 37px 55px,
+    linear-gradient(var(--site-page-bg),var(--site-page-bg)) top right / 55px 37px;
+  background-repeat:no-repeat;
+  pointer-events:none;
+}
+.pricing-benefit-plus{position:absolute;z-index:2;top:0;right:0;width:45px;height:45px;display:grid;place-items:center;border-radius:50%;background:#cdf56b;color:#17151f;font:400 36px/1 'Narra Poppins',Poppins,sans-serif}
+.pricing-benefit-grid img{display:block;width:80px;height:62px;object-fit:contain;margin:0 0 14px}
+#app .pricing-benefit-grid h3{max-width:205px;margin:0 0 12px;font-size:17px!important;font-weight:600!important;line-height:1.2!important}
+.pricing-benefit-grid p{margin:0;font-size:13px;font-weight:400;line-height:1.4}
+
+.narra-comparison{padding:80px 0}
+.narra-comparison-card{background:#fff;border:0;border-radius:36px;padding:54px 42px;box-shadow:0 12px 32px #3429690d}
+.narra-comparison table tbody tr:not(.comparison-group) th,
+.narra-comparison table tbody td:not(.is-available):not(.is-unavailable){font-size:16px}
+.narra-comparison-heading{margin-bottom:34px}.narra-comparison-heading h2{font-size:clamp(38px,4.2vw,58px)!important;letter-spacing:-.045em}
+.narra-pricing-faq{padding:0 0 90px}
+.narra-pricing-faq>.wrap{background:#fff;border:0;border-radius:36px;padding:54px 42px;box-shadow:none}
+#app .narra-pricing-faq>.wrap>h2{font-size:clamp(36px,4.2vw,56px);letter-spacing:-.04em}
+.pricing-faq-more,.support-faq-more{display:flex;align-items:center;gap:24px;margin-top:34px;padding:20px 28px;border-radius:22px;background:#dcd3fb}
+.pricing-faq-more span,.support-faq-more span{flex:1}
+.pricing-faq-more{background:#effdcb}
+.pricing-faq-more .button.secondary{background:#17151f;color:#fff;border-color:transparent}
+.pricing-faq-more .button.secondary:hover{background:#332e4d}
+.pricing-faq-more .button,.support-faq-more .button{flex:0 0 auto}
+.pricing-closing{padding:40px 0 clamp(48px,6vw,88px)}
+.pricing-closing-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px}
+.pricing-closing h2{margin:25px 0 12px;font-size:clamp(44px,5vw,72px);line-height:1.05;letter-spacing:-.055em}
+.pricing-closing p{font-size:17px}.pricing-closing img{display:block;width:100%;max-height:520px;object-fit:contain;object-position:center bottom}
+
+.support-hero{padding:90px 0 55px}
+#app .support-hero h1{max-width:780px;margin:26px 0 10px;font-size:48px!important;line-height:1.04;letter-spacing:-.055em}
+.support-subheadline{max-width:760px;margin:0 0 20px;color:#887efb;font-size:clamp(21px,2.2vw,30px);font-weight:600;line-height:1.25}
+.support-description{max-width:750px;font-size:17px;line-height:1.55}
+.support-search-shell{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  width:100%;
+  margin:48px auto 0;
+  padding:6px;
+  border-radius:999px;
+  background:#fff;
+  box-shadow:0 6px 18px rgb(23 21 31 / 10%);
+}
+.support-search-shell label{position:relative;min-width:0}
+.support-search-shell label .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.support-search-shell input{width:100%;height:44px;border:0;outline:0;padding:0 clamp(10px,2.5vw,26px);background:transparent;font:inherit}
+.support-search-shell:focus-within{outline:2px solid #887efb;outline-offset:3px}
+.support-search-shell>button{
+  height:44px;
+  padding:0 clamp(10px,3vw,28px);
+  border:0;
+  border-radius:999px;
+  background:#000;
+  color:#fff;
+  font-size:13px;
+  font-weight:700;
+  white-space:nowrap;
+}
+.support-search-shell>button:hover{background-color:#242424}
+.support-search-shell>button{display:inline-flex;align-items:center;gap:8px}
+.support-search-shell>button::before{
+  content:'';
+  width:17px;
+  height:17px;
+  flex:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='10' cy='10' r='6'/%3E%3Cpath d='m14.5 14.5 5 5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.support-keywords{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 18px 0}
+.support-keywords button{border:1px solid #887efb;border-radius:999px;padding:5px 14px;background:transparent;font-size:13px;line-height:1.4;cursor:pointer}
+
+.support-faq{padding:55px 0 95px}
+.support-faq>.wrap{padding:52px 42px;border-radius:36px;background:#fff;border:0}
+.support-faq-more{
+  padding:12px clamp(16px,3.5vw,32px);
+  border-radius:26px;
+  background:#d6d1fa;
+  color:#17151f;
+}
+#app .support-faq-more .button.secondary{
+  padding:8px 24px;
+  border:2px solid #887efb;
+  background:#fff;
+  color:#17151f;
+  box-shadow:none;
+  text-align:center;
+}
+#app .support-faq-more .button.secondary:hover{background:#f4f2ff}
+.support-faq-heading{text-align:center;max-width:800px;margin:auto}
+.support-faq-heading h2{margin:0 0 12px;font-size:clamp(40px,4.5vw,62px);letter-spacing:-.045em}
+.support-faq .filter-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0}
+.support-faq .filter-tabs button{flex:0 0 auto;padding:10px 16px;border-color:#d6d0ff;white-space:nowrap}
+.support-faq .filter-tabs button.active{background:#cdf56b;border-color:#cdf56b;color:#17151f}
+.support-faq .brief-question-list details{padding:0;border:0;border-bottom:1px solid #ddd7ea;background:transparent;border-radius:0}
+.support-faq .brief-question-list summary{padding:20px 0;font-weight:600}
+.support-faq .brief-question-list details p{padding:0 38px 20px 0;color:#5f5b6c}
+
+.support-guides{padding:85px 0 110px}
+.support-guides h2{max-width:760px;margin:26px 0 12px;font-size:clamp(42px,5vw,68px);line-height:1.05;letter-spacing:-.05em}
+.support-guides>.wrap>p{max-width:720px;margin-bottom:40px}
+.support-guide-layout{display:grid;grid-template-columns:285px 1fr;gap:26px;align-items:start}
+.support-guide-nav{display:grid;gap:8px;padding:12px;border-radius:28px;background:#17151f}
+.support-guide-layout>.support-guide-nav{position:sticky;top:96px;max-height:calc(100dvh - 112px);overflow-y:auto}
+.support-guide-nav button{display:grid;gap:4px;border:0;border-radius:18px;padding:18px;text-align:left;background:#332e34;color:#fff;cursor:pointer}
+.support-guide-nav button.active{background:#f1f9d4;color:#66762f}
+.support-guide-nav button strong{font-size:16px}.support-guide-nav button span{font-size:12px;font-style:italic;line-height:1.35;opacity:.78}
+.support-guide-panels{min-width:0}
+.support-guide-panel h3{margin:0 0 24px;color:#887efb;font-size:clamp(34px,4vw,54px);font-style:italic;font-weight:500}
+.support-guide-panel details{padding:0;border:0;border-bottom:2px solid #cdf56b;background:transparent;border-radius:0}
+.support-guide-panel summary{padding:22px 44px 22px 0;font-size:18px;font-weight:600}
+.support-guide-panel details p{padding:0 40px 22px 0;color:#4f4a58;line-height:1.65}
+
+.support-contact{padding:80px 0 100px}
+.support-contact h2{max-width:780px;margin:26px 0 14px;font-size:clamp(42px,5vw,68px);line-height:1.06;letter-spacing:-.05em}
+.support-contact-intro{max-width:760px;margin-bottom:36px;line-height:1.55}
+.support-contact .brief-contact{display:grid;grid-template-columns:1fr 1.1fr;gap:24px}
+.support-contact-info{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.support-contact-card{display:flex;flex-direction:column;gap:7px;min-height:110px;padding:24px;border-radius:22px;background:#17151f;color:white;text-decoration:none}
+.support-contact-card span{font-size:13px;color:#d8d4df;word-break:break-word}
+.support-contact-visual{grid-column:1/-1;min-height:300px;display:grid;place-items:center;border-radius:28px;background:linear-gradient(145deg,#17151f,#33285a);overflow:hidden}
+.support-contact-visual img{width:65%;max-height:300px;object-fit:contain;filter:drop-shadow(0 20px 24px rgba(0,0,0,.28))}
+.support-contact form{padding:30px;border-radius:28px;background:#f3f0ff}
+.support-contact input,.support-contact select,.support-contact textarea{width:100%;box-sizing:border-box;font:inherit;padding:13px 15px;border:1px solid #d8d3ef;border-radius:14px;background:white}
+.support-contact select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#887efb 50%),linear-gradient(135deg,#887efb 50%,transparent 50%);background-position:calc(100% - 18px) 54%,calc(100% - 12px) 54%;background-size:6px 6px;background-repeat:no-repeat}
+.support-contact textarea{min-height:150px}
+
+@media(max-width:900px){
+  .pricing-plans-section .preview-plans{grid-template-columns:1fr}.pricing-benefit-grid{grid-template-columns:repeat(2,1fr)}
+  .support-guide-layout{grid-template-columns:230px 1fr}
+  .support-contact .brief-contact{grid-template-columns:1fr}.pricing-closing-grid{grid-template-columns:1fr 45%;gap:20px}
+}
+@media(max-width:650px){
+  .pricing-hero,.support-hero{padding:54px 0 34px}#app .pricing-hero h1,#app .support-hero h1{font-size:36px!important}
+  .pricing-plans-section .plan{padding:28px}.pricing-note,.pricing-faq-more,.support-faq-more{align-items:flex-start;flex-direction:column;padding:20px}
+  .pricing-benefits{padding:58px 0 70px}.pricing-benefits h2{margin-bottom:42px}.pricing-benefit-grid{grid-template-columns:1fr;gap:30px}
+  .narra-comparison{padding:55px 0}.narra-comparison-card,.narra-pricing-faq>.wrap,.support-faq>.wrap{padding:30px 20px;border-radius:24px}
+  .pricing-closing-grid{grid-template-columns:1fr}.pricing-closing img{max-height:360px}
+  .support-keywords{padding-inline:0}
+  .support-faq{padding:36px 0 66px}.support-faq .filter-tabs{display:flex;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding-bottom:5px}.support-faq .filter-tabs button{flex:0 0 auto;padding:10px 16px}
+  .support-guides{padding:60px 0 75px}.support-guide-layout{grid-template-columns:1fr}.support-guide-nav{display:flex;overflow-x:auto;border-radius:22px;scrollbar-width:none}.support-guide-nav::-webkit-scrollbar{display:none}.support-guide-nav button{flex:0 0 190px}
+  .support-guide-layout>.support-guide-nav{top:88px;z-index:3;max-height:none;overflow-y:hidden}
+  .support-contact{padding:60px 0 70px}.support-contact-info{grid-template-columns:1fr}.support-contact-visual{grid-column:auto}.support-contact form{padding:24px}
+}
+
+/* Pricing closing spacing, FAQ CTA, and support guide dividers. */
+#app .pricing-faq-more .button.secondary{background:#fff;color:#17151f;border:1.5px solid #000}
+#app .pricing-faq-more .button.secondary:hover{background:#f4f4f4;color:#17151f;border-color:#000}
+#app .narra-pricing-faq{padding-bottom:36px}
+#app .pricing-closing{padding:20px 0 12px}
+#app .support-guide-panel details{border-bottom-color:#a2c251}
+
+/* Support contact layout follows the supplied reference; keep the usable form. */
+#app .support-contact .brief-contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+#app .support-contact h2{margin:26px 0 28px;max-width:none}
+#app .support-contact-intro{max-width:none;margin:0 0 28px}
+#app .support-contact-info{display:grid;grid-template-columns:1fr;gap:16px}
+#app .support-contact-card{min-height:0;display:flex;padding:26px 32px;border-radius:22px;background:#000;color:#cdf56b}
+#app .support-contact-emails{display:block}
+#app .support-contact-emails p{margin:0;font-size:16px;line-height:1.6}
+#app .support-contact-emails a{color:#fff;overflow-wrap:anywhere}
+#app .support-contact-facebook{flex-direction:row;align-items:center;justify-content:space-between;gap:20px;font-size:16px}
+#app .support-contact-facebook span{font-size:16px;color:#cdf56b}
+#app .support-contact-facebook img{width:48px;height:48px;flex:none;object-fit:contain}
+#app .support-contact form{background:#fff;box-shadow:0 9px 24px rgba(37,31,76,.15)}
+@media(max-width:900px){#app .support-contact .brief-contact{grid-template-columns:1fr;gap:28px}}
+@media(max-width:650px){#app .support-contact-card{padding:20px;border-radius:18px}#app .support-contact-emails p,#app .support-contact-facebook span{font-size:14px}}
+
+/* Căn giữa nút gửi và giảm sắc độ chữ trong lựa chọn chủ đề. */
+#app .support-contact #contact-form > button{justify-self:center}
+#app .support-contact #contact-topic{color:#767383}

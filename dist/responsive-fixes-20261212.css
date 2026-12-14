@@ -1,0 +1,196 @@
+/* Blend the existing white-backed logo into the frosted header. */
+body>header .logo img{mix-blend-mode:normal}
+body>header>.button.download{white-space:nowrap;flex-shrink:0}
+#app .reference-home .ref-intro .button.secondary{background:#fff}
+@media(max-width:1150px){body>header .language-picker{margin-left:auto}body>header>.button.download{margin-left:0}}
+@media(max-width:1150px){.reference-home .ref-social-inner>h2 br{display:none}}
+.about-audience-grid h3 .audience-age{font-size:.65em;font-weight:400;white-space:nowrap}
+/* Keep the portrait backdrop inside the image area at every card width. */
+.about-audience-grid article:after{top:14px;height:auto;aspect-ratio:544/724;clip-path:inset(78px 0 0 round 14px)}
+@media (min-width:768px) and (max-width:1100px){.about-audience-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+/* Open the compact navigation before the full menu and CTA run out of space. */
+@media (min-width:951px) and (max-width:1150px){
+ body>header{height:80px;gap:20px;padding:0 4%}
+ body>header nav{display:none;position:absolute;top:80px;left:0;right:0;background:#fff;padding:25px;box-shadow:0 20px 30px #17151f10;align-items:stretch;gap:22px}
+ body>header nav.open{display:flex;flex-direction:column}
+ body>header nav a{align-self:flex-start;font-size:15px}
+ body>header .language-picker{margin-left:auto}
+ body>header .menu{display:block}
+}
+/* Match the two final CTA texts and reduce empty space around the tutor cards. */
+#app .reference-home .ref-final .ref-price,#app .reference-home .ref-final .ref-download p{font-size:19.2px;line-height:1.4;font-weight:400}
+@media(min-width:901px) and (prefers-reduced-motion:no-preference){
+ .reference-home .ref-tutors.ref-tutor-story{height:310vh}
+ .reference-home .ref-tutor-sticky{height:calc(100vh - 88px);min-height:0;background-color:transparent;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 48' preserveAspectRatio='none'%3E%3Cpath fill='%23000' d='M0 24C8.84 16.82 17.67 11 32 11S55.16 16.82 64 24 81.67 37 96 37s23.16-5.82 32-13V0H0Z'/%3E%3C/svg%3E");background-repeat:repeat-x;background-position:left top;background-size:128px 48px}
+}
+
+/* Story cards: suspended fronts flip to reveal the existing brand story. */
+#app .about-story{min-height:0;padding:80px 0 110px;overflow:visible}
+#app .about-story .about-story-inner{position:relative;top:auto;display:block;padding-top:0}
+.story-card-grid{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-top:78px;align-items:start}
+.story-card-grid:before{content:'';position:absolute;top:8px;left:4%;right:4%;height:22px;border-bottom:2px solid #c6c3d2;border-radius:0 0 50% 50%}
+.story-flip-card{position:relative;display:block;width:100%;height:460px;padding:0;border:0;background:transparent;text-align:left;cursor:pointer;perspective:1200px;font:inherit;color:#17151f}
+.story-flip-card:nth-child(even){margin-top:28px}
+.story-flip-card:before{content:'';position:absolute;bottom:100%;left:50%;height:54px;border-left:2px solid #c6c3d2}
+.story-flip-card:nth-child(even):before{height:82px}
+.story-flip-card:after{content:'';position:absolute;top:-10px;left:calc(50% - 7px);width:14px;height:14px;border:2px solid #a6a2b4;border-radius:50%;background:#fff;z-index:2}
+.story-flip-inner{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.22,1,.36,1);transform-origin:50% 0}
+.story-flip-card:nth-child(odd) .story-flip-inner{transform:rotate(-2deg)}
+.story-flip-card:nth-child(even) .story-flip-inner{transform:rotate(2deg)}
+.story-face{position:absolute;inset:0;display:flex;flex-direction:column;gap:16px;padding:16px;border-radius:22px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;box-shadow:0 14px 24px #17151f20}
+.story-front{background:#f5f4f8}.story-image{height:65%;background:#eeecff;border-radius:14px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.story-image img{width:100%;height:100%;object-fit:contain}.story-card-title,.story-back-title{font-size:clamp(18px,1.5vw,23px);line-height:1.3;font-weight:600}.story-card-arrow{margin-top:auto;align-self:flex-end;color:#887efb;font-size:24px}
+.story-back{transform:rotateY(180deg);background:linear-gradient(145deg,#eeecff,#fff 70%,#ecf9cf);overflow-y:auto}.story-back-title{color:#6258ca}.story-card-body{font-size:16px;line-height:1.5;white-space:normal}
+.story-flip-card[aria-expanded=true] .story-flip-inner{transform:rotateY(180deg)}
+@media(hover:hover){}
+.story-flip-card:focus-visible{outline:3px solid #887efb;outline-offset:5px;border-radius:22px}
+@media(max-width:900px){.story-card-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:64px}.story-card-grid:before{display:none}.story-flip-card{height:440px}.story-flip-card:nth-child(even){margin-top:0}.story-flip-card:before,.story-flip-card:nth-child(even):before{height:34px}}
+@media(max-width:520px){#app .about-story{padding:60px 0 80px}.story-card-grid{gap:55px 14px;padding-top:50px}.story-flip-card{height:380px}.story-face{padding:12px;gap:10px}.story-card-title,.story-back-title{font-size:16px}.story-card-body{font-size:14px;line-height:1.45}}
+@media(prefers-reduced-motion:reduce){.story-flip-inner{transition:none}}
+
+/* Refine the suspended story cards using the proportions of the reference. */
+#app .about-story{padding:92px 0 120px}
+#app .story-heading{margin:0;color:#17151f;letter-spacing:-.035em}
+.story-card-grid{gap:clamp(18px,2.3vw,32px);padding:108px 8px 12px}
+.story-card-grid:before{top:30px;left:1%;right:1%;height:20px;border-color:#c5c3cf}
+.story-flip-card{height:430px;perspective:1500px}
+.story-flip-card:nth-child(even){margin-top:32px}
+.story-flip-card:before{height:64px}.story-flip-card:nth-child(even):before{height:96px}
+.story-flip-card:after{width:12px;height:12px;left:calc(50% - 6px);top:-8px;border-color:#a9a6b3}
+.story-face{padding:14px;gap:14px;border-radius:18px;box-shadow:0 12px 28px #29234714}
+.story-front{background:#f7f7f8}
+.story-image{height:auto;aspect-ratio:1 / 1;flex:none;border-radius:12px;background:#eeecff}
+.story-flip-card:first-child .story-image img{object-fit:contain}
+.story-card-title{font-size:clamp(18px,1.45vw,22px);line-height:1.25;letter-spacing:-.02em}
+.story-card-arrow{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#17151f;color:#fff;font-size:17px;line-height:1}
+.story-back{padding:22px;background:linear-gradient(140deg,#eeeaff 0%,#f8f7ff 58%,#eff9d5 100%)}
+.story-back-title{font-size:18px;color:#6258ca;letter-spacing:-.01em}
+.story-card-body{font-size:15px;line-height:1.5;color:#17151f}
+@media(max-width:900px){.story-card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:66px 24px;padding-top:88px}.story-card-grid:before{display:none}.story-flip-card{height:470px}.story-flip-card:nth-child(even){margin-top:0}.story-flip-card:before,.story-flip-card:nth-child(even):before{height:42px}.story-image{height:60%;aspect-ratio:auto}.story-image img{object-fit:contain}}
+@media(max-width:600px){#app .about-story{padding:70px 0 90px}.story-card-grid{grid-template-columns:minmax(0,1fr);gap:52px;padding:75px 0 0}.story-flip-card{height:450px;max-width:370px;margin-inline:auto}.story-face{padding:15px}.story-back{padding:22px}.story-card-title,.story-back-title{font-size:20px}.story-card-body{font-size:16px;line-height:1.5}.story-image{height:66%}}
+
+/* Suspended cards sway gently; a soft brand-colour sheen moves across each face. */
+@keyframes story-sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@keyframes story-sheen{0%{transform:translateX(-115%) rotate(18deg)}100%{transform:translateX(115%) rotate(18deg)}}
+.story-flip-card{transform-origin:50% -64px;animation:story-sway 5.8s ease-in-out infinite}
+.story-flip-card:nth-child(2){animation-duration:6.6s;animation-delay:-2.1s;transform-origin:50% -96px}
+.story-flip-card:nth-child(3){animation-duration:6.1s;animation-delay:-3.8s}
+.story-flip-card:nth-child(4){animation-duration:7s;animation-delay:-1.3s;transform-origin:50% -96px}
+.story-face::after{content:'';position:absolute;inset:-45% -30%;z-index:1;pointer-events:none;background:linear-gradient(100deg,transparent 28%,rgba(255,255,255,.12) 38%,rgba(205,245,107,.18) 46%,rgba(136,126,251,.18) 53%,rgba(255,255,255,.38) 60%,transparent 70%);opacity:.48;animation:story-sheen 6.5s ease-in-out infinite;}
+.story-flip-card:nth-child(2) .story-face::after{animation-delay:-1.5s}.story-flip-card:nth-child(3) .story-face::after{animation-delay:-3s}.story-flip-card:nth-child(4) .story-face::after{animation-delay:-4.5s}
+.story-flip-card[aria-expanded=true] .story-face::after,.story-flip-card:focus-visible .story-face::after{opacity:.7}
+@media(hover:hover){.story-flip-card:hover .story-face::after{opacity:.7;animation-duration:2.8s}}
+@media(max-width:900px){.story-flip-card,.story-flip-card:nth-child(even){transform-origin:50% -42px}}
+@media(prefers-reduced-motion:reduce){.story-flip-card,.story-face::after{animation:none}.story-face::after{opacity:.18;transform:none}}
+
+/* Reference motion: a card pivots from its hanger while its face turns in 3D. */
+@keyframes story-sway-ref{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes story-sway-interaction{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+@keyframes story-holographic{0%,100%{background-position:0% 20%,100% 90%,50% 50%}50%{background-position:100% 80%,0% 10%,50% 50%}}
+.story-flip-card{animation-name:story-sway-ref;animation-duration:4.8s}
+.story-flip-card:nth-child(2){animation-duration:5.4s}.story-flip-card:nth-child(3){animation-duration:4.5s}.story-flip-card:nth-child(4){animation-duration:5.7s}
+.story-flip-card:nth-child(odd) .story-flip-inner,.story-flip-card:nth-child(even) .story-flip-inner{transform:rotateY(0deg)}
+.story-flip-inner{transition:transform .85s cubic-bezier(.22,.7,.2,1)}
+.story-flip-card[aria-expanded=true] .story-flip-inner{transform:rotateY(180deg)}
+.story-flip-card[aria-expanded=true]{animation-name:story-sway-interaction;animation-duration:3.6s}
+.story-back{background-color:#f3f1ff;background-image:radial-gradient(ellipse at 20% 18%,rgba(136,126,251,.30),transparent 48%),radial-gradient(ellipse at 78% 72%,rgba(205,245,107,.32),transparent 50%),linear-gradient(130deg,#f9f8ff,#e9e6ff 45%,#f8fbea);background-size:160% 160%,160% 160%,100% 100%;animation:story-holographic 6s ease-in-out infinite}
+.story-face::after{background:linear-gradient(105deg,transparent 28%,rgba(255,255,255,.14) 39%,rgba(205,245,107,.24) 46%,rgba(136,126,251,.25) 53%,rgba(255,255,255,.48) 60%,transparent 72%);opacity:.48}
+@media(hover:hover){.story-flip-card:hover{animation-name:story-sway-interaction;animation-duration:3.6s}.story-flip-card:hover .story-face::after{opacity:.8}}
+@media(prefers-reduced-motion:reduce){.story-flip-card,.story-back,.story-face::after{animation:none}.story-flip-inner{transition:none}}
+
+/* A small arched hanger sits over the card's top edge, joining it to the cord. */
+.story-flip-card:after{content:'';top:-13px;left:calc(50% - 12px);width:24px;height:23px;border:0;border-radius:0;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 23'%3E%3Cpath fill='%23b0aeba' d='M4 18h16v3H4z'/%3E%3Cpath fill='%23b0aeba' d='M5 18v-6a7 7 0 0 1 14 0v6h-3v-6a4 4 0 0 0-8 0v6z'/%3E%3Ccircle cx='12' cy='12' r='1.5' fill='%23b0aeba'/%3E%3C/svg%3E") center/contain no-repeat;z-index:3;pointer-events:none}
+
+/* Neutral cards by default; only the hovered card catches light at the pointer. */
+.story-front,.story-back{background:#f2f2f4;background-image:none;animation:none}
+.story-face::after{inset:0;transform:none;animation:none!important;opacity:0!important;transition:opacity .2s ease;pointer-events:none;background:radial-gradient(circle 130px at var(--shine-x,50%) var(--shine-y,50%),rgba(136,126,251,.36),rgba(205,245,107,.22) 40%,rgba(255,255,255,.12) 65%,transparent 100%)}
+.story-back::after{background:radial-gradient(circle 130px at var(--shine-back-x,50%) var(--shine-y,50%),rgba(136,126,251,.36),rgba(205,245,107,.22) 40%,rgba(255,255,255,.12) 65%,transparent 100%)}
+@media(hover:hover){.story-flip-card:hover .story-face::after{opacity:1!important}}
+@media(prefers-reduced-motion:reduce){.story-face::after{animation:none!important}}
+
+/* A soft pearlescent reflection: broad overlapping brand-colour fields follow the pointer. */
+.story-face::after{--reflection-x:var(--shine-x,50%);background:radial-gradient(ellipse 110% 85% at calc(var(--reflection-x) - 30%) calc(var(--shine-y,50%) - 24%),rgba(182,123,234,.25),transparent 72%),radial-gradient(ellipse 115% 90% at calc(var(--reflection-x) + 30%) calc(var(--shine-y,50%) - 12%),rgba(136,126,251,.22),transparent 74%),radial-gradient(ellipse 105% 90% at calc(var(--reflection-x) + 8%) calc(var(--shine-y,50%) + 32%),rgba(205,245,107,.26),transparent 74%),radial-gradient(ellipse 70% 65% at var(--reflection-x) var(--shine-y,50%),rgba(255,255,255,.26),transparent 75%)}
+.story-back::after{--reflection-x:var(--shine-back-x,50%)}
+/* Layer wide, translucent reflections for a smoother pearlescent finish. */
+.story-face::after{background:radial-gradient(ellipse 100% 90% at calc(var(--reflection-x) - 38%) calc(var(--shine-y,50%) - 20%),rgba(182,123,234,.29),transparent 76%),radial-gradient(ellipse 110% 95% at calc(var(--reflection-x) + 32%) calc(var(--shine-y,50%) - 28%),rgba(136,126,251,.27),transparent 78%),radial-gradient(ellipse 115% 100% at calc(var(--reflection-x) + 25%) calc(var(--shine-y,50%) + 34%),rgba(205,245,107,.28),transparent 76%),radial-gradient(ellipse 90% 85% at calc(var(--reflection-x) - 15%) calc(var(--shine-y,50%) + 35%),rgba(136,126,251,.13),transparent 80%),radial-gradient(ellipse 80% 70% at var(--reflection-x) var(--shine-y,50%),rgba(255,255,255,.32),transparent 78%)}
+
+/* Keep the pointer light and primary-purple reflection beneath all card content. */
+.story-face::after{z-index:0;background:radial-gradient(circle 95px at var(--reflection-x,50%) var(--shine-y,50%),rgba(255,255,255,.85),rgba(255,255,255,.18) 45%,transparent 100%),radial-gradient(ellipse 115% 95% at calc(var(--reflection-x,50%) - 28%) calc(var(--shine-y,50%) - 18%),rgba(136,126,251,.35),transparent 76%),radial-gradient(ellipse 115% 105% at calc(var(--reflection-x,50%) + 35%) calc(var(--shine-y,50%) + 28%),rgba(136,126,251,.23),transparent 80%)}
+.story-face>*{position:relative;z-index:1}
+/* A distinct, softly feathered white highlight tracks the pointer over purple. */
+.story-face::after{background:radial-gradient(circle 58px at var(--reflection-x,50%) var(--shine-y,50%),rgba(255,255,255,1) 0%,rgba(255,255,255,.85) 28%,rgba(255,255,255,0) 100%),radial-gradient(ellipse 115% 95% at calc(var(--reflection-x,50%) - 28%) calc(var(--shine-y,50%) - 18%),rgba(136,126,251,.46),transparent 76%),radial-gradient(ellipse 115% 105% at calc(var(--reflection-x,50%) + 35%) calc(var(--shine-y,50%) + 28%),rgba(136,126,251,.32),transparent 80%)}
+/* The front stays neutral; the back's two 180-degree rotations restore screen direction. */
+.story-front::after{display:none}
+.story-back::after{--reflection-x:var(--shine-x,50%)}
+/* Fine-line hanger, seated on the card edge. */
+.story-flip-card:after{top:-12px;left:calc(50% - 10px);width:20px;height:20px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 23'%3E%3Cg fill='none' stroke='%23a9a7b1' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 19h14M6.5 19v-6a5.5 5.5 0 0 1 11 0v6M9 19v-6a3 3 0 0 1 6 0v6'/%3E%3Ccircle cx='12' cy='12.5' r='1'/%3E%3C/g%3E%3C/svg%3E")}
+
+/* Cards rest until hovered; hovering turns and swings that card, clicking pins it open. */
+.story-flip-card,.story-flip-card[aria-expanded=true]{animation:none;transform:rotate(0deg);transition:transform .45s ease}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.story-flip-card:hover,.story-flip-card[aria-expanded=true]:hover{animation:story-sway-interaction 2.8s ease-in-out infinite}}
+@media(hover:hover){.story-flip-card:hover .story-flip-inner{transform:rotateY(180deg)}}
+
+/* Motion comes from a damped pointer impulse, not a repeating CSS swing. */
+.story-flip-card,.story-flip-card[aria-expanded=true],.story-flip-card:hover,.story-flip-card[aria-expanded=true]:hover{animation:none;transition:none}
+/* A soft white reflection sits over a restrained primary-purple gradient, under the text. */
+.story-back::after{background:radial-gradient(ellipse 90px 120px at var(--shine-x,50%) var(--shine-y,50%),rgba(255,255,255,.9),rgba(255,255,255,.32) 38%,transparent 75%),radial-gradient(ellipse 110% 90% at calc(var(--shine-x,50%) - 25%) calc(var(--shine-y,50%) - 20%),rgba(136,126,251,.32),transparent 75%),radial-gradient(ellipse 120% 110% at calc(var(--shine-x,50%) + 35%) calc(var(--shine-y,50%) + 25%),rgba(136,126,251,.21),transparent 78%)}
+
+/* Keep the reflection on the stationary card surface while the text scrolls. */
+.story-back{overflow:hidden}
+.story-back-title{flex:none}
+.story-back .story-card-body{display:block;flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-right:4px}
+
+/* Story cards follow their available width instead of keeping a fixed tall height. */
+@media(min-width:1801px){
+ .story-flip-card{height:auto;aspect-ratio:0.68;min-height:320px}
+ .story-front{gap:12px}
+ .story-card-arrow{flex:none}
+}
+@media(min-width:601px) and (width < 1200px){
+ .story-card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 24px;padding-top:88px;max-width:1100px;margin-inline:auto}
+ .story-card-grid:before{display:none}
+ .story-flip-card,.story-flip-card:nth-child(even){height:auto;aspect-ratio:.78;min-height:360px;max-height:470px;margin-top:0;transform-origin:50% -42px}
+ .story-flip-card:before,.story-flip-card:nth-child(even):before{height:42px}
+ .story-image{height:min(240px,53%);aspect-ratio:auto}
+}
+@media(max-width:600px){
+ .story-card-grid{grid-template-columns:minmax(0,1fr);gap:52px}
+ .story-flip-card{height:auto;aspect-ratio:.8;min-height:360px;max-height:450px}
+ .story-image{height:auto;aspect-ratio:1.15 / 1}
+}
+
+/* Keep story cards compact while preserving room for the image and readable back. */
+@media(min-width:601px) and (width < 1200px){
+ .story-flip-card,.story-flip-card:nth-child(even){min-height:320px;max-height:320px}
+ .story-image{height:min(195px,55%)}
+ .story-front{gap:12px}
+ .story-card-arrow{flex:none}
+}
+@media(max-width:600px){
+ .story-flip-card{min-height:340px;max-height:370px}
+ .story-image{height:min(220px,55%);aspect-ratio:auto}
+ .story-card-arrow{flex:none}
+}
+/* Keep decorative carousel cards inside the home page without changing sticky scrolling. */
+.reference-home{overflow-x:clip}
+@media(max-width:600px){
+  #app .solutions-tutor-display{min-height:700px;padding:24px;display:flex;flex-direction:column;align-items:stretch;gap:16px}
+  #app .solutions-tutor-copy{position:relative;inset:auto;width:auto;padding:0;font-size:14px;z-index:2}
+  #app .solutions-tutor-portrait{left:12%;bottom:0;width:76%;height:42%}
+  #app .solutions-tutor-portrait .solutions-tutor-person{height:180%;object-position:center top}
+}
+
+/* Compact mobile header and stack the purpose cards so copy keeps a readable measure. */
+@media(max-width:520px){
+ body>header{height:72px;padding:0 14px;gap:10px}
+ body>header .logo{width:96px}
+ body>header .menu{flex:none;padding:4px;font-size:23px;line-height:1}
+ body>header .language-picker{margin-left:auto}
+ #app .about-purpose{padding:56px 0}
+ #app .about-purpose h2{font-size:28px;margin-bottom:20px}
+ #app .about-purpose-grid{gap:18px}
+ #app .about-purpose-grid article{grid-template-columns:minmax(0,1fr);gap:14px;align-items:start;padding:24px}
+ #app .about-purpose-grid .about-icon{width:96px;justify-self:center}
+ #app .about-purpose-grid h3{text-align:center;font-size:1.5rem;margin:0 0 8px}
+ #app .about-purpose-grid p{font-size:16px;line-height:1.55}
+}

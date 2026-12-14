@@ -1,0 +1,29 @@
+/* Secondary pages use the same periwinkle, lime and rounded visual language. */
+.brief-hero{padding:95px 0 90px;background:linear-gradient(145deg,#fff 35%,#efedff)}
+.brief-hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.brief-hero h1{font-size:clamp(2.6rem,5vw,4.5rem);line-height:1.1;letter-spacing:-.045em;font-weight:700;margin:18px 0 24px}
+.brief-hero .lead{white-space:normal;line-height:1.55}
+.brief-hero img{width:100%;max-height:470px;object-fit:contain;border-radius:30px}
+.brief-section{padding:85px 0}.brief-section h2,.brief-close h2{font-size:clamp(2rem,3.6vw,3.3rem);line-height:1.2;font-weight:600;letter-spacing:-.035em;margin:0 0 22px}.brief-section p{line-height:1.55}.brief-intro{max-width:850px;font-size:1.1rem;margin-bottom:32px}
+.brief-light{background:#f1efff}.brief-grid{display:grid;gap:18px;margin-top:28px}.brief-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.brief-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.brief-grid article,.brief-story article{background:#fff;border:1px solid #ece9ff;border-radius:28px;padding:26px;box-shadow:0 12px 32px #2b26530b}.brief-grid article h3,.brief-story h3{font-size:1.25rem;font-weight:600;margin:0 0 10px}.brief-grid article p,.brief-story p{margin:0}.brief-story{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.brief-story .brief-story-card{padding:0;overflow:hidden;display:flex;flex-direction:column}.brief-story-visual{height:180px;display:grid;place-items:center;overflow:hidden;background:linear-gradient(145deg,#f0efff,#fff)}.brief-story-visual img{display:block;width:88%;height:88%;object-fit:contain}.brief-story-copy{padding:26px;flex:1}.brief-story-card:nth-child(2) .brief-story-visual{background:linear-gradient(145deg,#eefbc8,#fff)}.brief-story-card:nth-child(2) .brief-story-visual img{width:145px;height:145px}.brief-story-card:nth-child(3) .brief-story-visual{background:#f7f6ff}.brief-story-card:nth-child(3) .brief-story-visual img{width:min(76%,330px);height:auto}.brief-story-card:nth-child(4) .brief-story-visual{background:linear-gradient(145deg,#fff,#efedff)}.brief-story-card:nth-child(4) .brief-story-visual img{width:92%;height:96%;object-position:center bottom}
+.brief-close{background:#cdf56b;border-radius:36px;padding:60px 0;margin:20px auto 60px;width:min(1200px,90%)}.brief-close .wrap{width:90%}.brief-close p{max-width:750px}.brief-close .button{margin-top:14px}
+.brief-support-hero{text-align:center}.brief-support-hero .lead,.brief-support-hero p{margin-inline:auto;max-width:750px}.brief-search input,.brief-newsletter input{width:min(100%,650px);border:1px solid #ddd8ff;border-radius:999px;background:white;padding:18px 24px;font:inherit}.brief-search{display:block;margin-top:28px}.brief-newsletter{display:flex;gap:12px;flex-wrap:wrap}
+.brief-question-list,.brief-help-group{border-top:1px solid #ddd9ed}.brief-question-list p,.brief-help-item{padding:15px 0;border-bottom:1px solid #e2dff0;margin:0}.brief-help-group summary{cursor:pointer;font-weight:600;font-size:1.1rem;padding:18px 0}.brief-help-group>div{padding:0 20px 20px}.brief-help-item[hidden]{display:none}
+@media(max-width:800px){.brief-hero{padding:60px 0}.brief-hero-grid{grid-template-columns:1fr;gap:28px}.brief-hero img{max-height:310px}.brief-grid.two,.brief-grid.three,.brief-story{grid-template-columns:1fr}.brief-section{padding:55px 0}.brief-story-visual{height:155px}.brief-story-copy{padding:22px}}
+.brief-hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:-42px;position:relative;padding-bottom:30px}
+body > footer.ref-footer{background:#111;color:#fff;border-radius:36px 36px 0 0;padding:50px 0 55px}
+body > footer.ref-footer .ref-wrap{width:min(1200px,87.5%);margin-inline:auto}
+body > footer.ref-footer p{font-size:.85rem;line-height:1.65;color:#ddd}
+body > footer.ref-footer .ref-brand img{mix-blend-mode:lighten}
+body > footer.ref-footer .ref-footer-contact{padding-left:36px}
+body > footer.ref-footer .ref-footer-contact p{position:relative}
+body > footer.ref-footer .ref-footer-contact svg{position:absolute;width:25px;height:25px;left:-36px;top:1px;fill:#fff}
+body > footer.ref-footer .ref-footer-contact svg .ref-contact-line{fill:none;stroke:#111;stroke-width:1.8}
+body > footer.ref-footer .ref-social-icons{align-items:center;gap:22px;flex-wrap:wrap}
+body > footer.ref-footer .ref-legal{display:flex;flex-direction:column;gap:12px;color:#c1baff;font-size:.85rem;text-decoration:underline}
+body > footer.ref-footer .ref-copyright{border-top:1px solid #777;margin-top:36px;padding-top:18px;font-size:.8rem;font-style:italic;color:#eee}
+body > footer.ref-footer .ref-footer-nav a,body > footer.ref-footer .ref-footer-contact b{color:#cdf56b}
+@media(max-width:800px){.brief-hero-actions{margin-top:0}}
+.brief-search .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.brief-contact{display:grid;grid-template-columns:1fr 1fr;gap:48px}.brief-contact form{display:grid;gap:8px}.brief-contact input,.brief-contact textarea{font:inherit;padding:12px 15px;border:1px solid #d8d3ef;border-radius:14px}.brief-contact textarea{min-height:120px}.brief-contact button{justify-self:start;margin-top:10px}@media(max-width:800px){.brief-contact{grid-template-columns:1fr}}
