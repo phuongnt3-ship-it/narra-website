@@ -1,0 +1,141 @@
+/* Mobile typography and navigation, with homepage hero wrapping. */
+.home-mobile-download { display: none !important; }
+
+@media (max-width: 767px) {
+  body > header.smart-header nav.open {
+    border-radius: 20px;
+  }
+  body > header.smart-header nav.open .home-mobile-download {
+    display: inline-flex !important;
+    align-self: stretch;
+    justify-content: center;
+    margin-bottom: 6px;
+    font-size: 15px;
+  }
+  @layer narra-type-scale {
+    body #app h1 { font-size: 28px !important; line-height: 1.2 !important; }
+    body #app h2 { font-size: 24px !important; line-height: 1.25 !important; }
+    body #app h3 { font-size: 18px !important; line-height: 1.3 !important; }
+    body:has(.reference-home) #app .home-sky-copy h1 {
+      max-width: 370px;
+      text-wrap: balance;
+    }
+  }
+  body:has(.reference-home) #app .home-sky-copy h1 br { display: none; }
+  #app .button {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+}
+
+/* Homepage adjustments for narrow screens. */
+.ref-review-dots { display: none; }
+
+@media (max-width: 767px) {
+  body > header.smart-header nav.open .home-mobile-download {
+    min-height: 40px;
+    padding: 4px 4px 4px 15px;
+    gap: 8px;
+    border: 1.5px solid #d6d0ff;
+    border-radius: 999px;
+    background: #efedff;
+    color: #6a60d5;
+    box-shadow: none;
+    font-weight: 600;
+    line-height: 1;
+  }
+  body > header.smart-header nav.open .home-mobile-download::after {
+    content: "";
+    width: 27px;
+    height: 27px;
+    flex: none;
+    border-radius: 50%;
+    background: #887efb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v10m-4-3 4 4 4-4M5 18h14'/%3E%3C/svg%3E") center/18px no-repeat;
+  }
+  #app .reference-home .home-sky-stage {
+    width: 116vw;
+    place-self: end center;
+  }
+  #app .reference-home .ref-bridge {
+    padding: 42px 20px 22px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    transform: translateY(35%);
+  }
+  #app .reference-home .ref-bridge img {
+    width: 150px;
+    max-width: none;
+    left: 50%;
+    top: -40px;
+    bottom: auto;
+    transform: translateX(-25%);
+    clip-path: inset(0 50% 50% 0);
+  }
+  #app .reference-home .ref-bridge p { width: 100%; min-width: 0; }
+  #app .reference-home .ref-bridge .button { margin: 0; }
+  #app .reference-home .ref-tutors { padding: 32px 0 24px !important; }
+  #app .reference-home .ref-tutor-sticky h2 { margin: 0 0 8px; }
+  #app .reference-home .ref-cards { height: 420px; }
+  #app .reference-home .ref-cards .ref-tutor-card,
+  #app .reference-home .ref-cards .ref-tutor-card:nth-child(n) { top: 35px; }
+  #app .reference-home .ref-dots { margin-top: 12px; }
+  #app .reference-home .ref-features article { gap: 12px; }
+  #app .reference-home .ref-features img {
+    width: 60px;
+    height: 60px;
+    flex: 0 0 60px;
+    object-fit: contain;
+  }
+  #app .reference-home .ref-product-device img {
+    left: 2%;
+    top: 1.2%;
+    width: 96%;
+    height: 97.6%;
+    border-radius: 12% / 6%;
+  }
+  #app .reference-home .ref-product-device::after { z-index: 2; }
+  #app .reference-home .ref-product-narry {
+    left: 10%;
+    bottom: -2%;
+  }
+}
+@media (max-width: 700px) {
+  #app .reference-home .ref-reviews { height: var(--review-height, 480px); }
+  #app .reference-home .ref-review,
+  #app .reference-home .ref-review:nth-child(even) {
+    width: 82%;
+    top: 30px;
+    transform: translateX(calc(-50% + var(--offset) * 72vw)) rotate(var(--tilt)) scale(var(--review-mobile-scale));
+  }
+  #app .reference-home .ref-review:not([aria-current="true"]) {
+    opacity: var(--opacity);
+    pointer-events: var(--events);
+  }
+  #app .reference-home .ref-review-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 8px 0 0;
+  }
+  #app .reference-home .ref-review-dots button {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 32px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  #app .reference-home .ref-review-dots button::after {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #cfcee8;
+  }
+  #app .reference-home .ref-review-dots button[aria-pressed="true"]::after { background: #887efb; }
+  #app .reference-home .ref-review-dots button:focus-visible { outline: 2px solid #6458d8; border-radius: 999px; }
+}

@@ -28,6 +28,6 @@ body:has(.about-hero) #app .brief-close h2{font-size:18px!important}
 .about-audience-grid article{position:relative;isolation:isolate;padding:14px;background:transparent;border-radius:0 0 25px 25px}
 .about-audience-grid article:before{content:'';position:absolute;z-index:-1;inset:78px 0 0;background:#000;border-radius:25px}
 .about-audience-grid article:after{content:'';position:absolute;z-index:-1;top:92px;left:14px;right:14px;height:200px;background:#effbc8;border-radius:14px}
-.about-audience-grid .about-person{position:relative;width:100%;height:auto;aspect-ratio:544/724;background-image:url('assets/about-audience-cutouts-20261212.png');background-size:400% auto;background-position:var(--person-position) top;background-repeat:no-repeat;border-radius:0}
+.about-audience-grid .about-person{position:relative;width:100%;height:auto;aspect-ratio:544/724;background-image:var(--person-image);background-size:contain;background-position:center bottom;background-repeat:no-repeat;border-radius:0}
 .about-audience-grid h3{margin-top:12px}
 @media(max-width:767px){.about-audience-grid .about-person{aspect-ratio:544/724;max-width:300px;margin:auto}.about-audience-grid article:after{height:240px}}

@@ -1,0 +1,83 @@
+#app #features .solutions-feature-copy h3 {
+  font-size: 32px !important;
+  line-height: 1.15 !important;
+}
+
+#app .solutions-feature-copy h4 {
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+#app .solutions-feature-phones {
+  min-width: 0;
+  gap: clamp(10px, 1.7vw, 24px);
+  align-items: flex-end;
+  align-self: end;
+}
+
+#app .solutions-phone-device {
+  position: relative;
+  display: block;
+  flex: 0 1 min(48%, 285px);
+  width: min(48%, 285px);
+  aspect-ratio: 729 / 1513;
+  margin-bottom: -40px;
+  filter: drop-shadow(0 8px 12px rgba(55, 48, 116, .15));
+}
+
+#app .solutions-phone-device::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("assets/narra-phone-frame-vector-20261218.svg") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+#app .solutions-feature-phones .solutions-phone-device img {
+  position: absolute;
+  left: 3.85%;
+  top: 1.9%;
+  box-sizing: border-box;
+  width: 92.3%;
+  height: 96.2%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  border-radius: 10% / 5%;
+  object-fit: cover;
+  filter: none;
+}
+
+#app .solutions-feature-tabs {
+  overflow: visible;
+  filter: drop-shadow(0 2px 5px rgba(24, 22, 48, .12));
+  clip-path: inset(-20px -20px 0);
+}
+
+#app .solutions-feature-panel {
+  min-height: 0;
+  padding: 28px 8% 24px;
+  overflow: visible;
+  box-shadow: 0 5px 12px rgba(24, 22, 48, .10);
+  clip-path: inset(0 -24px -48px);
+}
+
+@media (min-width: 901px) {
+  #app .solutions-feature-panel {
+    grid-template-columns: minmax(0, 32fr) minmax(0, 68fr);
+    column-gap: clamp(24px, 3vw, 44px);
+    padding-inline: 6%;
+  }
+}
+
+@media (max-width: 900px) {
+  #app .solutions-phone-device { margin-bottom: -34px; }
+  #app .solutions-feature-panel { padding-bottom: 20px; }
+}
+
+@media (max-width: 600px) {
+  #app .solutions-phone-device { margin-bottom: -30px; }
+  #app .solutions-feature-panel { padding-bottom: 18px; }
+}

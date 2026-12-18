@@ -1,0 +1,60 @@
+/* Hình Hero từ file thiết kế Narra. */
+#app .solutions-design .solutions-hero {
+  padding: 72px 0 56px;
+}
+#app .solutions-design .solutions-hero-grid {
+  display: grid;
+  width: min(88%, 1440px);
+  max-width: none;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 24px;
+  min-height: 0;
+}
+#app .solutions-design .solutions-hero-copy {
+  width: auto;
+  max-width: 100%;
+}
+#app .solutions-design .solutions-hero-copy h1 {
+  width: auto;
+  max-width: 100%;
+}
+#app .solutions-design .solutions-hero-visual {
+  display: block;
+  min-height: 0;
+  margin: 0;
+  overflow: visible;
+}
+#app .solutions-design .solutions-hero-visual::before {
+  content: none;
+}
+#app .solutions-design .solutions-hero-art {
+  display: block;
+  width: 130%;
+  max-width: none;
+  height: auto;
+  margin: 0 0 0 -11%;
+  object-fit: contain;
+}
+@media (max-width: 900px) {
+  #app .solutions-design .solutions-hero {
+    padding: 56px 0 36px;
+  }
+  #app .solutions-design .solutions-hero-grid {
+    width: min(90%, 760px);
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  #app .solutions-design .solutions-hero-art {
+    width: 106%;
+    margin-left: -3%;
+  }
+}
+@media (max-width: 600px) {
+  #app .solutions-design .solutions-hero {
+    padding: 36px 0 24px;
+  }
+  #app .solutions-design .solutions-hero-grid {
+    gap: 12px;
+  }
+}

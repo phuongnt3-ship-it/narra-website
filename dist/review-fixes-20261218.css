@@ -1,0 +1,486 @@
+/* Mobile download CTA follows the glowing reference. */
+@media (max-width: 800px) {
+  body > header.smart-header nav.open .home-mobile-download {
+    position: relative;
+    isolation: isolate;
+    justify-content: center;
+    gap: 10px;
+    padding: 8px 14px;
+    min-height: 44px;
+    border: 1px solid #f4f1ff;
+    background: linear-gradient(180deg, #887efb, #776be8);
+    color: #fff;
+    box-shadow: inset 0 1px 4px #fff9, inset 0 -3px 10px #6155cd88,
+      0 0 0 4px #d6d0ffb3, 0 3px 18px #887efb99;
+  }
+  body > header.smart-header nav.open .home-mobile-download::after {
+    content: "";
+    width: 27px;
+    height: 27px;
+    flex: none;
+    border-radius: 50%;
+    background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23776be8' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v10m-4-3 4 4 4-4M5 18h14'/%3E%3C/svg%3E") center/18px no-repeat;
+  }
+  body > header.smart-header nav.open .home-mobile-download::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    pointer-events: none;
+    background: linear-gradient(180deg, #ffffff45, transparent 35%, transparent 75%, #ffffff38);
+  }
+}
+
+/* Extend each screen beneath its bezel to close the visible edge gaps. */
+#app .solutions-feature-phones .solutions-phone-device img,
+#app .about-philosophy-card .about-phone-device .about-phone-screen,
+#app .reference-home .ref-product-device img {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 18% / 9%;
+  object-fit: cover;
+}
+#app .solutions-phone-device::after,
+#app .about-philosophy-card .about-phone-frame,
+#app .reference-home .ref-product-device::after {
+  z-index: 2;
+  pointer-events: none;
+}
+
+@media (max-width: 800px) {
+  body > header.smart-header nav.open .home-mobile-download {
+    display: inline-flex !important;
+    align-self: stretch;
+  }
+}
+
+/* The older image rules also constrain height at tablet widths. */
+#app .solutions-feature-phones .solutions-phone-device img,
+#app .about-philosophy-card .about-phone-device .about-phone-screen,
+#app .reference-home .ref-product-device img {
+  max-width: none;
+  max-height: none;
+  margin: 0;
+}
+
+/* Screen images retain their original aspect ratio inside the new frame. */
+#app .solutions-phone-device,
+#app .reference-home .ref-product-device,
+#app .about-philosophy-card .about-phone-device {
+  aspect-ratio: 1242 / 2688;
+}
+#app .solutions-phone-device::after,
+#app .reference-home .ref-product-device::after {
+  background-image: url("assets/narra-phone-frame-vector-20261218.svg");
+  background-size: 100% 100%;
+}
+#app .solutions-feature-phones .solutions-phone-device img,
+#app .reference-home .ref-product-device img,
+#app .about-philosophy-card .about-phone-device .about-phone-screen {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  object-fit: contain;
+  border-radius: 13% / 6%;
+}
+#app .about-philosophy-card .about-phone-device .about-phone-frame {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  object-fit: fill;
+  z-index: 2;
+}
+
+/* Keep the About headline and cards readable at tablet widths. */
+@media (min-width: 768px) and (max-width: 1050px) {
+  #app .about-legacy-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    min-height: 0;
+  }
+  #app .about-legacy-copy {
+    width: min(100%, 680px);
+    margin-inline: auto;
+    text-align: center;
+  }
+  #app .about-legacy-copy h1 {
+    max-width: 680px;
+    margin: 0 auto 22px !important;
+    font-size: clamp(32px, 4.2vw, 40px) !important;
+    line-height: 1.2 !important;
+    text-wrap: balance;
+  }
+  #app .about-legacy-copy p {
+    max-width: 640px;
+    margin-inline: auto !important;
+    text-align: left;
+  }
+  #app .about-legacy-stage { height: clamp(360px, 51vw, 500px); }
+  #app .about-purpose-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+  #app .about-purpose-grid article {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    gap: 14px;
+    padding: 24px;
+    text-align: left;
+  }
+  #app .about-purpose-grid .about-icon {
+    width: 76px;
+    height: 76px;
+  }
+  #app .about-purpose-grid p { text-align: left; }
+}
+@media (max-width: 767px) {
+  #app .about-legacy-copy h1 {
+    font-size: 28px !important;
+    line-height: 1.2 !important;
+    text-wrap: balance;
+  }
+  #app .about-purpose-grid article {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 14px;
+    padding: 20px;
+    text-align: left;
+  }
+  #app .about-purpose-grid .about-icon { width: 64px; height: 64px; }
+  #app .about-purpose-grid p { text-align: left; }
+}
+
+@media (min-width: 768px) and (max-width: 1050px) {
+  #app .about-legacy-stage .about-legacy-composite {
+    left: 50%;
+    width: min(100%, 640px);
+    max-width: 100%;
+    bottom: 0;
+    transform: translateX(-50%);
+  }
+  #app .solutions-feature-panel {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.55fr);
+    column-gap: 24px;
+    padding-inline: 5%;
+  }
+  #app .solutions-feature-copy { min-width: 0; }
+}
+
+/* Asset 3's transparent opening is inset from the outer bezel. */
+#app .solutions-phone-device,
+#app .reference-home .ref-product-device,
+#app .about-philosophy-card .about-phone-device {
+  aspect-ratio: 195.6 / 403.64;
+}
+#app .solutions-feature-phones .solutions-phone-device img,
+#app .reference-home .ref-product-device img,
+#app .about-philosophy-card .about-phone-device .about-phone-screen {
+  inset: 1.45% 4.25% 1.82% 3.75%;
+  width: 92%;
+  height: 96.73%;
+  border-radius: 13.5% / 6.3%;
+  object-fit: contain;
+}
+
+/* Small screens: purpose cards and learning solutions */
+@media (max-width: 600px) {
+  #app .about-purpose-grid article {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    align-content: start;
+    gap: 12px;
+    padding: 22px;
+    text-align: center;
+  }
+  #app .about-purpose-grid article > div:last-child {
+    width: 100%;
+    min-width: 0;
+  }
+  #app .about-purpose-grid h3,
+  #app .about-purpose-grid p {
+    text-align: center;
+  }
+  #app .about-purpose-grid .about-icon {
+    width: 72px;
+    height: 72px;
+  }
+  #app .solutions-hero .solutions-hero-copy h1 {
+    max-width: 100%;
+    font-size: 28px !important;
+    line-height: 1.25 !important;
+    letter-spacing: normal;
+    text-wrap: balance;
+  }
+  #app .solutions-hero .solutions-hero-copy h1 br {
+    display: none;
+  }
+  #app #tutors .solutions-tutor-display {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    aspect-ratio: auto;
+    min-height: 0;
+    padding: 20px 20px 0;
+    overflow: hidden;
+    border-radius: 22px 22px 0 0;
+  }
+  #app #tutors .solutions-tutor-name {
+    order: 0;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+  }
+  #app #tutors .solutions-tutor-copy {
+    order: 1;
+    position: relative;
+    inset: auto;
+    width: 100%;
+    margin: 12px 0 0;
+    padding: 0;
+    z-index: 2;
+    font-size: 15px;
+  }
+  #app #tutors .solutions-tutor-portrait {
+    order: 2;
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: clamp(220px, 65vw, 350px);
+    margin-top: 8px;
+    overflow: hidden;
+  }
+  #app #tutors .solutions-tutor-portrait .solutions-tutor-person,
+  #app #tutors .solutions-tutor-portrait .solutions-tutor-person.is-half-body {
+    top: auto;
+    bottom: 0;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+    transform: translateX(-50%);
+  }
+  #app #tutors .solutions-tutor-watermark {
+    inset: auto 0 0;
+    z-index: 0;
+  }
+  #app #tutors .solutions-tutor-sound {
+    z-index: 3;
+  }
+  #app .solutions-closing-grid {
+    display: block;
+    position: relative;
+  }
+  #app .solutions-closing-grid .solutions-actions {
+    padding-right: clamp(88px, 25vw, 140px);
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  #app .solutions-closing-grid > img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: clamp(80px, 24vw, 130px);
+    height: clamp(105px, 30vw, 165px);
+    margin: 0;
+    object-fit: contain;
+    object-position: center bottom;
+  }
+  #app .solutions-closing-grid .solutions-actions .button {
+    max-width: 100%;
+    white-space: normal;
+  }
+}
+@media (max-width: 600px) {
+  #app #tutors .solutions-tutor-portrait .solutions-tutor-video {
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+  }
+}
+
+@media (max-width: 600px) {
+  #app .pricing-hero h1 {
+    max-width: 100%;
+    font-size: 28px !important;
+    line-height: 1.25 !important;
+    letter-spacing: normal;
+    text-wrap: balance;
+  }
+  #app .pricing-hero h1 br { display: none; }
+  #app .pricing-plans-section .plan:not(.plus) .price {
+    font-size: 36px !important;
+    line-height: 1.2 !important;
+  }
+  #app .narra-comparison .table-wrap {
+    overflow: visible;
+    margin: 0;
+    padding: 0;
+  }
+  #app .narra-comparison table {
+    width: 100%;
+    min-width: 0 !important;
+    table-layout: fixed;
+  }
+  #app .narra-comparison table thead th:first-child { width: 48%; }
+  #app .narra-comparison table thead th:not(:first-child) { width: 26%; }
+  #app .narra-comparison table th,
+  #app .narra-comparison table td {
+    padding: 10px 4px;
+    overflow-wrap: anywhere;
+    vertical-align: middle;
+    line-height: 1.4;
+  }
+  #app .narra-comparison table tbody tr:not(.comparison-group) th,
+  #app .narra-comparison table tbody td:not(.is-available):not(.is-unavailable) {
+    font-size: 13px !important;
+  }
+  #app .narra-comparison table tbody tr.comparison-group th {
+    padding: 10px 8px;
+  }
+}
+
+#app .terms-page { padding-top: 56px; padding-bottom: 72px; }
+#app .terms-heading { margin-bottom: 32px; }
+#app .terms-heading h1 { margin: 0 0 12px; text-wrap: balance; }
+#app .terms-heading p { margin: 6px 0; }
+#app .terms-draft { color: #554db0; }
+#app .terms-layout { display: grid; grid-template-columns: minmax(180px, 25%) minmax(0, 1fr); gap: 24px; align-items: start; }
+#app .terms-toc, #app .terms-body { background: #fff; border-radius: 24px; padding: 24px; }
+#app .terms-toc { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow: auto; }
+#app .terms-toc h2 { font-size: 21px; margin: 0 0 12px; }
+#app .terms-toc a { display: block; padding: 6px 0; font-size: 14px; }
+#app .terms-body section { padding: 0; margin: 0 0 28px; scroll-margin-top: 95px; }
+#app .terms-body section:last-child { margin-bottom: 0; }
+#app .terms-body h2 { font-size: 24px; margin: 0 0 12px; }
+#app .terms-body p, #app .terms-body li { line-height: 1.5; }
+#app .terms-body ul { padding-left: 22px; }
+#app .terms-body a { text-decoration: underline; }
+.ref-footer .ref-legal a { color: #bbb6fd; }
+@media (max-width: 767px) {
+  #app .terms-page { padding-top: 32px; padding-bottom: 40px; }
+  #app .terms-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  #app .terms-toc { position: static; max-height: none; }
+  #app .terms-toc, #app .terms-body { padding: 20px; }
+}
+#app .terms-toc summary { cursor: pointer; font-size: 21px; font-weight: 600; }
+#app .terms-toc nav { display: block; position: static; background: transparent; padding: 8px 0 0; }
+
+#app .terms-layout > * { min-width: 0; }
+#app .terms-toc { overflow-x: hidden; overflow-y: auto; }
+#app .terms-toc details { border: 0; padding: 0; margin: 0; }
+#app .terms-links { padding-top: 8px; min-width: 0; }
+#app .terms-links a {
+  display: block;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+#app .terms-body h2 {
+  font-size: 32px !important;
+  line-height: 1.25 !important;
+  overflow-wrap: anywhere;
+}
+@layer narra-type-scale {
+  #app .terms-body h2 {
+    font-size: 32px !important;
+    line-height: 1.25 !important;
+  }
+}
+#app .terms-body section { scroll-margin-top: 0; }
+@layer narra-type-scale {
+  #app .terms-body h2 { font-size: 28px !important; line-height: 1.25 !important; }
+}
+#app .policy-table-wrap { max-width: 100%; margin: 16px 0; }
+#app .policy-table-wrap table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+#app .policy-table-wrap th, #app .policy-table-wrap td {
+  border: 1px solid #eae8f2;
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+#app .policy-table-wrap th { background: #f3f1ff; }
+@media (max-width: 767px) {
+  #app .policy-table-wrap table, #app .policy-table-wrap tbody,
+  #app .policy-table-wrap tr, #app .policy-table-wrap td { display: block; }
+  #app .policy-table-wrap thead { display: none; }
+  #app .policy-table-wrap tr { border: 1px solid #eae8f2; border-radius: 12px; margin: 10px 0; padding: 8px; }
+  #app .policy-table-wrap td { border: 0; padding: 5px; }
+  #app .policy-table-wrap td::before { content: attr(data-label); display: block; font-weight: 600; color: #554db0; }
+}
+
+#app .policy-table-wrap {
+  border-radius: 14px;
+  overflow: hidden;
+}
+#app .policy-table-wrap th { font-weight: 600; }
+#app .policy-page .terms-body h2 { line-height: 1.3 !important; }
+@layer narra-type-scale {
+  #app .policy-page .terms-body h2 { font-size: 21px !important; }
+}
+#app .terms-heading h1 { max-width: 100%; text-wrap: balance; }
+@media (min-width: 900px) {
+  #app .privacy-title-first, #app .privacy-title-second { display: block; }
+}
+
+#app .policy-page .terms-body {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+#app .policy-page .terms-body > section { margin: 0; }
+#app .policy-page .terms-body > section > :last-child { margin-bottom: 0; }
+@media (max-width: 767px) {
+  #app .policy-page .terms-body { gap: 32px; }
+}
+
+@media (max-width: 767px) {
+  #app .policy-page .policy-table-wrap th,
+  #app .policy-page .policy-table-wrap td {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
+
+/* Mobile adjustments for the blog, home and closing sections. */
+@media (max-width: 767px) {
+  #app .news-design .blog-card:not(.is-featured) .blog-content > p {
+    display: none;
+  }
+  #app .news-design .news-hero h1 {
+    text-wrap: balance;
+  }
+  #app .news-design .news-hero h1 br { display: none; }
+  #app .news-design .brief-newsletter > button {
+    justify-self: center;
+    align-self: center;
+    margin-inline: auto;
+  }
+
+  #app .reference-home .ref-bridge {
+    transform: none;
+  }
+  #app .reference-home .ref-tutors.ref-tutor-story {
+    padding-top: 56px !important;
+  }
+  #app .reference-home .ref-tutor-sticky h2 {
+    margin-bottom: 20px;
+  }
+
+  #app:has(.about-legacy-hero) .brief-close h2 { text-align: center; }
+  #app:has(.about-legacy-hero) .brief-close p { text-align: justify; }
+  #app:has(.about-legacy-hero) .brief-close .button {
+    justify-self: center;
+    align-self: center;
+    margin-inline: auto;
+  }
+  #app .solutions-closing { padding-bottom: 48px !important; }
+}

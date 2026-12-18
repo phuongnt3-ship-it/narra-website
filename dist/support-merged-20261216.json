@@ -1,0 +1,372 @@
+[
+  [
+    "05. HỖ TRỢ & FAQ - BẢN GỘP 15/12"
+  ],
+  [
+    "Mục tiêu: Gộp Câu hỏi thường gặp và Help Center thành 1 khu vực duy nhất, mỗi câu hỏi chỉ xuất hiện 1 lần. Website chỉ giữ câu hỏi ngắn và câu trả lời trực tiếp. Hướng dẫn thao tác chi tiết từng tính năng chuyển sang tài liệu Hướng dẫn sử dụng riêng."
+  ],
+  [
+    "Thứ tự trang: Hero (tìm kiếm), Câu hỏi thường gặp (filter 6 nhóm), Khối Hướng dẫn sử dụng, Kết nối với Narra (form), Footer. Bỏ hẳn: 6 category card của Help Center, trang danh mục từng nhóm, template bài Help Article."
+  ],
+  [
+    "Section",
+    "Thành phần",
+    "Nội dung",
+    "CTA",
+    "Định hướng hiển thị",
+    "Nguồn (gộp từ tab chốt)"
+  ],
+  [
+    "Support Hero"
+  ],
+  [
+    "Navigation",
+    "Header",
+    "Header global (xem tab Site map). Đánh dấu menu Hỗ trợ đang được chọn.",
+    "TẢI NARRA MIỄN PHÍ",
+    "Giữ nguyên header global.",
+    "Giữ nguyên"
+  ],
+  [
+    "Support Hero",
+    "Section Label",
+    "TRUNG TÂM HỖ TRỢ NARRA",
+    "-",
+    "Eyebrow phía trên headline.",
+    "Giữ nguyên"
+  ],
+  [
+    "Support Hero",
+    "Headline",
+    "Narra ở đây để giúp bạn",
+    "-",
+    "Headline lớn, không dấu chấm cuối câu.",
+    "Bỏ dấu chấm theo feedback 15/12"
+  ],
+  [
+    "Support Hero",
+    "Description",
+    "Tìm câu trả lời nhanh hoặc kết nối với đội ngũ Narra khi bạn cần hỗ trợ.",
+    "-",
+    "1 dòng. Gộp Subheadline và Description cũ.",
+    "Gộp Subheadline + Description"
+  ],
+  [
+    "Support Hero",
+    "Search Bar",
+    "Bạn cần Narra hỗ trợ điều gì?",
+    "TÌM KIẾM",
+    "Tìm trong toàn bộ câu hỏi bên dưới, kết quả mở thẳng câu hỏi tương ứng.",
+    "Giữ nguyên"
+  ],
+  [
+    "Support Hero",
+    "Suggested Keywords",
+    "AI Tutor, Narra Plus, Thanh toán, Tài khoản, Đăng nhập",
+    "-",
+    "Clickable chips dưới thanh tìm kiếm.",
+    "Đổi \"Bắt đầu luyện nói\" thành \"Đăng nhập\""
+  ],
+  [
+    "Support Hero",
+    "Visual",
+    "Mascot Narra với biểu cảm lắng nghe, thân thiện.",
+    "-",
+    "Visual phụ, không lấn át thanh tìm kiếm.",
+    "Giữ nguyên"
+  ],
+  [
+    "Câu hỏi thường gặp"
+  ],
+  [
+    "FAQ",
+    "Section Label",
+    "CÂU HỎI THƯỜNG GẶP",
+    "-",
+    "Eyebrow phía trên danh sách.",
+    "Giữ nguyên"
+  ],
+  [
+    "FAQ",
+    "Description",
+    "Câu trả lời cho những thắc mắc thường gặp khi sử dụng Narra.",
+    "-",
+    "1 dòng.",
+    "Rút gọn"
+  ],
+  [
+    "FAQ",
+    "Category Filter",
+    "Tất cả, Bắt đầu sử dụng, Tài khoản, Tính năng & AI Tutor, Gói học, Thanh toán, Hỗ trợ kỹ thuật",
+    "-",
+    "Filter chips. Tab \"Tất cả\" chỉ hiện 8 câu đánh dấu NỔI BẬT ở cột E, không hiện toàn bộ. Các tab còn lại hiện đủ câu của nhóm đó.",
+    "Giữ bộ 6 nhóm dùng chung"
+  ],
+  [
+    "Bắt đầu sử dụng",
+    "BD01",
+    "Narra là gì?\n\nNarra là ứng dụng luyện tập giao tiếp của Galaxy Education. Bạn có thể học theo lộ trình bài bản hoặc chủ động luyện nói cùng AI Tutor theo chủ đề và tình huống mình cần. Hiện tại, Narra hỗ trợ luyện tập giao tiếp tiếng Anh và sẽ mở rộng sang các ngôn ngữ khác trong thời gian tới.",
+    "-",
+    "Accordion. NỔI BẬT.",
+    "FAQ01 + GS Article 01 (ngôn ngữ)"
+  ],
+  [
+    "Bắt đầu sử dụng",
+    "BD02",
+    "Narra phù hợp với những ai?\n\nNarra dành cho bất kỳ ai muốn tự tin hơn khi giao tiếp, dù bạn là học sinh, sinh viên, người đi làm hay học ngôn ngữ vì sở thích. Bạn có thể chọn chủ đề, tình huống và thời gian luyện tập phù hợp với mục tiêu của riêng mình.",
+    "-",
+    "Accordion. NỔI BẬT.",
+    "FAQ02"
+  ],
+  [
+    "Bắt đầu sử dụng",
+    "BD03",
+    "Tôi mới bắt đầu học tiếng Anh, tôi có thể sử dụng Narra không?\n\nCó. Ở lần đầu sử dụng, bạn trả lời vài câu hỏi ngắn và trò chuyện cùng Avery để Narra hiểu trình độ, mục tiêu của bạn và gợi ý lộ trình phù hợp. Lộ trình gồm 3 bậc, đi từ giao tiếp cơ bản đến các tình huống thực tế.",
+    "-",
+    "Accordion. NỔI BẬT.",
+    "FAQ03 + GS Article 04 (onboarding)"
+  ],
+  [
+    "Bắt đầu sử dụng",
+    "BD04",
+    "Làm sao để tải Narra và tạo tài khoản?\n\nNarra có trên App Store và Google Play. Bạn tìm \"Narra\" hoặc bấm TẢI NARRA MIỄN PHÍ trên website, cài đặt ứng dụng rồi làm theo hướng dẫn trên màn hình để tạo tài khoản. Ở những lần sau, bạn đăng nhập bằng đúng phương thức đã dùng khi đăng ký để giữ nguyên tiến độ học tập.",
+    "TẢI NARRA",
+    "Accordion.",
+    "GS Article 02 + 03"
+  ],
+  [
+    "Tài khoản",
+    "TK01",
+    "Tôi không đăng nhập được vào Narra, tôi cần làm gì?\n\nBạn hãy kiểm tra kết nối Internet, đảm bảo đang dùng đúng phương thức đăng nhập đã đăng ký và cập nhật Narra lên phiên bản mới nhất. Nếu quên mật khẩu, chọn Quên mật khẩu ở màn hình đăng nhập và làm theo hướng dẫn gửi về email. Nếu vẫn chưa đăng nhập được, vui lòng gửi email đến support.narra@ican.vn kèm email tài khoản và ảnh chụp màn hình lỗi.",
+    "-",
+    "Accordion.",
+    "Account Article 02 + 03"
+  ],
+  [
+    "Tài khoản",
+    "TK02",
+    "Tôi có thể dùng tài khoản Narra trên nhiều thiết bị không?\n\nCó. Bạn chỉ cần đăng nhập cùng một tài khoản trên thiết bị khác, tiến độ học tập sẽ được giữ nguyên.",
+    "-",
+    "Accordion. HỎI TECH: tài khoản có dùng được trên nhiều thiết bị và đồng bộ tiến độ không.",
+    "Account Article 06 + 07"
+  ],
+  [
+    "Tài khoản",
+    "TK03",
+    "Làm sao để xóa tài khoản và dữ liệu cá nhân?\n\nBạn có thể yêu cầu xóa tài khoản trong phần cài đặt tài khoản ở tab Profile hoặc gửi yêu cầu đến support.narra@ican.vn. Sau khi xóa, dữ liệu và tiến độ học tập sẽ không thể khôi phục. Nếu đang dùng Narra Plus, bạn nên hủy gia hạn trên App Store hoặc Google Play trước khi xóa tài khoản để không bị tiếp tục tính phí.",
+    "-",
+    "Accordion.",
+    "Account Article 08"
+  ],
+  [
+    "Tài khoản",
+    "TK04",
+    "Narra thu thập và bảo vệ thông tin cá nhân như thế nào?\n\nNarra thu thập và xử lý thông tin của bạn theo Chính sách bảo mật. Bạn có thể xem chi tiết cách Narra thu thập, sử dụng và bảo vệ dữ liệu, bao gồm dữ liệu giọng nói, tại trang Chính sách bảo mật.",
+    "XEM CHÍNH SÁCH BẢO MẬT",
+    "Accordion. Link đến trang policy do pháp chế làm.",
+    "Account Article 09"
+  ],
+  [
+    "Tính năng & AI Tutor",
+    "TN01",
+    "AI Tutor của Narra hoạt động như thế nào?\n\nAI Tutor là người bạn đồng hành trong mỗi cuộc hội thoại. Bạn trò chuyện với AI Tutor bằng giọng nói hoặc nhập bàn phím, theo bài học hoặc chủ đề đã chọn. AI Tutor phản hồi để cuộc trò chuyện diễn ra tự nhiên và đưa ra nhận xét giúp bạn cải thiện cách diễn đạt. Sau mỗi phiên, bạn có thể xem lại kết quả luyện tập.",
+    "-",
+    "Accordion. NỔI BẬT.",
+    "FAQ04 + Using Article 01"
+  ],
+  [
+    "Tính năng & AI Tutor",
+    "TN02",
+    "Tôi có thể chọn hoặc đổi AI Tutor không?\n\nCó. Narra hiện có 4 AI Tutor: Avery, Kai, Maya và Leo. Avery đồng hành cùng bạn trong những bước đầu tiên, sau đó bạn có thể đổi sang AI Tutor mình thích bất cứ lúc nào trong phần cài đặt.",
+    "-",
+    "Accordion. NỔI BẬT.",
+    "FAQ05 + Using Article 01"
+  ],
+  [
+    "Tính năng & AI Tutor",
+    "TN03",
+    "Narra có giúp tôi nhận diện và sửa lỗi khi nói không?\n\nCó. Trong quá trình luyện tập, Narra đưa ra nhận xét về ngữ pháp và gợi ý cách diễn đạt phù hợp hơn. Bạn có thể luyện phát âm với Shadowing, và với Narra Plus là Pronunciation để luyện phát âm riêng.",
+    "-",
+    "Accordion.",
+    "FAQ06 (bỏ \"phản hồi phát âm\" theo bảng quyền lợi mới)"
+  ],
+  [
+    "Tính năng & AI Tutor",
+    "TN04",
+    "Narra có những tính năng nào?\n\nNarra có 4 khu vực chính: Learn để học theo lộ trình Unit, Practice để luyện nói theo nhu cầu với Free Talk, Roleplay, Discussion, Debate, Interview hoặc tự tạo cuộc trò chuyện, Words để học và ôn từ vựng, Progress để theo dõi kết quả và thói quen luyện tập. Hướng dẫn chi tiết từng tính năng có trong Hướng dẫn sử dụng Narra.",
+    "XEM HƯỚNG DẪN SỬ DỤNG",
+    "Accordion. CTA dẫn đến Hướng dẫn sử dụng.",
+    "Using Article 02, 03, 04, 05 (rút gọn)"
+  ],
+  [
+    "Tính năng & AI Tutor",
+    "TN05",
+    "Tôi có thể báo lại phản hồi chưa phù hợp của AI Tutor không?\n\nCó. Nếu AI Tutor phản hồi chưa chính xác hoặc chưa phù hợp, bạn có thể gửi báo cáo qua form hỗ trợ bên dưới hoặc email support.narra@ican.vn. Góp ý của bạn giúp Narra cải thiện chất lượng hội thoại.",
+    "BÁO CÁO VẤN ĐỀ",
+    "Accordion, scroll đến form.",
+    "Tech Article 10"
+  ],
+  [
+    "Gói học",
+    "GH01",
+    "Tôi có thể sử dụng Narra miễn phí không?\n\nCó. Với Narra Free, bạn có thể học theo lộ trình Unit bậc 1-2-3, trò chuyện cùng AI Tutor trong Unit tối đa 5 phút mỗi ngày, nhận phản hồi ngữ pháp, luyện Shadowing, ôn tập từ vựng và theo dõi tiến độ học tập.",
+    "-",
+    "Accordion. NỔI BẬT.",
+    "FAQ07"
+  ],
+  [
+    "Gói học",
+    "GH02",
+    "Narra Free và Narra Plus khác nhau như thế nào?\n\nNarra Plus bao gồm toàn bộ quyền lợi của Narra Free, không giới hạn thời gian trò chuyện cùng AI Tutor trong Unit, đồng thời mở thêm các hình thức luyện tập Free Talk, Roleplay, Discussion, Debate, Interview, tự tạo cuộc trò chuyện, cùng Pronunciation, Flashcards và Saved Words. Bạn có thể xem bảng so sánh chi tiết tại trang Gói học.",
+    "SO SÁNH QUYỀN LỢI",
+    "Accordion. NỔI BẬT. Link sang trang Gói học.",
+    "FAQ08 (cập nhật theo bảng quyền lợi 15/12: bỏ Writing Check, phản hồi phát âm)"
+  ],
+  [
+    "Gói học",
+    "GH03",
+    "Các gói Plus tuần, tháng và năm có khác nhau về quyền lợi không?\n\nTất cả các gói Narra Plus đều có quyền lợi và tính năng học tập như nhau, chỉ khác nhau về thời hạn sử dụng và mức giá. Bạn có thể lựa chọn gói học phù hợp với nhu cầu và kế hoạch học tập của mình.",
+    "-",
+    "Accordion. DÙNG CHUNG với FAQ trang Gói học.",
+    "Gói học FAQ01"
+  ],
+  [
+    "Gói học",
+    "GH04",
+    "Tôi có thể nâng cấp lên Narra Plus bằng cách nào?\n\nBạn có thể nâng cấp trực tiếp trên ứng dụng Narra bằng cách truy cập mục Narra Plus, lựa chọn gói học phù hợp và hoàn tất thanh toán theo hướng dẫn.",
+    "-",
+    "Accordion. DÙNG CHUNG với FAQ trang Gói học.",
+    "Gói học FAQ02 + Plans Article 01"
+  ],
+  [
+    "Gói học",
+    "GH05",
+    "Gói học của tôi có tự động gia hạn không?\n\nCác gói đăng ký định kỳ Narra Plus sẽ tự động gia hạn khi kết thúc chu kỳ sử dụng, trừ khi bạn chủ động hủy gia hạn trước thời điểm thanh toán tiếp theo.",
+    "-",
+    "Accordion. DÙNG CHUNG với FAQ trang Gói học.",
+    "Gói học FAQ03"
+  ],
+  [
+    "Gói học",
+    "GH06",
+    "Tôi có thể hủy gia hạn hoặc thay đổi gói học không?\n\nBạn có thể quản lý, thay đổi gói học hoặc hủy gia hạn trong mục quản lý đăng ký trên nền tảng đã thực hiện thanh toán. Sau khi hủy gia hạn, bạn vẫn có thể sử dụng các quyền lợi của Narra Plus đến hết thời hạn đã thanh toán.",
+    "-",
+    "Accordion. DÙNG CHUNG với FAQ trang Gói học.",
+    "Gói học FAQ04 + Plans Article 03"
+  ],
+  [
+    "Gói học",
+    "GH07",
+    "Điều gì xảy ra khi gói Narra Plus hết hạn?\n\nKhi gói Narra Plus hết hạn và không được gia hạn, tài khoản của bạn sẽ chuyển về Narra Free. Tiến độ học tập vẫn được giữ nguyên, các tính năng dành riêng cho Narra Plus sẽ tạm khóa cho đến khi bạn nâng cấp lại.",
+    "-",
+    "Accordion. HỎI TECH: dữ liệu Saved Words, Flashcards sau khi hết hạn.",
+    "Plans Article 04"
+  ],
+  [
+    "Thanh toán",
+    "TT01",
+    "Narra hỗ trợ những phương thức thanh toán nào?\n\nNarra Plus được thanh toán trực tiếp trong ứng dụng Narra, qua phương thức thanh toán bạn đã thiết lập trên App Store hoặc Google Play.",
+    "-",
+    "Accordion.",
+    "Billing Article 01"
+  ],
+  [
+    "Thanh toán",
+    "TT02",
+    "Nếu thanh toán không thành công, tôi cần làm gì?\n\nBạn vui lòng kiểm tra lại phương thức thanh toán, số dư tài khoản và kết nối Internet trước khi thực hiện lại giao dịch. Nếu đã bị trừ tiền nhưng chưa được kích hoạt gói học hoặc vẫn gặp vấn đề khi thanh toán, vui lòng liên hệ đội ngũ hỗ trợ Narra qua email support.narra@ican.vn hoặc Fanpage Narra để được hỗ trợ.",
+    "-",
+    "Accordion. DÙNG CHUNG với FAQ trang Gói học. Gắn link Fanpage.",
+    "Gói học FAQ05 + Billing Article 02, 03, 04"
+  ],
+  [
+    "Thanh toán",
+    "TT03",
+    "Tôi bị tính phí nhiều lần cho cùng một giao dịch, tôi cần làm gì?\n\nBạn hãy kiểm tra lịch sử mua hàng trên App Store hoặc Google Play để xác nhận các giao dịch. Nếu bị trừ tiền trùng, vui lòng gửi email đến support.narra@ican.vn kèm email tài khoản, mã giao dịch và ảnh chụp biên lai để Narra kiểm tra và hỗ trợ.",
+    "-",
+    "Accordion.",
+    "Billing Article 05"
+  ],
+  [
+    "Thanh toán",
+    "TT04",
+    "Narra có chính sách hoàn tiền như thế nào?\n\nYêu cầu hoàn tiền được xử lý theo Chính sách thanh toán và hoàn tiền của Narra và quy định của App Store hoặc Google Play. Bạn có thể xem chi tiết tại trang Chính sách thanh toán và hoàn tiền.",
+    "XEM CHÍNH SÁCH",
+    "Accordion. Pháp chế duyệt.",
+    "Billing Article 06"
+  ],
+  [
+    "Hỗ trợ kỹ thuật",
+    "KT01",
+    "Narra hỗ trợ những thiết bị và hệ điều hành nào?\n\nNarra hiện có trên iPhone chạy iOS 17 trở lên và điện thoại Android 10 trở lên. Để có trải nghiệm ổn định, bạn nên cập nhật hệ điều hành và ứng dụng lên phiên bản mới nhất.",
+    "-",
+    "Accordion. HỎI TECH: phiên bản iOS và Android tối thiểu.",
+    "Tech Article 01 + 02"
+  ],
+  [
+    "Hỗ trợ kỹ thuật",
+    "KT02",
+    "Tôi gặp vấn đề về âm thanh khi trò chuyện với AI Tutor, tôi cần làm gì?\n\nNếu AI Tutor không nhận diện được giọng nói, bạn hãy kiểm tra Narra đã được cấp quyền microphone, nói gần thiết bị hơn ở nơi ít tiếng ồn. Nếu không nghe được AI Tutor, hãy kiểm tra âm lượng, chế độ im lặng và kết nối tai nghe hoặc loa Bluetooth. Sau đó, thử đóng và mở lại ứng dụng.",
+    "-",
+    "Accordion.",
+    "Tech Article 03 + 04"
+  ],
+  [
+    "Hỗ trợ kỹ thuật",
+    "KT03",
+    "AI Tutor phản hồi chậm hoặc tôi không bắt đầu được bài học?\n\nBạn hãy kiểm tra kết nối Internet, thử chuyển giữa Wi-Fi và dữ liệu di động, cập nhật Narra lên phiên bản mới nhất rồi bắt đầu lại. Nếu bài học thuộc quyền lợi Narra Plus hoặc bạn đã dùng hết 5 phút trò chuyện miễn phí trong ngày, hãy kiểm tra lại gói học của mình.",
+    "-",
+    "Accordion.",
+    "Tech Article 05 + 07"
+  ],
+  [
+    "Hỗ trợ kỹ thuật",
+    "KT04",
+    "Ứng dụng Narra bị treo hoặc không thể mở?\n\nBạn hãy đóng hẳn ứng dụng rồi mở lại, khởi động lại thiết bị và cập nhật Narra trên App Store hoặc Google Play. Nếu vẫn chưa được, hãy kiểm tra dung lượng trống hoặc gỡ và cài lại ứng dụng. Tiến độ học tập được lưu theo tài khoản nên sẽ không bị mất khi cài lại.",
+    "-",
+    "Accordion. HỎI TECH: tiến độ có lưu theo tài khoản không (câu cuối).",
+    "Tech Article 06 + 09"
+  ],
+  [
+    "Hỗ trợ kỹ thuật",
+    "KT05",
+    "Tiến độ hoặc kết quả luyện tập của tôi chưa được cập nhật?\n\nTiến độ được cập nhật khi bạn hoàn thành phiên học và có kết nối Internet. Bạn hãy kiểm tra kết nối rồi đóng và mở lại ứng dụng. Nếu tiến độ vẫn chưa đúng, vui lòng liên hệ support.narra@ican.vn.",
+    "-",
+    "Accordion.",
+    "Tech Article 08"
+  ],
+  [
+    "FAQ",
+    "More Questions",
+    "Chưa tìm thấy câu trả lời bạn cần? Gửi yêu cầu cho đội ngũ Narra ngay bên dưới.",
+    "LIÊN HỆ HỖ TRỢ",
+    "Cuối danh sách, scroll đến form.",
+    "Đổi đích đến: không còn Help Center"
+  ],
+  [
+    "Hướng dẫn sử dụng"
+  ],
+  [
+    "User Guide",
+    "Section Label",
+    "HƯỚNG DẪN SỬ DỤNG",
+    "-",
+    "Eyebrow. Khối nhỏ, 1 card ngang, không chia nhóm.",
+    "Mới, thay 6 category card"
+  ],
+  [
+    "User Guide",
+    "Headline",
+    "Làm quen với Narra từng bước",
+    "-",
+    "1 dòng.",
+    "Mới"
+  ],
+  [
+    "User Guide",
+    "Description",
+    "Hướng dẫn chi tiết cách sử dụng Learn, Practice, Words, Progress và các thiết lập tài khoản.",
+    "XEM HƯỚNG DẪN SỬ DỤNG",
+    "CTA dẫn đến tài liệu Hướng dẫn sử dụng riêng. Nếu chưa xong tài liệu lúc launch thì ẩn cả khối này, và ẩn CTA của TN04.",
+    "Mới"
+  ]
+]

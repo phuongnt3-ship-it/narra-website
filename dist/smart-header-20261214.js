@@ -4,6 +4,18 @@
   if (!header || !app) return;
 
   const nav = header.querySelector('nav');
+  if (nav && !nav.querySelector('.home-mobile-download')) {
+    const download = document.createElement('button');
+    download.type = 'button';
+    download.className = 'button download home-mobile-download';
+    download.textContent = 'TẢI NARRA MIỄN PHÍ';
+    download.addEventListener('click', () => {
+      nav.classList.remove('open');
+      const toggle = header.querySelector('.menu');
+      toggle?.setAttribute('aria-expanded', 'false');
+    });
+    nav.prepend(download);
+  }
   let lastY = Math.max(0, window.scrollY);
   let scheduled = false;
 

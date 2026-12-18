@@ -1,0 +1,62 @@
+/* Thẻ Blog và thông tin ngày đăng. */
+#app .news-design .blog-card {
+  position: relative;
+}
+#app .news-design .blog-card .blog-content h3 a {
+  text-decoration: none;
+}
+#app .news-design .blog-card .blog-content h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+}
+#app .news-design .blog-card:focus-within {
+  outline: 2px solid #6155cd;
+  outline-offset: 3px;
+}
+#app .news-design .blog-card.is-featured .blog-content h3 {
+  font-size: 21px !important;
+}
+#app .news-design .blog-featured-tag {
+  position: absolute;
+  top: 0;
+  right: 20px;
+  z-index: 1;
+  padding: 7px 13px;
+  border-radius: 0 0 12px 12px;
+  background: #887efb;
+  color: #17151f;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  pointer-events: none;
+}
+#app .news-design .blog-card .blog-published {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #5147b8;
+  font-size: 12px;
+  line-height: 1.5;
+}
+#app .news-design .blog-card.is-featured .blog-published {
+  justify-content: center;
+  font-size: 14px;
+}
+.blog-calendar {
+  display: inline-block;
+  width: 1.15em;
+  height: 1.15em;
+  flex: 0 0 auto;
+  vertical-align: -0.15em;
+}
+#app .news-design .news-sort select {
+  appearance: none;
+  padding: 8px 36px 8px 16px;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%235147b8' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 16px;
+  background-position: right 12px center;
+}

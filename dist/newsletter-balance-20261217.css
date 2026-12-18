@@ -1,0 +1,16 @@
+/* Balance the Blog newsletter copy and signup form proportions. */
+#app .news-design .news-newsletter {
+  grid-template-columns: minmax(250px, 1fr) minmax(0, 1.7fr);
+  gap: 28px;
+}
+#app .news-design .news-newsletter h2 {
+  font-size: 21px !important;
+}
+#app .news-design .news-newsletter p {
+  font-size: 14px;
+}
+@media (max-width: 800px) {
+  #app .news-design .news-newsletter {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

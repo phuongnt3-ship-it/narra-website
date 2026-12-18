@@ -1,0 +1,67 @@
+/* Homepage plan benefits */
+@media (min-width: 1050px) {
+  #app .home-plan-summary article + article .checklist {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(var(--benefit-rows, 5), auto);
+    grid-auto-flow: column;
+    columns: auto;
+    column-gap: 18px;
+    align-content: start;
+  }
+}
+
+/* About hero and philosophy cards */
+#app .about-legacy-copy > p {
+  text-align: justify;
+  text-align-last: left;
+  line-height: 1.5;
+}
+#app .about-legacy-copy > p + p {
+  margin-top: 24px !important;
+}
+#app .about-philosophy-card h3 {
+  font-size: 21px !important;
+  line-height: 1.3;
+}
+@media (min-width: 1000px) {
+  #app .about-legacy-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+    gap: 32px;
+  }
+  #app .about-legacy-copy h1 {
+    max-width: none;
+    font-size: clamp(30px, 3.15vw, 46px) !important;
+  }
+}
+
+#app .about-legacy-copy > p {
+  margin-bottom: 0;
+}
+
+@media (min-width: 1000px) and (max-width: 1199px) {
+  #app .about-legacy-hero .about-legacy-grid {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  }
+  #app .about-legacy-hero .about-legacy-stage .about-legacy-composite {
+    left: -30%;
+    width: 168%;
+    bottom: -2%;
+  }
+}
+@media (min-width: 1200px) {
+  #app .about-legacy-hero .about-legacy-stage .about-legacy-composite {
+    left: -24%;
+    width: 145%;
+    bottom: -2%;
+  }
+}
+@media (max-width: 767px) {
+  #app .about-legacy-hero .about-legacy-stage {
+    height: clamp(390px, 105vw, 620px);
+  }
+  #app .about-legacy-hero .about-legacy-stage .about-legacy-composite {
+    left: -17%;
+    width: 134%;
+  }
+}

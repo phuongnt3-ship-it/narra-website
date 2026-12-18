@@ -1,0 +1,114 @@
+#app .reference-home {
+  --site-page-bg: #fff;
+  background-color: #fff;
+}
+
+#app .reference-home .ref-product {
+  position: relative;
+  isolation: isolate;
+  background: #fff;
+  padding: clamp(52px, 7vw, 108px) 0 !important;
+}
+
+#app .reference-home .ref-product::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: url("assets/home-product-landscape-20261216.png") center / cover no-repeat;
+  mask-image: linear-gradient(to bottom, transparent, #000 15%, #000 83%, transparent);
+  pointer-events: none;
+}
+
+#app .reference-home .ref-product-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 43fr) minmax(0, 57fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 56px);
+  min-height: 0;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+#app .reference-home .ref-product-copy {
+  width: 100%;
+  min-width: 0;
+}
+
+#app .reference-home .ref-product .ref-features article h3 {
+  font-size: 21px !important;
+  line-height: 1.3;
+}
+
+#app .reference-home .ref-product-devices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(10px, 1.5vw, 24px);
+  min-width: 0;
+}
+
+#app .reference-home .ref-product-device {
+  position: relative;
+  display: block;
+  flex: 0 1 250px;
+  width: min(47%, 250px);
+  aspect-ratio: 729 / 1513;
+  filter: drop-shadow(0 10px 16px rgb(23 21 31 / 16%));
+}
+
+#app .reference-home .ref-product-device::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("assets/narra-phone-frame-vector-20261218.svg") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+#app .reference-home .ref-product-device img {
+  position: absolute;
+  left: 3.85%;
+  top: 1.9%;
+  width: 92.3%;
+  height: 96.2%;
+  object-fit: cover;
+  border-radius: 10% / 5%;
+}
+
+#app .reference-home .ref-product-narry {
+  width: clamp(84px, 12%, 150px);
+  left: 41%;
+  bottom: -3%;
+  pointer-events: none;
+}
+
+@media (min-width: 801px) {
+  #app .reference-home .ref-product-panel {
+    gap: clamp(12px, 1.3vw, 20px);
+  }
+  #app .reference-home .ref-product-devices {
+    justify-content: flex-start;
+    gap: clamp(10px, 1.2vw, 18px);
+  }
+  #app .reference-home .ref-product-device {
+    flex: 0 1 295px;
+    width: min(48%, 295px);
+  }
+}
+
+@media (max-width: 800px) {
+  #app .reference-home .ref-product-panel {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  #app .reference-home .ref-product-device {
+    flex-basis: 210px;
+    width: min(45%, 210px);
+  }
+  #app .reference-home .ref-product-narry {
+    left: 12%;
+    bottom: 0;
+  }
+}

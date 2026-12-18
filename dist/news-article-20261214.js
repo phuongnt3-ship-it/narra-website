@@ -127,10 +127,11 @@ document.addEventListener('click', async event => {
   const button = event.target.closest('[data-article-share]');
   if (!button) return;
   const status = button.parentElement.querySelector('[data-article-share-status]');
-  const url = new URL(demoArticleRoute, location.href).href;
+  const url = location.href;
+  const title = document.querySelector('.news-article h1')?.textContent || demoArticleTitle;
   try {
     if (navigator.share) {
-      await navigator.share({ title: demoArticleTitle, url });
+      await navigator.share({ title, url });
     } else {
       await navigator.clipboard.writeText(url);
       status.textContent = 'Đã sao chép liên kết.';

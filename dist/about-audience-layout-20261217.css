@@ -1,0 +1,38 @@
+/* Portraits share a visible height while keeping their natural proportions. */
+#app .about-audience-grid {
+  padding-top: 20px;
+  row-gap: 28px;
+}
+#app .about-audience-grid article {
+  --portrait-height: clamp(230px, 23vw, 320px);
+  --frame-top: 60px;
+  --frame-border: 16px;
+  padding: 0 var(--frame-border) 24px;
+}
+#app .about-audience-grid article::before {
+  top: var(--frame-top);
+}
+#app .about-audience-grid article::after {
+  inset: calc(var(--frame-top) + var(--frame-border)) var(--frame-border) auto;
+  height: calc(var(--portrait-height) - var(--frame-top) - var(--frame-border));
+  aspect-ratio: auto;
+  clip-path: none;
+}
+#app .about-audience-grid .about-person {
+  width: calc(100% + 2 * var(--frame-border));
+  height: var(--portrait-height);
+  max-width: none;
+  margin: 0 calc(-1 * var(--frame-border));
+  aspect-ratio: auto;
+  background-size: auto var(--portrait-size);
+  background-position: center bottom;
+}
+#app .about-audience-grid article:nth-child(1) { --portrait-size: 106.37%; }
+#app .about-audience-grid article:nth-child(2) { --portrait-size: 103.09%; }
+#app .about-audience-grid article:nth-child(3) { --portrait-size: 110.21%; }
+#app .about-audience-grid article:nth-child(4) { --portrait-size: 116.81%; }
+@media (max-width: 767px) {
+  #app .about-audience-grid article {
+    --portrait-height: clamp(250px, 72vw, 340px);
+  }
+}

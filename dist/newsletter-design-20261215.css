@@ -1,0 +1,121 @@
+/* Bố cục đăng ký nhận tin trên trang Blog. */
+#app .news-design .news-newsletter {
+  display: grid;
+  grid-template-columns: minmax(190px, 0.75fr) minmax(0, 2.25fr);
+  align-items: center;
+  gap: 24px;
+  padding: 24px 30px;
+  border-radius: 20px;
+  background: #cdf56b;
+  color: #17151f;
+}
+#app .news-design .news-newsletter h2 {
+  margin: 0 0 8px;
+  font-size: 20px !important;
+  line-height: 1.3 !important;
+  font-weight: 600;
+}
+#app .news-design .news-newsletter p {
+  margin: 0;
+  color: #17151f;
+  line-height: 1.5;
+}
+#app .news-design .news-newsletter .brief-newsletter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px 14px;
+  min-width: 0;
+  margin: 0;
+}
+#app .news-design .news-newsletter .brief-newsletter input[type="email"] {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-width: 0;
+  padding: 12px 20px;
+  border: 1px solid #eae8f2;
+  border-radius: 999px;
+  background: #fff;
+  color: #17151f;
+}
+#app .news-design .news-newsletter .brief-newsletter .consent {
+  grid-column: 1;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #17151f;
+  font-size: 14px;
+  line-height: 1.4;
+  grid-row: 2;
+}
+#app .news-design .news-newsletter .brief-newsletter .consent-error {
+  grid-column: 1;
+  grid-row: 3;
+  margin: 0 0 0 24px;
+  color: #b42318;
+  font-size: 14px;
+  line-height: 1.4;
+}
+#app .news-design .news-newsletter .consent input[type="checkbox"] {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  margin: 1px 0 0;
+  accent-color: #17151f;
+}
+#app .news-design .news-newsletter .consent a {
+  color: #17151f;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  font-weight: 600;
+}
+#app .news-design .news-newsletter .brief-newsletter .button,
+#app .news-design .news-newsletter .brief-newsletter .button:hover {
+  grid-column: 2;
+  grid-row: 2 / span 2;
+  width: auto;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: #17151f;
+  color: #fff;
+  box-shadow: none;
+  transform: none;
+  white-space: nowrap;
+}
+#app .news-design .news-newsletter .brief-newsletter .button {
+  transition: background-color 160ms ease;
+}
+#app .news-design .news-newsletter .brief-newsletter .button:hover {
+  background: #302c40;
+}
+#app .news-design .news-newsletter .brief-newsletter .button:active {
+  background: #000;
+}
+#app .news-design .news-newsletter .form-note {
+  grid-column: 1 / -1;
+}
+@media (max-width: 800px) {
+  #app .news-design .news-newsletter {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+}
+@media (max-width: 560px) {
+  #app .news-design .news-newsletter {
+    padding: 20px;
+  }
+  #app .news-design .news-newsletter .brief-newsletter {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #app .news-design .news-newsletter .brief-newsletter .button {
+    grid-column: 1;
+    grid-row: 4;
+    justify-self: start;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #app .news-design .news-newsletter .brief-newsletter .button {
+    transition: none;
+  }
+}

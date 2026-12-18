@@ -21,4 +21,4 @@
 .pricing-plans-section .plan.plus:before{content:'';position:absolute;width:230px;height:230px;right:-90px;top:-100px;border-radius:50%;background:radial-gradient(circle,rgba(136,126,251,.20),rgba(136,126,251,0) 70%);pointer-events:none}
 .pricing-plans-section .plan.plus>*{position:relative}.pricing-plans-section .plan.plus .badge{box-shadow:0 5px 16px rgba(124,166,20,.18)}
 @media(max-width:700px){.pricing-plans-section .preview-plans{grid-template-columns:minmax(0,1fr);align-items:stretch;gap:18px}.pricing-plans-section .plan{padding:28px}}
-.narra-comparison .comparison-check{display:inline-block;width:21px;height:21px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.narra-comparison .comparison-icon{display:inline-block;width:21px;height:21px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}

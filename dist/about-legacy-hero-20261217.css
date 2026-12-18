@@ -1,0 +1,10 @@
+/* About hero composite emphasis */
+@media (min-width:1200px){
+  #app .about-legacy-hero .about-legacy-stage .about-legacy-composite{left:-25%;width:150%;bottom:-3%}
+}
+@media (min-width:1000px) and (max-width:1199px){
+  #app .about-legacy-hero .about-legacy-stage .about-legacy-composite{left:-34%;width:178%;bottom:-3%}
+}
+@media (max-width:767px){
+  #app .about-legacy-hero .about-legacy-stage .about-legacy-composite{left:-20%;width:142%;bottom:-2%}
+}

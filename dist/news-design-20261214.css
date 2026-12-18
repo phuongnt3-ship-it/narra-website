@@ -1,5 +1,5 @@
 .news-hero{padding:70px 0 46px;text-align:center}
-#app .news-hero h1{max-width:680px;margin:0 auto 18px;font-size:clamp(30px,4vw,48px)!important}
+#app .news-hero h1{max-width:1000px;margin:0 auto 18px;font-size:clamp(30px,4vw,48px)!important}
 .news-hero p{margin:0}
 .news-layout{display:grid;grid-template-columns:minmax(165px,24%) minmax(0,1fr);align-items:start;gap:20px}
 .news-layout .filter-tabs{display:grid;justify-content:stretch;gap:8px;margin:0;padding:12px;border-radius:22px;background:#d6d1fa}
@@ -10,8 +10,8 @@
 .news-layout .blog-visual img{width:100%;height:100%;object-fit:contain}
 .news-layout .blog-content{padding:4px 0}
 .news-layout .blog-content .category{display:inline-block;padding:4px 12px;border-radius:999px;background:#cdf56b;color:#17151f;font-weight:600}
-.news-layout .blog-card:first-child{grid-template-columns:minmax(0,1fr);text-align:center}
-.news-layout .blog-card:first-child .blog-content{padding:0 10px 12px}
+.news-layout .blog-card.is-featured{grid-template-columns:minmax(0,1fr);text-align:center}
+.news-layout .blog-card.is-featured .blog-content{padding:0 10px 12px}
 .news-layout .blog-content h3 a{text-decoration:none}
 .news-article{max-width:1060px;padding:40px 0 64px}
 .article-breadcrumb{font-size:13px;line-height:1.7;color:#5f5b70}
@@ -61,6 +61,7 @@
 .news-newsletter p,.news-newsletter .brief-newsletter{margin:0}
 #app .news-newsletter .button{background:#fff;color:#5147b8}
 .news-newsletter .form-note{grid-column:1 / -1;color:#17151f!important;background:#fff;border-radius:12px;padding:10px}
+.news-newsletter .consent{display:flex;align-items:flex-start;gap:8px;text-align:left;font-size:12px;line-height:1.4;color:#fff}.news-newsletter .consent input{width:16px;height:16px;flex:0 0 auto;margin:2px 0 0;accent-color:#cdf56b}.news-newsletter .consent a{color:#fff;text-decoration:underline}
 @media(max-width:800px){
   .article-reading-layout{grid-template-columns:minmax(0,1fr);gap:20px;margin-top:28px}
   .article-sidebar{position:static;display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 24px}

@@ -291,21 +291,21 @@
     [
       null,
       "Audience 01",
-      "Học sinh THPT (15-18 tuổi): Luyện nói phục vụ học tập, các chứng chỉ quốc tế như IELTS, TOEIC hoặc giao tiếp, phát triển nền tảng và chuẩn bị cho những mục tiêu sắp tới",
+      "Học sinh THPT (15-18 tuổi): Luyện nói phục vụ học tập, các chứng chỉ quốc tế như IELTS, TOEIC hoặc giao tiếp, phát triển nền tảng và chuẩn bị cho những mục tiêu sắp tới.",
       "-",
       "Card học sinh THPT, nội dung phù hợp với học tập."
     ],
     [
       null,
       "Audience 02",
-      "Sinh viên (18-22 tuổi): Luyện giao tiếp, thuyết trình, phỏng vấn, học tập, du học và các cơ hội phát triển cá nhân",
+      "Sinh viên (18-22 tuổi): Luyện giao tiếp, thuyết trình, phỏng vấn, học tập, du học và các cơ hội phát triển cá nhân.",
       "-",
       "Card sinh viên, hình ảnh thuyết trình hoặc hoạt động ngoại khóa."
     ],
     [
       null,
       "Audience 03",
-      "Người trẻ đi làm: Cải thiện khả năng sử dụng tiếng Anh trong công việc và giao tiếp chuyên nghiệp",
+      "Người trẻ đi làm (22-30 tuổi): Cải thiện khả năng sử dụng tiếng Anh trong công việc và giao tiếp chuyên nghiệp.",
       "-",
       "Card người trẻ đi làm."
     ],
@@ -804,7 +804,7 @@
     [
       "Why Narra Plus",
       "Benefit 03 - Skill Improvement",
-      "Biết rõ điều cần cải thiện: phản hồi phát âm, Pronunciation và Writing Check",
+      "Biết rõ điều cần cải thiện: Phản hồi phát âm, Pronunciation và Writing Check",
       "-",
       "Icon + 1 dòng."
     ],
@@ -1074,7 +1074,7 @@
       "✓"
     ],
     [
-      "Feedback ngữ pháp",
+      "Phản hồi ngữ pháp",
       "✓",
       "✓"
     ],
@@ -1089,7 +1089,7 @@
       "✓"
     ],
     [
-      "Feedback phát âm",
+      "Phản hồi phát âm",
       "✕",
       "✓"
     ],

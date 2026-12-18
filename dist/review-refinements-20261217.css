@@ -1,0 +1,28 @@
+.home-plan-summary article:first-child .home-plan-price { color:#887efb; }
+.ref-footer .ref-brand + p { margin-top:8px; }
+.reference-home .ref-bridge { transform:translateY(50%); }
+#app .solutions-design .solutions-hero-grid { width:var(--site-content-width); }
+#app #tutors .solutions-tutor-watermark {
+  position:absolute;
+  top:auto;
+  bottom:0;
+  left:0;
+  right:0;
+  display:block;
+  transform:none;
+  opacity:1;
+}
+#app #tutors .solutions-tutor-watermark svg { display:block; width:100%; height:auto; }
+#app #tutors .solutions-tutor-watermark text { letter-spacing:normal; }
+#app #tutors .solutions-tutor-portrait .is-half-body { transform:translateX(-50%) scale(1.1); transform-origin:center bottom; }
+#app .pricing-benefit-grid h3 { max-width:none; text-wrap:balance; }
+#app .pricing-benefit-grid h3 span { display:inline-block; }
+#brief-faq details p a[href^="mailto:"] { font-weight:600; }
+body > header.smart-header > .button.download {
+  min-height:40px;
+  padding:8px 14px;
+}
+#download > img { display:block; width:180px; height:220px; object-fit:contain; margin:0 auto; }
+#download .download-stores { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:20px; }
+#download .download-stores button { display:inline-flex; min-height:44px; align-items:center; background:none; border:0; padding:0; border-radius:10px; }
+#download .download-stores img { width:150px; height:auto; display:block; clip-path:inset(1px round 10px); }

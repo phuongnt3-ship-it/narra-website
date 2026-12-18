@@ -6,8 +6,8 @@
 .pricing-badge,.support-badge{display:inline-flex;align-items:center;width:max-content;max-width:100%;padding:8px 18px;border-radius:999px;background:#cdf56b;color:#17151f;font-size:13px;font-weight:700;line-height:1.25}
 
 .pricing-hero{padding:90px 0 42px}
-#app .pricing-hero h1{max-width:760px;margin:26px 0 22px;font-size:48px!important;line-height:1.06;letter-spacing:-.055em}
-.pricing-hero p{max-width:760px;margin:0;font-size:17px;line-height:1.55}
+#app .pricing-hero h1{max-width:none;margin:26px 0 22px;font-size:48px!important;line-height:1.06;letter-spacing:-.055em}
+.pricing-hero p{max-width:none;margin:0;font-size:17px;line-height:1.55}
 .pricing-plans-section{padding:0 0 70px}
 .pricing-plans-section .preview-plans{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:20px;max-width:none;width:100%;margin:0;align-items:stretch}
 .pricing-plans-section .plan{display:flex;flex-direction:column;min-width:0;padding:42px;border:0;border-radius:28px;background:#fff;box-shadow:0 8px 24px #17151f0b}
@@ -23,6 +23,7 @@
 .pricing-plans-section .plan>p:first-of-type{color:#17151f;font-size:18px;font-weight:600;margin-bottom:4px}
 #app .pricing-plans-section .plan>p:nth-of-type(2){min-height:72px;font-size:14px;font-style:italic;line-height:1.5}
 .pricing-plans-section .price{margin:20px 0;padding:22px 24px;border-radius:20px;background:#f4f4f4;font-size:clamp(36px,4.2vw,58px);line-height:1.08}
+#app .pricing-plans-section .plan:not(.plus) > .price{font-size:48px}
 .pricing-plans-section .plan.plus .price{background:#ffffff0d;color:#cdf56b}
 .pricing-plans-section .price span{display:block;margin-top:8px;color:#25222c;font-size:15px;font-style:italic}
 .pricing-plans-section .plan.plus .plan-title .badge{color:#000}
@@ -32,7 +33,7 @@
 .pricing-plans-section .billing button.active{background:#887efb;color:white;box-shadow:none}
 .pricing-plans-section .checklist{margin:4px 0 28px}
 .pricing-plans-section .checklist li{font-size:15px;line-height:1.45}
-.pricing-plans-section .plan .button{margin-top:auto;border-radius:999px}
+.pricing-plans-section .plan .button{margin-top:auto;border-radius:999px;text-transform:uppercase}
 #app .pricing-plans-section .plan:not(.plus) .button,
 #app .home-plan-summary article:first-child .button.home-plan-cta{
   background:#17151f;color:#fff;border-color:transparent;box-shadow:none;
@@ -88,7 +89,10 @@
 .narra-comparison table tbody tr:not(.comparison-group) th,
 .narra-comparison table tbody td:not(.is-available):not(.is-unavailable){font-size:16px}
 .narra-comparison-heading{margin-bottom:34px}.narra-comparison-heading h2{font-size:clamp(38px,4.2vw,58px)!important;letter-spacing:-.045em}
+#app .narra-comparison-heading{max-width:none}
+#app .narra-comparison-heading > p{max-width:none}
 .narra-pricing-faq{padding:0 0 90px}
+#app .narra-pricing-faq details a{text-decoration:underline;text-underline-offset:2px}
 .narra-pricing-faq>.wrap{background:#fff;border:0;border-radius:36px;padding:54px 42px;box-shadow:none}
 #app .narra-pricing-faq>.wrap>h2{font-size:clamp(36px,4.2vw,56px);letter-spacing:-.04em}
 .pricing-faq-more,.support-faq-more{display:flex;align-items:center;gap:24px;margin-top:34px;padding:20px 28px;border-radius:22px;background:#dcd3fb}
@@ -167,7 +171,20 @@
 .support-faq .filter-tabs button.active{background:#cdf56b;border-color:#cdf56b;color:#17151f}
 .support-faq .brief-question-list details{padding:0;border:0;border-bottom:1px solid #ddd7ea;background:transparent;border-radius:0}
 .support-faq .brief-question-list summary{padding:20px 0;font-weight:600}
-.support-faq .brief-question-list details p{padding:0 38px 20px 0;color:#5f5b6c}
+.support-faq .brief-question-list details p{padding:0 38px 20px 0;border-bottom:0;color:#5f5b6c}
+.support-faq .brief-question-list details > .button{margin-bottom:20px}
+#app .support-faq #brief-faq .button,
+#app .support-faq .support-faq-more .button.secondary{
+  min-height:40px;max-width:100%;padding:8px 16px;font-size:14px;font-weight:600;line-height:1.4;white-space:normal;text-align:center
+}
+#brief-faq details p a{color:#6155cd;font-weight:700;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+#support-user-guide{width:min(620px,calc(100% - 32px));max-height:80dvh;padding:0 24px 24px;margin:auto;border:0;border-radius:24px;color:#17151f;background:#fff;overscroll-behavior:contain}
+#support-user-guide::backdrop{background:rgb(23 21 31 / 45%)}
+#support-user-guide form{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;background:#fff;border-bottom:1px solid #ddd7ea}
+#support-user-guide form button{flex:0 0 40px;height:40px;border:0;border-radius:50%;background:#efedff;color:#17151f;font-size:24px;cursor:pointer}
+#app #support-user-guide h2{margin:0;font-size:21px;line-height:1.3}
+#app #support-user-guide h3{margin:20px 0 6px;font-size:18px;color:#6155cd}
+#support-user-guide p{margin:0;line-height:1.5}
 
 .support-guides{padding:85px 0 110px}
 .support-guides h2{max-width:760px;margin:26px 0 12px;font-size:clamp(42px,5vw,68px);line-height:1.05;letter-spacing:-.05em}
@@ -235,10 +252,49 @@
 #app .support-contact-facebook{flex-direction:row;align-items:center;justify-content:space-between;gap:20px;font-size:16px}
 #app .support-contact-facebook span{font-size:16px;color:#cdf56b}
 #app .support-contact-facebook img{width:48px;height:48px;flex:none;object-fit:contain}
-#app .support-contact form{background:#fff;box-shadow:0 9px 24px rgba(37,31,76,.15)}
+#app .support-contact form{background:#fff;border:1px solid #e5e2ee;box-shadow:0 6px 18px rgba(37,31,76,.06)}
 @media(max-width:900px){#app .support-contact .brief-contact{grid-template-columns:1fr;gap:28px}}
 @media(max-width:650px){#app .support-contact-card{padding:20px;border-radius:18px}#app .support-contact-emails p,#app .support-contact-facebook span{font-size:14px}}
 
-/* Căn giữa nút gửi và giảm sắc độ chữ trong lựa chọn chủ đề. */
-#app .support-contact #contact-form > button{justify-self:center}
-#app .support-contact #contact-topic{color:#767383}
+#app .support-contact #contact-form{min-width:0;gap:8px;padding:clamp(18px,3.5vw,32px)}
+#app #contact-form > label{margin-top:8px;font-size:14px;font-weight:600;line-height:1.4}
+#app #contact-form > label:first-child{margin-top:0}
+#app #contact-form :is(input,select,textarea){min-width:0;min-height:44px;padding:10px 14px;border-color:#dad6e7;border-radius:12px;font-size:16px}
+#app #contact-form > select{padding-inline-end:40px;background-color:#f8f7fb}
+@supports (appearance:base-select){
+  #app #contact-form > #contact-topic,
+  #app #contact-form > #contact-topic::picker(select){appearance:base-select}
+  #app #contact-form > #contact-topic{padding-inline-end:14px;background-image:none}
+  #app #contact-topic::picker-icon{color:#656274;transition:rotate .18s ease}
+  #app #contact-topic:open::picker-icon{rotate:180deg}
+  #app #contact-topic::picker(select){margin-block:6px;border:1px solid #e5e2ee;border-radius:16px;background:#fff;padding:5px;box-shadow:0 10px 28px rgba(37,31,76,.14)}
+  #app #contact-topic option{position:relative;min-height:42px;padding:9px 34px 9px 12px;border-radius:10px;color:#17151f}
+  #app #contact-topic option:hover,
+  #app #contact-topic option:focus-visible{background:#f8f7fb}
+  #app #contact-topic option:checked{background:#efedff;color:#5044a3}
+  #app #contact-topic option::checkmark{position:absolute;inset-inline-end:12px;color:#6659d7}
+}
+#app #contact-form > textarea{min-height:108px;resize:vertical}
+#app #contact-form :is(input,select,textarea,button):focus-visible{outline:2px solid #887efb;outline-offset:2px}
+#app #contact-form > #contact-attachment{padding:7px 10px;background:#f8f7fb;font-size:14px}
+#app #contact-attachment::file-selector-button{border:1px solid #dad6e7;border-radius:999px;background:#fff;color:#17151f;font:inherit;padding:6px 11px;margin-inline-end:10px;cursor:pointer}
+#app #contact-form .support-file-previews:not([hidden]){display:flex;flex-wrap:wrap;gap:8px}
+#app #contact-form .support-file-previews img{display:block;width:76px;height:76px;object-fit:cover;border:1px solid #dad6e7;border-radius:10px}
+#app #contact-form > .support-privacy{margin:8px 0 0;padding:12px 14px;border-radius:12px;background:#f8f7fb;color:#656274;font-size:14px;line-height:1.5}
+#app #contact-form .support-policy-label{color:#6659d7;font-weight:600;text-decoration:underline}
+#app #contact-form > button.button{justify-self:center;margin-top:4px;border-color:#cdf56b;border-radius:999px;background:#cdf56b;color:#17151f;box-shadow:none}
+#app #contact-form > button.button:hover{background:#e4f9a8;border-color:#e4f9a8}
+#app #contact-form .consent-error{color:#b42318;font-size:14px;margin:4px 0}
+#app #contact-form > button.button:disabled{opacity:.5;cursor:not-allowed;background:#cdf56b;border-color:#cdf56b;color:#17151f}
+#app .support-submit-dialog{box-sizing:border-box;width:min(100% - 32px,460px);margin:auto;padding:26px;border:1px solid #e5e2ee;border-radius:24px;background:#fff;color:#17151f;text-align:center}
+#app .support-submit-dialog::backdrop{background:rgb(23 21 31 / 45%)}
+#app .support-submit-dialog p{margin:0 0 16px}
+#app .support-submit-dialog .button{margin:0;border-radius:999px;background:#cdf56b;color:#17151f;border-color:#cdf56b}
+#app #contact-form .support-consent > span {
+  font-weight: 400;
+}
+
+#app #contact-form .support-consent > span a {
+  font-weight: 700;
+}
+

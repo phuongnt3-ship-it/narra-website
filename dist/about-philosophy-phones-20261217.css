@@ -1,0 +1,66 @@
+.about-philosophy-card .about-phone-showcase {
+  position: relative;
+  width: min(100%, 360px);
+  height: 340px;
+  margin: -45px auto 20px;
+}
+
+.about-philosophy-card .about-phone-device {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  height: 100%;
+  aspect-ratio: 729 / 1513;
+  transform: translateX(-50%);
+}
+
+.about-philosophy-card .about-phone-device--main { z-index: 2; }
+
+.about-philosophy-card .about-phone-showcase--trio .about-phone-device--left,
+.about-philosophy-card .about-phone-showcase--trio .about-phone-device--right {
+  top: 39px;
+  height: 262px;
+  z-index: 1;
+  transform: none;
+}
+
+.about-philosophy-card .about-phone-showcase--trio .about-phone-device--left { left: 0; }
+.about-philosophy-card .about-phone-showcase--trio .about-phone-device--right { left: auto; right: 0; }
+
+.about-philosophy-card .about-phone-device img {
+  position: absolute;
+  display: block;
+  margin: 0;
+  max-width: none;
+  object-fit: fill;
+}
+
+.about-philosophy-card .about-phone-device .about-phone-screen {
+  top: 1.35%;
+  left: 3.1%;
+  width: 93.8%;
+  height: 97.2%;
+  border-radius: 10% / 5%;
+  object-fit: cover;
+}
+
+.about-philosophy-card .about-phone-device .about-phone-frame {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+@media (max-width: 800px) {
+  .about-audience-heading > div {
+    margin: 0 20px;
+    border-radius: 24px;
+    padding: 24px;
+  }
+  .about-philosophy-card .about-phone-showcase { height: 300px; }
+  .about-philosophy-card .about-phone-showcase--trio .about-phone-device--left,
+  .about-philosophy-card .about-phone-showcase--trio .about-phone-device--right {
+    top: 37px;
+    height: 226px;
+  }
+}
